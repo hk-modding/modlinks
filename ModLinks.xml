@@ -11540,9 +11540,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>UltimateChickenKnight</Name>
         <Description>Ultimate Chicken Horse in Hollow Knight, using HKMP and the Architect mod.</Description>
-        <Version>4.0.12.1</Version>
-        <Link SHA256="f13c0acb7a5c05bd4fb192cfcb263e472f23605ab2af4b58d7ec883ce1cdf8f0">
-            <![CDATA[https://github.com/cometcake575/UltimateChickenKnight/releases/download/1.0.12.1/UltimateChickenKnight.zip]]>
+        <Version>2.0.1.0</Version>
+        <Link SHA256="2a6aee33bd0e4bfb3ed99c90cc51b53edc681d0594b99f3b83e4c5cf5fd8788b">
+            <![CDATA[https://github.com/cometcake575/UltimateChickenKnight/releases/download/2.0.1.0/UltimateChickenKnight.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Architect</Dependency>
