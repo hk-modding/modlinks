@@ -13500,9 +13500,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>HKMP.Rounds</Name>
         <Description>An HKMP addon that adds a round-based system, automatic round starts, and PvP win statistics.</Description>
-        <Version>2.0.0.0</Version>
-        <Link SHA256="07bdaace477b9b14b19226d42da0c6e4c00da94512412be11690ef2bccd1d64f">
-            <![CDATA[https://github.com/aristocrat27/HKMP.Rounds/releases/download/2.0.0.0/HKMP.Rounds.zip]]>
+        <Version>2.0.1.0</Version>
+        <Link SHA256="17c6c5955bee146000adcfc5ccce4acceb091568dddd1b88c2845d60ba27d78a">
+            <![CDATA[https://github.com/aristocrat27/HKMP.Rounds/releases/download/2.0.1.0/HKMP.Rounds.zip]]>
         </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
