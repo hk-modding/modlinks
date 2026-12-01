@@ -6929,9 +6929,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>GodSeekerPlus</Name>
         <Description>Various tweaks and utilities to enhance your Godhome experience</Description>
-        <Version>0.25.0.0</Version>
-        <Link SHA256="764DE0440103EC49F1F840DF144E678B79695F07B54D81BCCDC5F6B3E1753A52">
-            <![CDATA[https://github.com/Clazex/HollowKnight.GodSeekerPlus/releases/download/v0.25.0/GodSeekerPlus.zip]]>
+        <Version>0.26.0.0</Version>
+        <Link SHA256="6DFEB2E7B98087F7692ABA4EEAC478E1307736E6B5F59E90716EBA63319075AD">
+            <![CDATA[https://github.com/Clazex/HollowKnight.GodSeekerPlus/releases/download/v0.26.0/GodSeekerPlus.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Osmi</Dependency>
@@ -6940,6 +6940,9 @@ Enjoy!</Description>
         <Repository>
             <![CDATA[https://github.com/Clazex/HollowKnight.GodSeekerPlus/]]>
         </Repository>
+        <Issues>
+            <![CDATA[https://github.com/Clazex/HollowKnight.GodSeekerPlus/issues/]]>
+        </Issues>
         <Tags>
             <Tag>Gameplay</Tag>
             <Tag>Utility</Tag>
@@ -6950,6 +6953,7 @@ Enjoy!</Description>
             <Author>HKLab</Author>
             <Author>nQvTgLrp</Author>
             <Author>Roy</Author>
+            <Author>RunninglVlan</Author>
         </Authors>
     </Manifest>
     <Manifest>
