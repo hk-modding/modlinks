@@ -8613,9 +8613,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>BugPrince</Name>
         <Description>A Randomizer 4 connection which combines Blue Prince mechanics with Hollow Knight transition randomizer.</Description>
-        <Version>1.5.4.0</Version>
-        <Link SHA256="6dbce68f1d5742ad5bb5356051104f94215167ba0bb5ad85b15c00dfdc598998">
-            <![CDATA[https://github.com/dplochcoder/HollowKnight.BugPrince/releases/download/v1.5.4.0/BugPrince.zip]]>
+        <Version>1.5.5.0</Version>
+        <Link SHA256="92fbbf5eca944fb78d00042834978a2ac42cf463f69ce039ff5119ec25c42c52">
+            <![CDATA[https://github.com/dplochcoder/HollowKnight.BugPrince/releases/download/v1.5.5.0/BugPrince.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Benchwarp</Dependency>
