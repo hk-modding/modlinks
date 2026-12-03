@@ -3,6 +3,232 @@
     xmlns:xsd="http://www.w3.org/2001/XMLSchema"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="https://github.com/HollowKnight-Modding/HollowKnight.ModLinks/HollowKnight.ModManager https://raw.githubusercontent.com/HollowKnight-Modding/HollowKnight.ModLinks/main/Schemas/ModLinks.xml">
+	<Manifest>
+	    <Name>core.GMIC</Name>
+	    <DisplayName>core.G'MIC</DisplayName>
+	    <Description>a collection of HK-compatible shaders from G'MIC</Description>
+	    <Version>0.1.0.0</Version>
+	    <Link SHA256="c876ccb9c4cede827ed53d9b590f035811b6e1525873e1ef1514365713f4efdb"><![CDATA[https://github.com/Pikatyu8/core.G-MIC/releases/download/v0.1.0/core.GMIC.dll]]></Link>
+	    <Dependencies>
+	        <Dependency>Satchel</Dependency>
+	    </Dependencies>
+	    <Repository>
+	        <![CDATA[https://github.com/Pikatyu8/core.G-MIC]]>
+	    </Repository>
+	    <ReadMe>
+	        <![CDATA[https://github.com/Pikatyu8/core.G-MIC/raw/refs/heads/main/README.md]]>
+	    </ReadMe>
+	    <Issues>
+	        <![CDATA[https://github.com/Pikatyu8/core.G-MIC/issues]]>
+	    </Issues>
+	    <Tags>
+	        <Tag>Cosmetic</Tag>
+	        <Tag>Library</Tag>
+	        <Tag>LLM-Assisted</Tag>
+	    </Tags>
+	    <Authors>
+	        <Author>Pikatyu8</Author>
+	    </Authors>
+	</Manifest>
+    <Manifest>
+        <Name>NightmareAccess</Name>
+        <DisplayName>Nightmare Access</DisplayName>
+        <Description>Adds randomized non-consumable access requirements (Geo, Eggs, Essence, abilities, collectibles, etc.) to Randomizer 4 items and locations.</Description>
+        <Version>1.1.0.6</Version>
+        <Link SHA256="0a5d5e9d1d5fbbfa446ed04aeda8cc4fe6cc64ba35bc2441581927c4082eba04"><![CDATA[https://github.com/Pikatyu8/NightmareAccess/releases/download/v1.1.0.6/NightmareAccess.dll]]></Link>
+        <Dependencies>
+            <Dependency>ItemChanger</Dependency>
+            <Dependency>MenuChanger</Dependency>
+            <Dependency>Randomizer 4</Dependency>
+            <Dependency>Satchel</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/Pikatyu8/NightmareAccess]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://github.com/Pikatyu8/NightmareAccess/raw/refs/heads/main/README.md]]>
+        </ReadMe>
+        <Issues>
+            <![CDATA[https://github.com/Pikatyu8/NightmareAccess/issues]]>
+        </Issues>
+        <Integrations>
+            <Integration>AccessRandomizer</Integration>
+            <Integration>AlphabetRando</Integration>
+            <Integration>BenchRando</Integration>
+            <Integration>Breakable Wall Randomizer</Integration>
+            <Integration>CombatRandomizer</Integration>
+            <Integration>CorpseDreamRando</Integration>
+            <Integration>Curse Randomizer</Integration>
+            <Integration>DarknessRandomizer</Integration>
+            <Integration>Extra Rando</Integration>
+            <Integration>Fishing</Integration>
+            <Integration>FlowerRandomizer</Integration>
+            <Integration>GodhomeRandomizer</Integration>
+            <Integration>Lore Randomizer</Integration>
+            <Integration>MoreLocations</Integration>
+            <Integration>MoreStags</Integration>
+            <Integration>RandoPlus</Integration>
+            <Integration>RandoSettingsManager</Integration>
+            <Integration>RgbRando</Integration>
+            <Integration>Rope Rando</Integration>
+            <Integration>TheGloryOfBeingAFoolRandomizer</Integration>
+            <Integration>YetAnotherRandoConnection</Integration>
+        </Integrations>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>Pikatyu8</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>ItemReveal</Name>
+        <DisplayName>ItemReveal</DisplayName>
+        <Description>A Hollow Knight mod that allows you to reveal the location of specific items on the map at the start of a randomizer 4 save.</Description>
+        <Version>0.1.0.0</Version>
+        <Link SHA256="8b2aed1c694fd14cce7c1737ad30c97f8003751db9e788db7714cb1c78ac4b2b"><![CDATA[https://github.com/jwwood3/ItemReveal/releases/download/v0.1.0.0/ItemReveal.zip]]></Link>
+        <Dependencies>
+            <Dependency>Randomizer 4</Dependency>
+            <Dependency>RandomizerCore</Dependency>
+            <Dependency>ItemChanger</Dependency>
+            <Dependency>MenuChanger</Dependency>
+            <Dependency>MapChanger</Dependency>
+            <Dependency>RandoMapMod</Dependency>
+            <Dependency>RandoMapCore</Dependency>
+            <Dependency>RandoSettingsManager</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/jwwood3/ItemReveal]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://github.com/jwwood3/ItemReveal/blob/main/ReadMe.md]]>
+        </ReadMe>
+        <Issues>
+            <![CDATA[https://github.com/jwwood3/ItemReveal/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+            <Tag>Utility</Tag>
+        </Tags>
+        <Authors>
+            <Author>Jackson Wood</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>SuperUltrawideHUD</Name>
+        <DisplayName>Super Ultrawide HUD (32:9)</DisplayName>
+        <Description>HUD and menu layout fixes for 32:9 super-ultrawide screens only (e.g. 5120x1440). Moves the HUD to the screen edge, makes inventory, map, charms, journal, shop and pause menus use the full width. Every fix has its own On/Off switch. Requires WideCamera.</Description>
+        <Version>1.0.1.0</Version>
+        <Link SHA256="29E56AB609397FED8BC50C24D5ACCDDC877D8506DD13116B7C5A5C67DC048CDF">
+            <![CDATA[https://github.com/jinxcase000/SuperUltrawideHUD/releases/download/v1.0.1.0/SuperUltrawideHUD.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>WideCamera</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/jinxcase000/SuperUltrawideHUD]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://github.com/jinxcase000/SuperUltrawideHUD/raw/refs/heads/main/README.md]]>
+        </ReadMe>
+        <Issues>
+            <![CDATA[https://github.com/jinxcase000/SuperUltrawideHUD/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Utility</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>jinxcase000</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>BadApple</Name>
+        <DisplayName>Bad Apple!!</DisplayName>
+        <Description>Plays the Bad Apple!! shadow-art music video on a loop over the whole game. You can only see the game through the inside of the silhouettes. Purely visual, with optional music, background and size settings.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="c6d0328d8ce100a6e3b0420766b6dafc80d6cfd74fc50532defff810c7bc6a3f"><![CDATA[https://github.com/Dreamy-Catty/HollowKnight.BadApple/releases/download/v1.0.0.0/BadApple.zip]]></Link>
+        <Dependencies />
+        <Repository>
+            <![CDATA[https://github.com/Dreamy-Catty/HollowKnight.BadApple]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://github.com/Dreamy-Catty/HollowKnight.BadApple/raw/refs/heads/main/README.md]]>
+        </ReadMe>
+        <Issues>
+            <![CDATA[https://github.com/Dreamy-Catty/HollowKnight.BadApple/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Cosmetic</Tag>
+            <Tag>Joke</Tag>
+        </Tags>
+        <Authors>
+            <Author>Dreamy-Catty</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>TerrariaArsenal</Name>
+        <DisplayName>Hollow Knight: But Terraria Wanted Me to Play It, So It Took My Game and Forced Me to Play It</DisplayName>
+        <Description>Play Hollow Knight as a Terraria character: 36 Terraria weapons (melee, ranged, magic, summoner with whips) from chests after bosses, Terraria accessories instead of movement abilities, Terraria boss bar, character creator and Terraria music. Requires Terraria installed - all Terraria assets are loaded from your own copy.</Description>
+        <Version>1.0.2.0</Version>
+        <Link SHA256="C5CEAB8462FC32F2F5B38D18A4DE2C2C90B4CED73094381A94E034BB0B5C204D"><![CDATA[https://raw.githubusercontent.com/Kaenari/Hollow-Knight-But-Terraria-Wanted-Me-to-Play-It-So-It-Took-My-Game-and-Forced-Me-to-Play-It/afd0095fa9b1ea9be48a5a09cbde15181d193def/release/TerrariaArsenal_1.0.2.0.zip]]></Link>
+        <Dependencies/>
+        <Repository>
+            <![CDATA[https://github.com/Kaenari/Hollow-Knight-But-Terraria-Wanted-Me-to-Play-It-So-It-Took-My-Game-and-Forced-Me-to-Play-It]]>
+        </Repository>
+        <Tags>
+            <Tag>Expansion</Tag>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>Kaenari</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>BetterParrying</Name>
+        <DisplayName>BetterParrying</DisplayName>
+        <Description>Simplifies the game's parrying mechanics.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="535F917D2FAFF5DAFD81ABED23857A95761C143BC465722974623453759BF6C8"><![CDATA[https://github.com/user500050/HKBetterParrying/releases/download/v.1.0.0/BetterParrying.zip]]></Link>
+        <Dependencies/>
+        <Repository>
+            <![CDATA[https://github.com/user500050/HKBetterParrying]]>
+        </Repository>
+        <Issues>
+            <![CDATA[https://github.com/user500050/HKBetterParrying/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Accessibility</Tag>
+            <Tag>Gameplay</Tag>
+        </Tags>
+        <Authors>
+            <Author>user500050</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>MidAirHealing</Name>
+        <DisplayName>MidAirHealing</DisplayName>
+        <Description>Allows you to heal in mid-air (as well as on water).</Description>
+        <Version>1.1.0.0</Version>
+        <Link SHA256="8BE1DFDA204CCA1DECA0A12943A4623221077B62EE57F01CB789E16AFD596A0D"><![CDATA[https://github.com/user500050/HKMidAirHealing/releases/download/v.1.1.0/MidAirHealing.zip]]></Link>
+        <Dependencies/>
+        <Repository>
+            <![CDATA[https://github.com/user500050/HKMidAirHealing]]>
+        </Repository>
+        <Issues>
+            <![CDATA[https://github.com/user500050/HKMidAirHealing/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Accessibility</Tag>
+            <Tag>Gameplay</Tag>
+        </Tags>
+        <Authors>
+            <Author>user500050</Author>
+        </Authors>
+    </Manifest>
     <Manifest>
         <Name>Input Display</Name>
         <Description>Shows an input display in the bottom right corner. Compatible with both controller and mouse/keyboard.</Description>
@@ -413,9 +639,9 @@
     <Manifest>
         <Name>ReplayTimerMod</Name>
         <DisplayName>Replay Timer Mod</DisplayName>
-        <Description>Records your best times through each room and plays it back as a ghost on your next attempt.</Description>
-        <Version>0.4.0.0</Version>
-        <Link SHA256="7b7087843d9cd2ecadf9aa07bbfdeb66531a6dd471ec8693a9228dc5cda30f0f"><![CDATA[https://github.com/AdiPrk/ReplayTimerMod/releases/download/v0.4.0/ReplayModHK1578.zip]]></Link>
+        <Description>Times every room and replays your best run through it as a ghost. Runs can be copied and shared with others.</Description>
+        <Version>0.1.0.0</Version>
+        <Link SHA256="3b7eb65dc58cecc5f4906109100f1aaa26c84b81f356f61608b5f0ebc4d8bb8e"><![CDATA[https://github.com/AdiPrk/ReplayTimerMod/releases/download/v1.0.0/ReplayModHK1578.zip]]></Link>
         <Dependencies />
         <Repository>
             <![CDATA[https://github.com/AdiPrk/ReplayTimerMod]]>
@@ -525,19 +751,19 @@
         <DisplayName>Pantheon Architect</DisplayName>
         <Description>Design and play custom Pantheon 5 lineups in Hollow Knight! Create your perfect boss gauntlet with any bosses in any order, then share your creations with friends using simple codes.</Description>
         <Version>1.0.0.4</Version>
-        <Link SHA256="e7d10561faef728dd1798a2a692ef30adfc525b4548b81c6b57538dfc62b1fd8"><![CDATA[https://github.com/ultranumbzz/pantheon-architect/releases/download/1.0.0.4/PantheonArchitect.zip]]></Link>
+        <Link SHA256="e7d10561faef728dd1798a2a692ef30adfc525b4548b81c6b57538dfc62b1fd8"><![CDATA[https://codeberg.org/PantheonArchitect/PantheonArchitect/releases/download/1.0.0.4/PantheonArchitect.zip]]></Link>
         <Dependencies />
         <Repository>
-            <![CDATA[https://github.com/ultranumbzz/pantheon-architect]]>
+            <![CDATA[https://codeberg.org/PantheonArchitect/PantheonArchitect]]>
         </Repository>
         <Issues>
-            <![CDATA[https://github.com/ultranumbzz/pantheon-architect/issues]]>
+            <![CDATA[https://codeberg.org/PantheonArchitect/PantheonArchitect/issues]]>
         </Issues>
         <Tags>
             <Tag>Gameplay</Tag>
         </Tags>
         <Authors>
-            <Author>ULTRAnumbz</Author>
+            <Author>PantheonArchitect</Author>
         </Authors>
     </Manifest>
     <Manifest>
@@ -831,8 +1057,8 @@
     <Manifest>
         <Name>Wrong Gravity</Name>
         <Description>Hallownest? Hɐlloʍuǝsʇ!</Description>
-        <Version>1.0.0.0</Version>
-        <Link SHA256="A95BCAE12E8DD96EEA1D1107A3CB71D3090525CE864BFBF6E34E3BCB542D5137"><![CDATA[https://github.com/FrogBishop/HollowKnight.WrongGravity/releases/download/1.0.0.0/WrongGravity.zip]]></Link>
+        <Version>1.0.0.12</Version>
+        <Link SHA256="FAB2D048BA223147AB6B9C05EE0142B6FD469E0507B0A9D38BBBB0866C432DBF"><![CDATA[https://github.com/FrogBishop/HollowKnight.WrongGravity/releases/download/1.0.0.12/WrongGravity.zip]]></Link>
         <Dependencies>
             <Dependency>Vasi</Dependency>
         </Dependencies>
@@ -1128,9 +1354,9 @@
     <Manifest>
         <Name>BingoBoardReplay</Name>
         <Description>A mod for bingo tournament organizers to help restream the board when the players have stream delay. See GitHub readme for usage. </Description>
-        <Version>1.3.4.4</Version>
-        <Link SHA256="BC9794AB1F0317CED53436CAA18C035A83AD9ACB5A0F6117753DC684CF58E213">
-            <![CDATA[https://github.com/TheRealAlph4/HollowKnight.BingoBoardReplay/releases/download/v1.3.4.4/BingoBoardReplay.zip]]>
+        <Version>1.4.0.1</Version>
+        <Link SHA256="FF688CF519AB5C6179EB9B5D7F138D559273AB2963BCDE67DB871EB66FF07329">
+            <![CDATA[https://github.com/TheRealAlph4/HollowKnight.BingoBoardReplay/releases/download/v1.4.0.1/BingoBoardReplay.zip]]>
         </Link>
         <Dependencies>
             <Dependency>BingoSync</Dependency>
@@ -1196,6 +1422,83 @@ Not recommended for use in new mods.</Description>
             <Author>Kamakiller</Author>
         </Authors>
     </Manifest>    
+    <Manifest>
+        <Name>Spell Staller Charms</Name>
+        <Description>Adds some fun spell-related charms</Description>
+        <Version>1.1.0.0</Version>
+        <Link SHA256="b248c67953b84dce975c28c8c61e96f3ca39e66c76e3b15862635313dce2c639">
+            <![CDATA[https://github.com/Pengwizard/SpellStaller/releases/download/v1.1/SpellStaller.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>MenuChanger</Dependency>
+            <Dependency>ItemChanger</Dependency>
+            <Dependency>KorzUtils</Dependency>
+            <Dependency>SFCore</Dependency>
+            <Dependency>Vasi</Dependency>
+            <Dependency>Randomizer 4</Dependency>
+            <Dependency>RandomizerCore</Dependency>
+            <Dependency>RandomizerCore.Json</Dependency>
+            <Dependency>RandoSettingsManager</Dependency>
+            <Dependency>DebugMod</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/Pengwizard/SpellStaller/]]>
+        </Repository>
+        <Authors>
+            <Author>Nopre</Author>
+        </Authors>
+    </Manifest>  
+    <Manifest>
+        <Name>Midautumn's Knightmare</Name>
+        <Description>Main mod for Nopre's 2026 Holloween Plando</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="b8a9f7b917a52a98c721e1e57543e6e6f4ff70cfceff111b3c73c3e63ecc8bc8">
+            <![CDATA[https://github.com/Pengwizard/CorruptedDreamsPlando/releases/download/v1.3/CorruptedDreamsPlando.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>MoreDoors</Dependency>
+            <Dependency>Randomizer 4</Dependency>
+            <Dependency>ItemChangerDataLoader</Dependency>
+            <Dependency>ItemChanger</Dependency>
+            <Dependency>RandomizerCore</Dependency>
+            <Dependency>RandomizerCore.Json</Dependency>
+            <Dependency>RandoSettingsManager</Dependency>
+            <Dependency>MenuChanger</Dependency>
+            <Dependency>SFCore</Dependency>
+            <Dependency>Satchel</Dependency>
+            <Dependency>KorzUtils</Dependency>
+            <Dependency>MapChanger</Dependency>
+            <Dependency>PurenailCore</Dependency>
+            <Dependency>AccessRandomizer</Dependency>
+            <Dependency>CustomPoolInjector</Dependency>
+            <Dependency>DebugMod</Dependency>
+            <Dependency>ICExtraDeployers</Dependency>
+            <Dependency>ItemSync</Dependency>
+            <Dependency>QoL</Dependency>
+            <Dependency>Randomizable Levers</Dependency>
+            <Dependency>RandoPlus</Dependency>
+            <Dependency>RecentItemsDisplay</Dependency>
+            <Dependency>TheGloryOfBeingAFoolRandomizer</Dependency>
+            <Dependency>Spell Staller Charms</Dependency>
+            <Dependency>Scatternest</Dependency>
+            <Dependency>Extra Rando</Dependency>
+            <Dependency>BingoUI</Dependency>
+            <Dependency>Benchwarp</Dependency>
+            <Dependency>FStats</Dependency>
+            <Dependency>Rope Rando</Dependency>
+            <Dependency>FrogCore</Dependency>
+            <Dependency>RandoStats</Dependency>
+            <Dependency>HKTool</Dependency>
+            <Dependency>WavLib</Dependency>
+            <Dependency>RandoMapMod</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/Pengwizard/CorruptedDreamsPlando/]]>
+        </Repository>
+        <Authors>
+            <Author>Nopre</Author>
+        </Authors>
+    </Manifest>
     <Manifest>
         <Name>PedroSoulOrb</Name>
         <Description>A Hollow Knight mod that renders a friend when you have full soul</Description>
@@ -1280,9 +1583,9 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>BingoGoalPackSpleengy</Name>
         <Description>An alternate bingo goalpack designed for the lockout format</Description>
-        <Version>1.0.0.0</Version>
-        <Link SHA256="1ba9f902ce26971bdd23b73eb4cc5397a2c6d02952d063bf3ac411fdfaf13589">
-            <![CDATA[https://github.com/notahumanhand/BingoGoalPackSpleengy/releases/download/1.0/BingoGoalPackSpleengy.zip]]>
+        <Version>1.1.0.0</Version>
+        <Link SHA256="A4F39234182DEA5DAEC68352C4F93853A075D13B542D7E8FF60500992F35AFA3">
+            <![CDATA[https://github.com/TheRealAlph4/HollowKnight.BingoGoalPackSpleengy/releases/download/v1.1/BingoGoalPackSpleengy.zip]]>
         </Link>
         <Dependencies>
             <Dependency>BingoAdvancedCustomGeneration</Dependency>
@@ -1294,6 +1597,60 @@ Not recommended for use in new mods.</Description>
         </Repository>
         <Authors>
             <Author>spleen</Author>
+            <Author>TheMathGeek_314</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>Isma's Embrace</Name>
+        <Description>A Randomizer connection for swimming beneath the surface</Description>
+        <Version>1.0.2.0</Version>
+        <Link SHA256="C9F2F0AF3B16EA662F4466C48B510E243DE41E7218D22261748E481051F4D0E9"><![CDATA[https://github.com/TheMathGeek314/IsmasEmbrace/releases/download/v1.0.2.0/IsmasEmbrace.zip]]></Link>
+        <Dependencies>
+            <Dependency>HKTool</Dependency>
+            <Dependency>ItemChanger</Dependency>
+            <Dependency>MenuChanger</Dependency>
+            <Dependency>Randomizer 4</Dependency>
+            <Dependency>RandomizerCore</Dependency>
+            <Dependency>RandomizerCore.Json</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/TheMathGeek314/IsmasEmbrace/]]>
+        </Repository>
+        <Integrations>
+            <Integration>CondensedSpoilerLogger</Integration>
+            <Integration>ConnectionSettingsRando</Integration>
+            <Integration>FStats</Integration>
+            <Integration>RandoSettingsManager</Integration>
+        </Integrations>
+        <Authors>
+            <Author>TheMathGeek_314</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>GhostPlando</Name>
+        <Description>Supplemental code for the Incorporeal Echoes plando</Description>
+        <Version>1.0.0.1</Version>
+        <Link SHA256="FC2C3C526C09E2C7F1F79F2A0BDBB648640A8A7F22DEC6D548BC5762C077144A"><![CDATA[https://github.com/TheMathGeek314/GhostPlando/releases/download/v1.0.0.1/GhostPlando.zip]]></Link>
+        <Dependencies>
+            <Dependency>AccessRandomizer</Dependency>
+            <Dependency>HKTool</Dependency>
+            <Dependency>ItemChanger</Dependency>
+            <Dependency>ItemChangerDataLoader</Dependency>
+            <Dependency>LoreCore</Dependency>
+            <Dependency>Lore Randomizer</Dependency>
+            <Dependency>MenuChanger</Dependency>
+            <Dependency>MoreDoors</Dependency>
+            <Dependency>Randomizer 4</Dependency>
+            <Dependency>RandomizerCore</Dependency>
+            <Dependency>WavLib</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/TheMathGeek314/GhostPlando/]]>
+        </Repository>
+        <Integrations>
+            <Integration>DebugMod</Integration>
+        </Integrations>
+        <Authors>
             <Author>TheMathGeek_314</Author>
         </Authors>
     </Manifest>
@@ -1313,8 +1670,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>LegacyRando</Name>
         <Description>A Randomizer connection for old removed objects</Description>
-        <Version>1.0.0.0</Version>
-        <Link SHA256="D45FCD1D31A6F060BEFD30D15B54326EFDA40F59E6F6E89B770A0E3C41DA956A"><![CDATA[https://github.com/TheMathGeek314/LegacyRando/releases/download/v1.0.0.0/LegacyRando.zip]]></Link>
+        <Version>1.0.1.0</Version>
+        <Link SHA256="8A59265DDA829021F25931B1A586042DE376FB8F13E4DBAA73B4A6187B27FDB8"><![CDATA[https://github.com/TheMathGeek314/LegacyRando/releases/download/v1.0.1.0/LegacyRando.zip]]></Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
             <Dependency>MenuChanger</Dependency>
@@ -1414,8 +1771,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>EverySceneUtil</Name>
         <Description>A developer tool for running code on every scene in the game</Description>
-        <Version>1.2.0.0</Version>
-        <Link SHA256="FB530E8CB9680258D87D24C3B41E75D9B47344BE70D382FEBFAF2D56C9F830A2"><![CDATA[https://github.com/TheMathGeek314/EverySceneUtil/releases/download/v1.2.0.0/EverySceneUtil.zip]]></Link>
+        <Version>1.3.0.0</Version>
+        <Link SHA256="8C4010DC8142A8B2C4187B2ADDD593EC3DF3EF639F25426F6501F0B7F456D531"><![CDATA[https://github.com/TheMathGeek314/EverySceneUtil/releases/download/v1.3.0.0/EverySceneUtil.zip]]></Link>
         <Dependencies />
         <Repository>
             <![CDATA[https://github.com/TheMathGeek314/EverySceneUtil/]]>
@@ -1452,8 +1809,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>TheRealTransitionRando</Name>
         <Description>A Randomizer connection that puts transitions into the same pool as the other items</Description>
-        <Version>1.1.1.0</Version>
-        <Link SHA256="33921757FE6EF549E007C722E26F8DFC5AE958FACBF4A30000886A5A69DA3F08"><![CDATA[https://github.com/TheMathGeek314/TheRealTransitionRando/releases/download/v1.1.1.0/TheRealTransitionRando.zip]]></Link>
+        <Version>1.1.2.0</Version>
+        <Link SHA256="CEC45DABFB1D24F0C9291EDEDEAA18284CDE307F8CA41D3D98BE431563943C34"><![CDATA[https://github.com/TheMathGeek314/TheRealTransitionRando/releases/download/v1.1.2.0/TheRealTransitionRando.zip]]></Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
             <Dependency>MenuChanger</Dependency>
@@ -1466,12 +1823,12 @@ Not recommended for use in new mods.</Description>
         </Repository>
         <Integrations>
             <Integration>BugPrince</Integration>
+            <Integration>ConnectionSettingsRando</Integration>
             <Integration>ItemSync</Integration>
             <Integration>RandoMapCore</Integration>
             <Integration>RandoSettingsManager</Integration>
             <Integration>RecentItemsDisplay</Integration>
             <Integration>Scattered and Lost</Integration>
-            <Integration>ConnectionSettingsRando</Integration>
         </Integrations>
         <Authors>
             <Author>TheMathGeek_314</Author>
@@ -1540,8 +1897,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>MoreStags</Name>
         <Description>A Randomizer connection which adds new stag stations</Description>
-        <Version>1.1.2.4</Version>
-        <Link SHA256="AAB103E567748E0070834E502E0BD6E485F12C33C5C2734C5EE3641CE66413BB"><![CDATA[https://github.com/TheMathGeek314/MoreStags/releases/download/v1.1.2.4/MoreStags.zip]]></Link>
+        <Version>1.1.2.9</Version>
+        <Link SHA256="8970D2E596A24A9E8B7E4B1673EA75DBA7CB1C4A64F1E9D4D94BA6FF1613D42A"><![CDATA[https://github.com/TheMathGeek314/MoreStags/releases/download/v1.1.2.9/MoreStags.zip]]></Link>
         <Dependencies>
             <Dependency>AlreadyEnoughPlayMaker</Dependency>
             <Dependency>ItemChanger</Dependency>
@@ -1623,8 +1980,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>GeoRando</Name>
         <Description>A Randomizer connection for every individual piece of geo</Description>
-        <Version>1.0.3.0</Version>
-        <Link SHA256="2AE032A1E76116D3AC158F973B15AEA36E28A3BBA5DCF6CA9F774BC482537275"><![CDATA[https://github.com/TheMathGeek314/GeoRando/releases/download/v1.0.3.0/GeoRando.zip]]></Link>
+        <Version>1.0.3.1</Version>
+        <Link SHA256="320C1BEDBF6D75983A90A30229A457BBD73D97F85DF25EE5BDDA5F795FE54360"><![CDATA[https://github.com/TheMathGeek314/GeoRando/releases/download/v1.0.3.1/GeoRando.zip]]></Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
             <Dependency>MenuChanger</Dependency>
@@ -1736,8 +2093,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>VendorRando</Name>
         <Description>A Randomizer add-on that randomizes the physical locations of vendors</Description>
-        <Version>1.1.4.1</Version>
-        <Link SHA256="0571BB841DC5D84F8D2E542C6F1DBEEB81B308A0BE4A06F6DBD7D41BDF2B055B"><![CDATA[https://github.com/TheMathGeek314/VendorRando/releases/download/v1.1.4.1/VendorRando.zip]]></Link>
+        <Version>1.1.5.0</Version>
+        <Link SHA256="9397C0FEF8F4489E69E243833C35102C0ACAC4A6853547D2E5F18CE9482E49D1"><![CDATA[https://github.com/TheMathGeek314/VendorRando/releases/download/v1.1.5.0/VendorRando.zip]]></Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
             <Dependency>MenuChanger</Dependency>
@@ -2052,8 +2409,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>BingoGoalPack2</Name>
         <Description>Adds more granular specifications for custom BingoSync challenges</Description>
-        <Version>1.1.0.0</Version>
-        <Link SHA256="1761076D667D9A4128ABF9DDB5EAC8BA90D4F3B763D4748C828E2AA0A5D573B8"><![CDATA[https://github.com/TheMathGeek314/BingoGoalPack2/releases/download/v1.1.0.0/BingoGoalPack2.zip]]></Link>
+        <Version>1.2.0.0</Version>
+        <Link SHA256="5886A4CEF9926DC683FEC4BB9A18B912C92714A29F55AEE63E9A84E3CA6CF38C"><![CDATA[https://github.com/TheMathGeek314/BingoGoalPack2/releases/download/v1.2.0.0/BingoGoalPack2.zip]]></Link>
         <Dependencies>
             <Dependency>BingoSync</Dependency>
         </Dependencies>
@@ -2315,8 +2672,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>BingoGoalPack1</Name>
         <Description>Adds more goals to BingoSync and includes new board types</Description>
-        <Version>1.6.0.0</Version>
-        <Link SHA256="AD7131E1F7FBB8DFF4583ECD09AF880EF3B673B0E16EDA778015D66227A58AC3"><![CDATA[https://github.com/TheMathGeek314/BingoGoalPack1/releases/download/v1.6.0.0/BingoGoalPack1.zip]]></Link>
+        <Version>1.7.0.0</Version>
+        <Link SHA256="9FF7EC88396B5CC2DE4BF6AD1843FD7724F21373BE8C2DBB732E24FCC7BEFE34"><![CDATA[https://github.com/TheMathGeek314/BingoGoalPack1/releases/download/v1.7.0.0/BingoGoalPack1.zip]]></Link>
         <Dependencies>
             <Dependency>BingoSync</Dependency>
             <Dependency>Satchel</Dependency>
@@ -3228,9 +3585,9 @@ All with an incredible new soundtrack!</Description>
     <Manifest>
         <Name>QoL</Name>
         <Description>A collection of various quality of life improvements.</Description>
-        <Version>4.9.0.0</Version>
-        <Link SHA256="AE6DDF273249ED7EF75E26A5257CC2D7DE3F790230B1EAA8A57677161A65F0AC">
-            <![CDATA[https://github.com/fifty-six/HollowKnight.QoL/releases/download/v4.9/QoL.zip]]>
+        <Version>4.10.0.0</Version>
+        <Link SHA256="B0145B8484A5A3FC462CD93E5D4DD36A3D975AA1F7814828DE4387028225F908">
+            <![CDATA[https://github.com/fifty-six/HollowKnight.QoL/releases/download/v4.10/QoL.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Vasi</Dependency>
@@ -7809,6 +8166,7 @@ Enjoy!</Description>
             <![CDATA[https://github.com/ygsbzr/PathOfPureVessel/releases/download/v1.0/PathOfPureVessel.zip]]>
         </Link>
         <Dependencies>
+            <Dependency>HKTool</Dependency>
             <Dependency>Satchel</Dependency>
         </Dependencies>
         <Repository>
@@ -8203,7 +8561,7 @@ Enjoy!</Description>
             <Dependency>Satchel</Dependency>
         </Dependencies>
         <Repository>
-            <![CDATA[https://github.com/Korzer420/TheHuntIsOn]]>
+            <![CDATA[https://github.com/dplochcoder/TheHuntIsOn]]>
         </Repository>
         <Tags>
             <Tag>Gameplay</Tag>
@@ -8255,9 +8613,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>BugPrince</Name>
         <Description>A Randomizer 4 connection which combines Blue Prince mechanics with Hollow Knight transition randomizer.</Description>
-        <Version>1.5.3.0</Version>
-        <Link SHA256="a7ca29532294cd054a91908c657a0e8826fbc0ff915ccf5e9c853768d15e1906">
-            <![CDATA[https://github.com/dplochcoder/HollowKnight.BugPrince/releases/download/v1.5.3.0/BugPrince.zip]]>
+        <Version>1.5.4.0</Version>
+        <Link SHA256="6dbce68f1d5742ad5bb5356051104f94215167ba0bb5ad85b15c00dfdc598998">
+            <![CDATA[https://github.com/dplochcoder/HollowKnight.BugPrince/releases/download/v1.5.4.0/BugPrince.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Benchwarp</Dependency>
@@ -8286,9 +8644,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>DarknessRandomizer</Name>
         <Description>A Rando 4 connection to randomize the dark corners of Hallownest.</Description>
-        <Version>1.5.2.0</Version>
-        <Link SHA256="cb39db950dfb7760511cf88a9c06fa2329e43339e18353656ca37e308c7f4c5a">
-            <![CDATA[https://github.com/dplochcoder/HollowKnight.DarknessRandomizer/releases/download/v1.5.2.0/DarknessRandomizer.zip]]>
+        <Version>1.5.3.0</Version>
+        <Link SHA256="9267b012230b3c59f8a7c2432cdcecad73c6391afe9ea0bc154fe25055a6b758">
+            <![CDATA[https://github.com/dplochcoder/HollowKnight.DarknessRandomizer/releases/download/v1.5.3.0/DarknessRandomizer.zip]]>
         </Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
@@ -8335,9 +8693,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>Knight of Nights</Name>
         <Description>A mod for the Holloween 2025 plando, with some rando integration.</Description>
-        <Version>2.0.9.0</Version>
-        <Link SHA256="10a903f78d3ed2aa311a0b7c6463882db2b4d2b348d9be82642dfcdc5faa44c1">
-            <![CDATA[https://github.com/dplochcoder/HollowKnight.KnightOfNights/releases/download/v2.0.9.0/KnightOfNights.zip]]>
+        <Version>2.0.10.0</Version>
+        <Link SHA256="90d4d2f02513d88d9f06151dbd9a59c2f9156c5cb615634acf1314690cd7000a">
+            <![CDATA[https://github.com/dplochcoder/HollowKnight.KnightOfNights/releases/download/v2.0.10.0/Knight.of.Nights.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Benchwarp</Dependency>
@@ -8367,9 +8725,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>MoreDoors</Name>
         <Description>A Rando 4 connection which adds more locked doors to Hallownest.</Description>
-        <Version>3.4.2.0</Version>
-        <Link SHA256="26d3d861b39d04bdb5e324a5859cc82f0d6c41522e85d762ad0c844117f17a0e">
-            <![CDATA[https://github.com/dplochcoder/HollowKnight.MoreDoors/releases/download/v3.4.2.0/MoreDoors.zip]]>
+        <Version>3.4.3.0</Version>
+        <Link SHA256="66d19cb7002b500a47012f00f79efb35545dc21e797cc5712ef3cb6f7838b3ee">
+            <![CDATA[https://github.com/dplochcoder/HollowKnight.MoreDoors/releases/download/v3.4.3.0/MoreDoors.zip]]>
         </Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
@@ -8397,9 +8755,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>PurenailCore</Name>
         <Description>Common utilities and interop for Purenail mods</Description>
-        <Version>2.1.1.0</Version>
-        <Link SHA256="631dcebd371253e83cebd0b41e90ca596fad523625e5b98ac66a39ffb0d842fe">
-            <![CDATA[https://github.com/dplochcoder/HollowKnight.PurenailCore/releases/download/v2.1.1.0/PurenailCore.zip]]>
+        <Version>2.2.1.0</Version>
+        <Link SHA256="ebe50b2a3f77328af686509822bd002729c9df80cab9f2404bdaadf5c0947831">
+            <![CDATA[https://github.com/dplochcoder/HollowKnight.PurenailCore/releases/download/v2.2.1.0/PurenailCore.zip]]>
         </Link>
         <Dependencies>
             <Dependency>RandomizerCore.Json</Dependency>
@@ -8408,13 +8766,16 @@ Enjoy!</Description>
         <Repository>
             <![CDATA[https://github.com/dplochcoder/HollowKnight.PurenailCore]]>
         </Repository>
+        <Authors>
+            <Author>Purenail</Author>
+        </Authors>
     </Manifest>
     <Manifest>
         <Name>Scattered and Lost</Name>
         <Description>Celeste-themed content mod, expanding Bretta's hut</Description>
-        <Version>1.6.6.0</Version>
-        <Link SHA256="792f81e27d30f74df5cb87ee8b59e09fb5bff20dc97251a054588f1e3f210a78">
-            <![CDATA[https://github.com/dplochcoder/HollowKnight.ScatteredAndLost/releases/download/v1.6.6.0/Scattered.and.Lost.zip]]>
+        <Version>1.6.7.0</Version>
+        <Link SHA256="36e135b964f11f429933fdf5838bb994c1688de3524da338e9330d88d5a2ec45">
+            <![CDATA[https://github.com/dplochcoder/HollowKnight.ScatteredAndLost/releases/download/v1.6.7.0/Scattered.and.Lost.zip]]>
         </Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
@@ -8493,9 +8854,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>SpoilerViewerMod</Name>
         <Description>Provides a Java GUI for navigating the spoiler log of randos or plandos. Requires Java to be installed.</Description>
-        <Version>2.13.0.0</Version>
-        <Link SHA256="5b1e276ed3affd88126f4847a96ea81359179252f586a1174cfd5dee949c2e8c">
-            <![CDATA[https://github.com/dplochcoder/hkspoilerviewer/releases/download/v2.13.0/SpoilerViewerMod.zip]]>
+        <Version>2.13.1.0</Version>
+        <Link SHA256="a6d987c43f9ccfcd1ee8dbac4123d79fa18981d24619d5e19dfd1e973a7c0adc">
+            <![CDATA[https://github.com/dplochcoder/hkspoilerviewer/releases/download/v2.13.1.0/SpoilerViewerMod.zip]]>
         </Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
@@ -8518,9 +8879,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>TreasureHunt</Name>
         <Description>A Randomizer 4 connection fro a semi-spoiler format.</Description>
-        <Version>1.7.3.0</Version>
-        <Link SHA256="4015ee3c26d8f9c459a0dac078b9f4cede7542a89c6c6906b7eedc8ee7e2fc63">
-            <![CDATA[https://github.com/dplochcoder/HollowKnight.TreasureHunt/releases/download/v1.7.3.0/TreasureHunt.zip]]>
+        <Version>1.7.4.0</Version>
+        <Link SHA256="3249585cfa8b56716b29d4303b9345ff4fcb688260687cf5a27ebc6f8415269d">
+            <![CDATA[https://github.com/dplochcoder/HollowKnight.TreasureHunt/releases/download/v1.7.4.0/TreasureHunt.zip]]>
         </Link>
         <Dependencies>
             <Dependency>ConnectionMetadataInjector</Dependency>
@@ -8575,9 +8936,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>MapChanger</Name>
         <Description>A library for map mods.</Description>
-        <Version>1.3.11.0</Version>
-        <Link SHA256="0EC9097AE010CCBC68304BD337F133099DB79DA4BE58737B863E488726C0911D">
-            <![CDATA[https://github.com/syyePhenomenol/MapChanger/releases/download/v1.3.11/MapChanger.zip]]>
+        <Version>1.3.12.0</Version>
+        <Link SHA256="A01A05560D46F680ADDEA289BA7A0ECCCF3B5E026D60090CFE97E81333E928A1">
+            <![CDATA[https://github.com/syyePhenomenol/MapChanger/releases/download/v1.3.12/MapChanger.zip]]>
         </Link>
         <Dependencies>
             <Dependency>MagicUI</Dependency>
@@ -8601,9 +8962,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>RandoMapMod</Name>
         <Description>A Randomizer 4 overhaul of the World Map to help find item and transition checks.</Description>
-        <Version>3.6.8.0</Version>
-        <Link SHA256="E373C31A35755608AC282934E1CB603D194E72BB23B4C39BC9EF0617C30573FA">
-            <![CDATA[https://github.com/syyePhenomenol/RandoMapMod/releases/download/v3.6.8/RandoMapMod.zip]]>
+        <Version>3.6.9.0</Version>
+        <Link SHA256="CCE0AA749672B509F094034A59ECF7C512401B185090E18F15517DDFA00B926E">
+            <![CDATA[https://github.com/syyePhenomenol/RandoMapMod/releases/download/v3.6.9/RandoMapMod.zip]]>
         </Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
@@ -9226,9 +9587,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>BingoSync</Name>
         <Description>A Hollow Knight mod that automatically marks squares on bingosync.com</Description>
-        <Version>1.4.5.5</Version>
-        <Link SHA256="4E9B6228EEA32181C176FC1A131496BD54D247E1ED3A8CCC8466392CAE3ED332">
-            <![CDATA[https://github.com/pedroteosousa/HollowKnight.BingoSync/releases/download/1.4.5.5/BingoSync.zip]]>
+        <Version>1.6.2.3</Version>
+        <Link SHA256="AE7D3CAD67AC05F3E33FD43AF2A21495099C8FEE26A254FB83C48E0EC8F1CD95">
+            <![CDATA[https://github.com/pedroteosousa/HollowKnight.BingoSync/releases/download/1.6.2.3/BingoSync.zip]]>
         </Link>
         <Dependencies>
             <Dependency>MagicUI</Dependency>
@@ -9246,9 +9607,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>BingoAdvancedCustomGeneration</Name>
         <Description>A mod allowing for more complex board generation using BingoSync</Description>
-        <Version>1.1.1.0</Version>
-        <Link SHA256="F3E197241B3D885AA6A661A90CCE323498819D80698191C6EB991846840090A7">
-            <![CDATA[https://github.com/TheRealAlph4/HollowKnight.BingoAdvancedCustomGeneration/releases/download/v1.1.1.0/BingoAdvancedCustomGeneration.zip]]>
+        <Version>1.2.1.2</Version>
+        <Link SHA256="160C883EDBE7295D9A09D7EFDBB22006208FDA74151CF254DC7B0292A7EFF7F2">
+            <![CDATA[https://github.com/TheRealAlph4/HollowKnight.BingoAdvancedCustomGeneration/releases/download/v1.2.1.2/BingoAdvancedCustomGeneration.zip]]>
         </Link>
         <Dependencies>
             <Dependency>BingoSync</Dependency>
@@ -9263,9 +9624,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>BingoGoalPackGrubDay</Name>
         <Description>A goal pack that adds automarking for 6 new goals for the 2026 Grub Day bingy events</Description>
-        <Version>1.0.0.0</Version>
-        <Link SHA256="AC654D9A52FF366842103B2687936672A7615C8203A6F32EFC4351BFFCDBADE2">
-            <![CDATA[https://github.com/TheRealAlph4/HollowKnight.BingoGoalPackGrubDay/releases/download/v1.0.0.0/BingoGoalPackGrubDay.zip]]>
+        <Version>1.1.0.0</Version>
+        <Link SHA256="228AFAB8322350CDD6FEAA6A829036CCFC9826348DC4CD0736D752A7150A11B1">
+            <![CDATA[https://github.com/TheRealAlph4/HollowKnight.BingoGoalPackGrubDay/releases/download/v1.1.0.0/BingoGoalPackGrubDay.zip]]>
         </Link>
         <Dependencies>
             <Dependency>BingoSync</Dependency>
@@ -10722,9 +11083,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>ReplayLogger</Name>
         <Description>ReplayLoger is a mod that was created to verify the legitimacy of player challenge runs.</Description>
-        <Version>1.1.0.6</Version>
-        <Link SHA256="29ed3e8c93b8150751b7b8d2b7c4df6e309a13450152199408940bc5b77727ac">
-            <![CDATA[https://github.com/NightFuryoOo/ReplayLogger/releases/download/v1.1.0.6/ReplayLogger.zip]]>
+        <Version>2.0.0.2</Version>
+        <Link SHA256="557e6e9553bbfbac686bdb67c61f5052ba38b0ce483138c122d144a8159c0a44">
+            <![CDATA[https://github.com/NightFuryoOo/ReplayLogger/releases/download/v2.0.0.2/ReplayLogger.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Satchel</Dependency>
@@ -10732,6 +11093,9 @@ Enjoy!</Description>
         <Repository>
             <![CDATA[https://github.com/NightFuryoOo/ReplayLogger]]>
         </Repository>
+        <Tags>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
         <Authors>
             <Author>NightFuryo3o</Author>
             <Author>Egir</Author>
@@ -10742,9 +11106,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>GodhomeQoL</Name>
         <Description>This mod is a large collection of tools designed to help challenge runners with their tasks.</Description>
-        <Version>1.0.1.3</Version>
-        <Link SHA256="a5fc55e3987251b66eec364bfb053be34826b4ab1801b98b1cace4e1a9fdab45">
-            <![CDATA[https://github.com/NightFuryoOo/GodhomeQoL/releases/download/v1.0.1.3/GodhomeQoL.zip]]>
+        <Version>2.1.0.0</Version>
+        <Link SHA256="1cda8026dce1eacb11711678869ffb0c86f7febdbddeedc137bc2be22d2adf74">
+            <![CDATA[https://github.com/NightFuryoOo/GodhomeQoL/releases/download/v2.1.0.0/GodhomeQoL.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Osmi</Dependency>
@@ -10764,9 +11128,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>HKBattle</Name>
         <Description>HKBattle is a Hollow Knight mod for solo practice and competitive boss and Pantheon challenges.</Description>
-        <Version>1.0.0.3</Version>
-        <Link SHA256="cd361771daaacb00f6cbc8744298a76015f78349ea9ac2b2effde25531ded0c6">
-            <![CDATA[https://github.com/NightFuryoOo/HKBattle/releases/download/v1.0.0.3/HKBattle.zip]]>
+        <Version>1.0.0.4</Version>
+        <Link SHA256="061cbb74b8a0b2598ffe94c0c885aa8963cb5d77fa0163fe3153cf83db34c2f4">
+            <![CDATA[https://github.com/NightFuryoOo/HKBattle/releases/download/v1.0.0.4/HKBattle.zip]]>
         </Link>
         <Dependencies />
         <Repository>
@@ -10850,9 +11214,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>RandoMapCore</Name>
         <Description>A library for RandoMapMod and ArchipelagoMapMod.</Description>
-        <Version>1.0.19.0</Version>
-        <Link SHA256="C8CAEC5FD204DB61006366C6B01478B91B2163090394CF2D56A7801AC44A5C73">
-            <![CDATA[https://github.com/syyePhenomenol/RandoMapCore/releases/download/v1.0.19/RandoMapCore.zip]]>
+        <Version>1.0.20.0</Version>
+        <Link SHA256="FD4695A0641F3167AB27FACDA9D5D19C3F16361D849AB2BA96158401127A010C">
+            <![CDATA[https://github.com/syyePhenomenol/RandoMapCore/releases/download/v1.0.20/RandoMapCore.zip]]>
         </Link>
         <Dependencies>
             <Dependency>ConnectionMetadataInjector</Dependency>
@@ -11081,9 +11445,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>Architect</Name>
         <Description>A Hollow Knight level editor mod, easily make and share custom levels with an in-game level editor and level sharer.</Description>
-        <Version>3.37.0.2</Version>
-        <Link SHA256="33ad40bd6e29643814c787844ae2456160493ddc4488c8d3dfaee2e2a10e3b53">
-            <![CDATA[https://github.com/cometcake575/Architect-HK/releases/download/3.37.0.2/Architect.zip]]>
+        <Version>3.41.0.0</Version>
+        <Link SHA256="c948266dcd1621ee6ac01f14ac22f32acf8e8f92c6744f232514aa111d316547">
+            <![CDATA[https://github.com/cometcake575/Architect-HK/releases/download/3.41.0.0/Architect.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Satchel</Dependency>
@@ -11176,9 +11540,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>UltimateChickenKnight</Name>
         <Description>Ultimate Chicken Horse in Hollow Knight, using HKMP and the Architect mod.</Description>
-        <Version>4.0.12.0</Version>
-        <Link SHA256="aea1283e48d030d541786e0dbac0d7799c80b457d66bfdf72850e738c5da0441">
-            <![CDATA[https://github.com/cometcake575/UltimateChickenKnight/releases/download/1.0.12.0/UltimateChickenKnight.zip]]>
+        <Version>2.0.1.0</Version>
+        <Link SHA256="2a6aee33bd0e4bfb3ed99c90cc51b53edc681d0594b99f3b83e4c5cf5fd8788b">
+            <![CDATA[https://github.com/cometcake575/UltimateChickenKnight/releases/download/2.0.1.0/UltimateChickenKnight.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Architect</Dependency>
@@ -11253,10 +11617,10 @@ Enjoy!</Description>
     </Manifest>
     <Manifest>
         <Name>CustomizableAbilities</Name>
-        <Description>Mod that allows you to customize abilities: negative and fractional nail; the amount of SOUL received from nail hits; nail cooldown; damage (also negative and fractional) and the amount of SOUL received from dream nail; spells and other abilities. Negative damage heals enemies.</Description>
-        <Version>1.3.4.1</Version>
-        <Link SHA256="ce975c343efc70596115ef0c3f3da7254e6f4fc272f521699aec0b37697adb5e">
-            <![CDATA[https://github.com/kon4ino/CustomizableAbilities/releases/download/1.3.4.1/CustomizableNailDamage.zip]]>
+        <Description>Mod that allows you to change the abilities: positive, negative and fractional nail damage; nail cooldown; amount of SOUL gained from nail hits; dream nail damage and SOUL gain; spells damage; crystal dash damage; focus cost and focus time. Negative damage heals enemies.</Description>
+        <Version>1.5.0.1</Version>
+        <Link SHA256="6951d17a3b07d92de8618cae6a0263ac5b9ef550a8a12e3b246814074b54c270">
+            <![CDATA[https://github.com/kon4ino/CustomizableAbilities/releases/download/1.5.0.1/CustomizableNailDamage.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Satchel</Dependency>
@@ -11382,7 +11746,7 @@ Enjoy!</Description>
     </Manifest>
     <Manifest>
         <Name>OWO_HollowKnight</Name>
-        <Description>A mod that allows the integration of OWO Skin haptic device with HK</Description>
+        <Description>[STEAM ONLY] A mod that allows the integration of OWO Skin haptic device with HK</Description>
         <Version>1.0.0.0</Version>
         <Link SHA256="c40041b5733d3fce3f54cbbfddad63075b34999edebe550aa0970194de9ebe96">
             <![CDATA[https://github.com/OWODevelopers/OWO_HollowKnight/releases/download/1.0.0/OWO_HollowKnight.zip]]></Link>
@@ -11471,9 +11835,9 @@ Enjoy!</Description>
         <Name>Pale Court Charms</Name>
         <Description>Adds charms from Pale Court. Made to allow compatibility with mods that don't work with the main Pale Court. Works with Randomizer and Transcendence.
         Do not use with Pale Court,as both mods add the same charms.</Description>
-        <Version>1.4.0.0</Version>
-        <Link SHA256="3d877111f06a8febae07b72d582856b5d39234bbe2618df76f7eb9c9e770f684">
-            <![CDATA[https://github.com/Roma-337/PaleCourtCharms/releases/download/v1.4.0/PaleCourtCharms.zip]]>
+        <Version>1.4.1.0</Version>
+        <Link SHA256="0218d143fb89df88afb21548fab6db382a5bcf6289cde724d9e7b1f3e5837aa8">
+            <![CDATA[https://github.com/Roma-337/PaleCourtCharms/releases/download/v1.4.1/PaleCourtCharms.zip]]>
         </Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
@@ -12440,9 +12804,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>MendBreakables</Name>
         <Description>Repairs certain breakable objects</Description>
-        <Version>1.0.0.0</Version>
-        <Link SHA256="87d1abed4c3d9f033dd71534182dbff2bb828780f370a790e76dfe6f0c03fc90">
-            <![CDATA[https://github.com/danielstegink/HollowKnight.MendBreakables/releases/download/1.0.0.0/MendBreakables.zip]]>
+        <Version>1.0.1.0</Version>
+        <Link SHA256="5C4C95EE414F7C99F73FB3EE44E457F31DA97942F9AFF381787D02E40FEDC566">
+            <![CDATA[https://github.com/danielstegink/HollowKnight.MendBreakables/releases/download/1.0.1.0/MendBreakables.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Satchel</Dependency>
@@ -12714,9 +13078,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>RespawnPoint Manager</Name>
         <Description>Spawnpoint manager that tracks, saves, render and switches player checkpoints across scenes with quick reset, preset system and custom spawn control</Description>
-        <Version>1.3.0.0</Version>
-        <Link SHA256="01ca59e9f54de1c9c23385db23c1a96edfb8fbf01a371450719cc297734fa5f4">
-            <![CDATA[https://github.com/Ishmael-GameDev/Respawn-Point-Manager/releases/download/v3/RespawnPointManager.dll]]>
+        <Version>1.4.0.0</Version>
+        <Link SHA256="db9f0f32701d998c637b9857c8ce58473bd5f1b5aaeac7b710f467baf9a0253e">
+            <![CDATA[https://github.com/Ishmael-GameDev/Respawn-Point-Manager/releases/download/v4/RespawnPointManager.dll]]>
         </Link>
         <Dependencies>
             <Dependency>Satchel</Dependency>
@@ -12724,6 +13088,9 @@ Enjoy!</Description>
         <Repository>
             <![CDATA[https://github.com/Ishmael-GameDev/Respawn-Point-Manager]]>
         </Repository>
+        <ReadMe>
+            <![CDATA[https://github.com/Ishmael-GameDev/Respawn-Point-Manager/blob/main/ReadMe.md]]>
+        </ReadMe>
         <Tags>
             <Tag>Utility</Tag>
         </Tags>
@@ -12933,10 +13300,10 @@ Enjoy!</Description>
     </Manifest>
     <Manifest>
         <Name>Teleport Master</Name>
-        <Description>Highlights rooms tracked by DecorationMaster/Architect and teleport there instantly, supports Full Map mode, and plays nicely with Additional Maps. </Description>
-        <Version>1.0.0.0</Version>
-        <Link SHA256="d79ecf1f55b55a95d8d5c1e4385b4dd6233669a9e5be52225c231742e7eec35b">
-            <![CDATA[https://github.com/Ishmael-GameDev/Teleport-Master/releases/download/v1/TeleportMaster.dll]]>
+        <Description>Teleport to any room by clicking it on the map, highlight rooms with DecorationMaster/Architect decorations or a custom palette, and use Full Map mode with Additional Maps support. With HKMP, the host can disable teleport or take away maps for all players. </Description>
+        <Version>1.5.0.0</Version>
+        <Link SHA256="dd2a1b08d61463b815b4bbd9453e9a63ca497459f1b75d58ec94307051dfcdce">
+            <![CDATA[https://github.com/Ishmael-GameDev/Teleport-Master/releases/download/v1.5/TeleportMaster.dll]]>
         </Link>
         <Dependencies>
             <Dependency>MapChanger</Dependency>
@@ -12947,12 +13314,17 @@ Enjoy!</Description>
         <Repository>
             <![CDATA[https://github.com/Ishmael-GameDev/Teleport-Master]]>
         </Repository>
+        <ReadMe>
+            <![CDATA[https://github.com/Ishmael-GameDev/Teleport-Master/blob/main/ReadMe.md]]>
+        </ReadMe>
         <Integrations>
             <Integration>DecorationMaster</Integration>
             <Integration>ArchitectLegacy</Integration>
             <Integration>Architect</Integration>
+            <Integration>HKMP</Integration>
         </Integrations>
         <Tags>
+            <Tag>Gameplay</Tag>
             <Tag>Utility</Tag>
         </Tags>
         <Authors>
@@ -12961,10 +13333,10 @@ Enjoy!</Description>
     </Manifest>
     <Manifest>
         <Name>GlobalList Atlas</Name>
-        <Description>Connects to the community's global spreadsheet archive of fan-made rated maps. Browse and filter maps by editor, tags, rating and verification status, then download, install, and launch them directly from an in-game menu — including required editors and public mods.</Description>
-        <Version>1.5.0.0</Version>
-        <Link SHA256="e565835d4281cc7da6206878d081d9c938f4a12d8d0f97c63d3371fa39283c05">
-            <![CDATA[https://github.com/Ishmael-GameDev/GlobalList-Atlas/releases/download/v1.5/GlobalListAtlas.dll]]>
+        <Description>Connects to the community's global spreadsheet archive of fan-made rated maps and the public Architect server catalog. Browse and filter maps by editor, tags, rating, verification status and league, then download, install and launch them from an in-game menu, including required editors and public mods.</Description>
+        <Version>2.6.0.0</Version>
+        <Link SHA256="c3206dab1f2069318167df2f9de119ed90ed94841f8e788466664111f14cd291">
+            <![CDATA[https://github.com/Ishmael-GameDev/GlobalList-Atlas/releases/download/v2.6/GlobalListAtlas.dll]]>
         </Link>
         <Dependencies />
         <Repository>
@@ -12977,6 +13349,8 @@ Enjoy!</Description>
             <Integration>DecorationMaster</Integration>
             <Integration>ArchitectLegacy</Integration>
             <Integration>Architect</Integration>
+            <Integration>Teleport Master</Integration>
+            <Integration>HKMP</Integration>
         </Integrations>
         <Tags>
             <Tag>Utility</Tag>
@@ -13103,11 +13477,54 @@ Enjoy!</Description>
         </Authors>
     </Manifest>
     <Manifest>
-        <Name>HKMP.Timer</Name>
-        <Description>Synchronized timer for Hollow Knight multiplayer through HKMP.</Description>
+        <Name>BetterScreenShot</Name>
+        <Description>Press Print Screen to freeze the game, zoom out up to ×25, and save any area of the room at full resolution to a file or the clipboard. </Description>
         <Version>1.0.0.0</Version>
-        <Link SHA256="a296e6679cd8c6a0a524613873af33c2137a53d538510bdbad988abb5f2d413e">
-            <![CDATA[https://github.com/aristocrat27/HKMP.Timer/releases/download/Release/HKMP.Timer.zip]]>
+        <Link SHA256="2d22fe7934c69bdcb0cc92f3ad1934fe7acea9c2f5cba94467f24885618498a2">
+            <![CDATA[https://github.com/Ishmael-GameDev/BetterScreenShot/releases/download/v1/BetterScreenShot.dll]]>
+        </Link>
+        <Dependencies />
+        <Repository>
+            <![CDATA[https://github.com/Ishmael-GameDev/BetterScreenShot]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://github.com/Ishmael-GameDev/BetterScreenShot/blob/main/ReadMe.md]]>
+        </ReadMe>
+        <Tags>
+            <Tag>Utility</Tag>
+        </Tags>
+        <Authors>
+            <Author>Ishmael</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>HKMP.Rounds</Name>
+        <Description>An HKMP addon that adds a round-based system, automatic round starts, and PvP win statistics.</Description>
+        <Version>2.0.0.0</Version>
+        <Link SHA256="07bdaace477b9b14b19226d42da0c6e4c00da94512412be11690ef2bccd1d64f">
+            <![CDATA[https://github.com/aristocrat27/HKMP.Rounds/releases/download/2.0.0.0/HKMP.Rounds.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>HKMP</Dependency>
+            <Dependency>Satchel</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/aristocrat27/HKMP.Rounds]]>
+        </Repository>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>Utility</Tag>
+        </Tags>
+        <Authors>
+            <Author>Aristocrat</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>HKMP.Timer</Name>
+        <Description>Synchronized timer/stopwatch for Hollow Knight multiplayer through HKMP.</Description>
+        <Version>1.2.0.0</Version>
+        <Link SHA256="d3e513699b0208975ccd077a574726fc035dd6ee806f2cdd6fd4db787772841c">
+            <![CDATA[https://github.com/aristocrat27/HKMP.Timer/releases/download/1.2.0.0/HKMP.Timer.zip]]>
         </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
@@ -13125,25 +13542,399 @@ Enjoy!</Description>
         </Authors>
     </Manifest>
     <Manifest>
-        <Name>OneShot PvP</Name>
-        <Description>A fast-paced Hollow Knight PvP mod where players fight with 1 HP and limited spell casts.</Description>
+        <Name>MusicShuffle</Name>
+        <Description>Shuffles the soundtrack around randomly.</Description>
+        <Version>1.0.1.0</Version>
+        <Link SHA256="6087ce0199238b9738846c1af1f3f9f9e2d152f26bbe7e876cb0aab755b6601d">
+            <![CDATA[https://github.com/thoughthouse/HollowKnight.MusicShuffle/releases/download/1.0.2.0/MusicShuffle.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>Osmi</Dependency>
+            <Dependency>Satchel</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/thoughthouse/HollowKnight.MusicShuffle]]>
+        </Repository>
+        <Tags>
+            <Tag>Cosmetic</Tag>
+        </Tags>
+    </Manifest>
+    <Manifest>
+        <Name>HollowKnightTAS</Name>
+        <Description>A TAS toolkit for Hollow Knight with a visual Studio editor, frame-by-frame input editing, recording and replay, timeline branching, MP4 export, and local control for AI agents and scripts. Windows only.</Description>
+        <Version>0.1.7.0</Version>
+        <Link SHA256="af993061af51ef7ed12804704dec0fbf250f06e8a519e395d2dc1a3f243ce58f">
+            <![CDATA[https://github.com/windplusflower/HollowKnightTASMod/releases/download/v0.1.7/HollowKnightTAS.zip]]>
+        </Link>
+        <Dependencies />
+        <Repository>
+            <![CDATA[https://github.com/windplusflower/HollowKnightTASMod]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://raw.githubusercontent.com/windplusflower/HollowKnightTASMod/main/README.en.md]]>
+        </ReadMe>
+        <Issues>
+            <![CDATA[https://github.com/windplusflower/HollowKnightTASMod/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>LLM-Assisted</Tag>
+            <Tag>Utility</Tag>
+        </Tags>
+        <Authors>
+            <Author>Windflower</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>VocesDelVacio</Name>
+        <Description>Mod de doblaje al español latino para Hollow Knight</Description>
         <Version>1.0.0.0</Version>
-        <Link SHA256="dacd9d0b0fbdd6b149136a440a5131b42f2e2bc278a11b63345114207e349f7b">
-            <![CDATA[https://github.com/aristocrat27/OneShot-PvP/releases/download/Release/OneShot_PvP.zip]]>
+        <Link SHA256="558EE0C1342A7A0AB95FD1E335308110D6466CF0BA6BA7DB4DED597648B6A2D5">
+            <![CDATA[https://github.com/smartmovil825-beep/VocesdelVacio/releases/download/1.0.0.0/VocesdelVacio.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>Satchel</Dependency>
+            <Dependency>Core.FsmUtil</Dependency>
+            <Dependency>HKMirror</Dependency>
+            <Dependency>SFCore</Dependency>
+            <Dependency>FrogCore</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/smartmovil825-beep/VocesdelVacio]]>
+        </Repository>
+        <Tags>
+            <Tag>Gameplay</Tag>
+        </Tags>
+        <Authors>
+            <Author>Z-LIVE</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>mahoraga-wheel</Name>
+        <Description>Hollow Knight mod that replaces the Absolute Radiance halo with mahogara's wheel</Description>
+        <Version>1.1.0.0</Version>
+        <Link SHA256="0a7c7d6028e42d2fffcb3ec92562c3c7fd0ff76de3a7542e42100a56d090ed35"><![CDATA[https://github.com/OsHK00/mahoraga-halo/releases/download/v1.1.0/mahoraga-halo.zip]]></Link>
+        <Dependencies>
+            <Dependency>Satchel</Dependency>
+            <Dependency>ModCommon</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/OsHK00/mahoraga-halo]]>
+        </Repository>
+        <Issues>
+            <![CDATA[https://github.com/OsHK00/mahoraga-halo/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Cosmetic</Tag>
+        </Tags>
+        <Authors>
+            <Author>OscarHK</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>Hollow Knight Native Rumble — macOS</Name>
+        <DisplayName>Hollow Knight Native Rumble — macOS</DisplayName>
+        <Description>Native macOS controller rumble for Hollow Knight 1.5.78.11833. Works through Rosetta. Tested with 8BitDo Ultimate 2. Supports only macOS builds.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="8093aaf4b64a12127abdc13e127db562dc53b0155cf5f796bd6757c4ff42c87d"><![CDATA[https://github.com/Last1kkk/hollow-knight-native-rumble/releases/download/v1.0.0/Hollow-Knight-Native-Rumble-v1.0.0.zip]]></Link>
+        <Dependencies/>
+        <Repository><![CDATA[https://github.com/Last1kkk/hollow-knight-native-rumble]]></Repository>
+        <Issues><![CDATA[https://github.com/Last1kkk/hollow-knight-native-rumble/issues]]></Issues>
+        <Authors>
+            <Author>Last1kkk</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>Hollow Knight 8-Player Co-op</Name>
+        <DisplayName>Hollow Knight 8-Player Co-op</DisplayName>
+        <Description>Local co-op for up to 8 players, with independent controls, charms and roles, shared progression, and configurable PvP arenas.</Description>
+        <Version>0.11.2.0</Version>
+        <Link SHA256="62FB936525F5A6A704A3C6854CBFC289C258F3DFD84A0148DEE4732BA9EDCB8A"><![CDATA[https://github.com/RaulSB-code/HollowKnight-Local8/releases/download/v0.11.2/HollowKnightLocal8-v0.11.2.zip]]></Link>
+        <Dependencies />
+        <Repository><![CDATA[https://github.com/RaulSB-code/HollowKnight-Local8]]></Repository>
+        <ReadMe><![CDATA[https://raw.githubusercontent.com/RaulSB-code/HollowKnight-Local8/main/README.md]]></ReadMe>
+        <Issues><![CDATA[https://github.com/RaulSB-code/HollowKnight-Local8/issues]]></Issues>
+        <Integrations>
+            <Integration>Custom Knight</Integration>
+        </Integrations>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>RaulSB-code</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>Bullshittery</Name>
+        <DisplayName>Bullshittery</DisplayName>
+        <Description>Adds probably the most random features you've ever seen, ranging from simple features to jawdropping bullshit</Description>
+        <Version>1.5.69.5</Version>
+        <Link SHA256="e8fc9f3a2ea38ce902b505e22580e7bd767b9b3e18d1a6e979855e4529a9e4f8"><![CDATA[https://github.com/ChadMcOrgans2022/Bullshittery/releases/download/v1.5.69.5/Bullshittery.1.5.69.5.zip]]></Link>
+        <Dependencies/>
+        <Repository>
+            <![CDATA[https://github.com/ChadMcOrgans2022/Bullshittery]]>
+        </Repository>
+        <Issues>
+            <![CDATA[https://github.com/ChadMcOrgans2022/Bullshittery/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>Joke</Tag>
+        </Tags>
+        <Authors>
+            <Author>MuffinCakes65</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>HKMP.List</Name>
+        <Description>An HKMP addon for displaying the player list and managing host settings.</Description>
+        <Version>1.1.0.0</Version>
+        <Link SHA256="7ebc40f079b4784e91b6ca88a5635232397389c3928d78efc60a456ee6fdb2ef">
+            <![CDATA[https://github.com/aristocrat27/HKMP.List/releases/download/1.1.0.0/HKMP.List.zip]]>
         </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
         </Dependencies>
         <Repository>
-            <![CDATA[https://github.com/aristocrat27/OneShot-PvP]]>
+            <![CDATA[https://github.com/aristocrat27/HKMP.List]]>
         </Repository>
+<Integrations>
+        <Integration>HKMP.Rounds</Integration>
+        <Integration>HKMP.MoreTeams</Integration>
+    </Integrations>
         <Tags>
-            <Tag>Gameplay</Tag>
+            <Tag>Accessibility</Tag>
             <Tag>Utility</Tag>
         </Tags>
         <Authors>
             <Author>Aristocrat</Author>
-            <Author>Bobry Cola</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>GreenKnight</Name>
+        <DisplayName>Green Knight</DisplayName>
+        <Description>A mod which literally just makes the Knight green</Description>
+        <Version>1.0.255.0</Version>
+        <Link SHA256="d2c8879f72128b5e514c03ae9929077a8ad19f6f0627bf4ee953fa2e2d65beee"><![CDATA[https://github.com/ChadMcOrgans2022/GreenKnight/releases/download/v1.0.255.0/GreenKnight.1.0.255.0.zip]]></Link>
+        <Dependencies/>
+        <Repository>
+            <![CDATA[https://github.com/ChadMcOrgans2022/GreenKnight]]>
+        </Repository>
+        <Issues>
+            <![CDATA[https://github.com/ChadMcOrgans2022/GreenKnight/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>Joke</Tag>
+        </Tags>
+        <Authors>
+            <Author>MuffinCakes65</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>HKMP.Spectator</Name>
+        <Description>An HKMP addon that adds a spectator mode, free-cam, player tracking, and integration with HKMP.Rounds.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="f599994ca2fa5e7c814815b277c722546596da8978701508fd3b7f1a48d65b47">
+            <![CDATA[https://github.com/aristocrat27/HKMP.Spectator/releases/download/Release/HKMP.Spectator.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>HKMP</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/aristocrat27/HKMP.Spectator]]>
+        </Repository>
+<Integrations>
+        <Integration>HKMP.Rounds</Integration>
+    </Integrations>
+        <Tags>
+            <Tag>Accessibility</Tag>
+            <Tag>Utility</Tag>
+        </Tags>
+        <Authors>
+            <Author>Aristocrat</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>Champion's Shell</Name>
+        <Description>Adds Champion's Shell, a 1-notch charm found in Dirtmouth that shows enemy health bars. Upgrade it at the Nailsmith with geo and relics to deal bonus nail damage to nearly dead enemies.</Description>
+        <Version>0.1.0.0</Version>
+        <Link SHA256="67250a8705919b00fe9ff682241c7544b1221fbbfd07370bfddd52d85f49d4e6"><![CDATA[https://github.com/owenqren/Champion-s-Shell/releases/download/v0.1.0/ChampionsShell.zip]]></Link>
+        <Dependencies>
+            <Dependency>SFCore</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/owenqren/Champion-s-Shell]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://github.com/owenqren/Champion-s-Shell/raw/refs/heads/main/README.md]]>
+        </ReadMe>
+        <Issues>
+            <![CDATA[https://github.com/owenqren/Champion-s-Shell/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Charm</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>owenqren</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>GeoShare</Name>
+        <Description>Allows players to transfer Geo in HKMP lobbies using chat commands.</Description>
+        <Version>0.9.0.0</Version>
+        <Link SHA256="F0D0A36AF2E563EBC2DFD9C5D9C99F9B6D1DE71E8837417E37101F3FC37F8241">https://github.com/Euktop/HKMP-GeoShare/releases/download/v0.9.0-beta/GeoShare.zip</Link>
+        <Dependencies>
+            <Dependency>HKMP</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/Euktop/HKMP-GeoShare]]>
+        </Repository>
+        <Tags>
+            <Tag>Gameplay</Tag>
+        </Tags>
+        <Authors>
+            <Author>Euktop</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>QoL.Lite</Name>
+        <DisplayName>Quality of Life Lite</DisplayName>
+        <Description>A range of quality of life changes that are valid for Team Hitless no hit runs.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="86ebc74accc9e6669f19fa27237c6d2ee8f3f1babf8ddcf31926e374038ae0a6"><![CDATA[https://github.com/kyleanderror13/QoL.Lite/releases/download/v1.0.0/QoL.Lite.zip]]></Link>
+        <Dependencies>
+            <Dependency>Vasi</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/kyleanderror13/QoL.Lite]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://github.com/kyleanderror13/QoL.Lite/blob/master/README.md]]>
+        </ReadMe>
+        <Tags>
+            <Tag>Utility</Tag>
+        </Tags>
+        <Authors>
+            <Author>kyleanderror13</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>Gaslight</Name>
+        <Description>FPS and mod load profiler. Shows what eats your FPS: in-game graph, per-mod and per-method timings, lag spikes with the culprit, HTML report. Observer only; interface in English and Russian.</Description>
+        <Version>1.1.0.0</Version>
+        <Link SHA256="f1dc6ed7d6004ab327cf052be55c1c197c7fa406277eb3b93608dbc99e0b5d96">
+            <![CDATA[https://github.com/Sova-89/Gaslight/releases/download/v1.1.0/Gaslight.zip]]>
+        </Link>
+        <Dependencies />
+        <Repository><![CDATA[https://github.com/Sova-89/Gaslight]]></Repository>
+        <ReadMe><![CDATA[https://github.com/Sova-89/Gaslight/raw/refs/heads/main/README.md]]></ReadMe>
+        <Tags>
+            <Tag>Utility</Tag>
+        </Tags>
+        <Authors>
+            <Author>Sova</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>Stumble</Name>
+        <Description>The Knight is a little clumsy: every so often while running, they trip, fall flat on their face, and have to pick themselves back up. With the Mantis Claw, they sometimes lose their grip on walls too.</Description>
+        <Version>0.2.0.0</Version>
+        <Link SHA256="0d0b8b4523fdd4353bfd449a125775bd843222b3ea08eb422a7945b1dc058b22">https://github.com/BShadid/HKStumbleMod/releases/download/v0.2/Stumble.zip</Link>
+        <Dependencies/>
+        <Repository>https://github.com/BShadid/HKStumbleMod</Repository>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>TCM</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>HKMP.MoreTeams</Name>
+        <Description>An HKMP addon that adds 8 additional teams and the ability to create custom ones.</Description>
+        <Version>1.0.1.0</Version>
+        <Link SHA256="ec824db10b794b7cb5fda06e6bc6e0697d666920d7d255b76c1a3e586f173af4">
+            <![CDATA[https://github.com/aristocrat27/HKMP.MoreTeams/releases/download/1.0.1.0/HKMP.MoreTeams.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>HKMP</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/aristocrat27/HKMP.MoreTeams]]>
+        </Repository>
+<Integrations>
+        <Integration>HKMP.List</Integration>
+    </Integrations>
+        <Tags>
+            <Tag>Accessibility</Tag>
+            <Tag>Utility</Tag>
+        </Tags>
+        <Authors>
+            <Author>Aristocrat</Author>
+        </Authors>
+    </Manifest>
+	<Manifest>
+		<Name>ParryMod</Name>
+		<Description>Sekiro-inspired parry with hand-drawn animations, custom sounds and boss reactions. Adds Shinobi's Charm.</Description>
+		<Version>1.0.1.0</Version>
+		<Link SHA256="cfba49177c0ba589f7a44b004517fb72a238b370ebd4b10d0fb8d415aa58d64a"><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/v1.0.1.0/ParryMod.zip]]></Link>
+		<Dependencies>
+			<Dependency>SFCore</Dependency>
+		</Dependencies>
+		<Repository><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods]]></Repository>
+		<Issues><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/issues]]></Issues>
+		<Tags>
+			<Tag>Gameplay</Tag>
+			<Tag>LLM-Assisted</Tag>
+		</Tags>
+		<Authors>
+			<Author>Lewixen</Author>
+		</Authors>
+	</Manifest>
+	<Manifest>
+		<Name>Back Dash</Name>
+		<Description>Brings back the cut beta back dash: dash backwards without turning around, also as a shadow dash.</Description>
+		<Version>1.0.0.0</Version>
+		<Link SHA256="d8a7f66f3fabd9f151f70a76a09466bfdfe5e90bbec54d3091f40bc2cbe0e0c5"><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/v1.0.0.0/BackDash.zip]]></Link>
+		<Dependencies />
+		<Repository><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/blob/main/BACKDASH.md]]></Repository>
+		<Issues><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/issues]]></Issues>
+		<Tags>
+			<Tag>Gameplay</Tag>
+			<Tag>LLM-Assisted</Tag>
+		</Tags>
+		<Authors>
+			<Author>Lewixen</Author>
+		</Authors>
+	</Manifest>
+    <Manifest>
+        <Name>CreatureSpawner</Name>
+        <DisplayName>Creature Spawner</DisplayName>
+        <Description>Spawn any creature or boss anywhere with a hotkey (Ctrl by default; changeable in Mods &gt; Creature Spawner).</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="a06ef4d10bb49efd769181e7f8d1a81da5c5a622641ca656622dbcb9cfc42b7f">
+            <![CDATA[https://github.com/rennpas/CreatureSpawner/releases/download/v1.0.0/CreatureSpawner.zip]]>
+        </Link>
+        <Dependencies />
+        <Repository>
+            <![CDATA[https://github.com/rennpas/CreatureSpawner]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://github.com/rennpas/CreatureSpawner/raw/refs/heads/main/ReadMe.md]]>
+        </ReadMe>
+        <Issues>
+            <![CDATA[https://github.com/rennpas/CreatureSpawner/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Boss</Tag>
+            <Tag>Utility</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>rennpas</Author>
         </Authors>
     </Manifest>
 </ModLinks>
