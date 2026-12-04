@@ -13941,7 +13941,7 @@ Enjoy!</Description>
             <Author>rennpas</Author>
         </Authors>
     </Manifest>
-	<Manifest>
+    <Manifest>
         <Name>Baseball Minigame</Name>
         <Description>Somebody left a baseball bat by the well in Dirtmouth, and Hornet has agreed to pitch. Hit home runs from Greenpath to the Path of Pain for relics (and Randomizer 4 checks).</Description>
         <Version>0.1.0.0</Version>
@@ -13954,6 +13954,27 @@ Enjoy!</Description>
             <Integration>Randomizer 4</Integration>
         </Integrations>
         <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>TCM</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>Unsteady Body</Name>
+        <Description>Steady Body has a second side. Turn it over at a bench and every nail strike sends the Knight flying: backwards, skywards, and into places they were never meant to reach.</Description>
+        <Version>0.1.0.0</Version>
+        <Link SHA256="df294087c02a5fd1f0fc09c94b99d72ffaf48c02a8ff380017220ec71cf38fd6">https://github.com/BShadid/HKUnsteadyBodyMod/releases/download/v0.1/UnsteadyBody.zip</Link>
+        <Dependencies/>
+        <Repository>https://github.com/BShadid/HKUnsteadyBodyMod</Repository>
+        <Issues>https://github.com/BShadid/HKUnsteadyBodyMod/issues</Issues>
+        <Integrations>
+            <Integration>ItemChanger</Integration>
+            <Integration>Custom Knight</Integration>
+        </Integrations>
+        <Tags>
+            <Tag>Charm</Tag>
             <Tag>Gameplay</Tag>
             <Tag>LLM-Assisted</Tag>
         </Tags>
