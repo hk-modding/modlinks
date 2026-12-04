@@ -13942,6 +13942,26 @@ Enjoy!</Description>
         </Authors>
     </Manifest>
     <Manifest>
+        <Name>Baseball Minigame</Name>
+        <Description>Somebody left a baseball bat by the well in Dirtmouth, and Hornet has agreed to pitch. Hit home runs from Greenpath to the Path of Pain for relics (and Randomizer 4 checks).</Description>
+        <Version>0.1.0.0</Version>
+        <Link SHA256="133f0c53ec67c51ceea72341d67811ed47aed61bb4732ed121284ad000d15def"><![CDATA[https://github.com/BShadid/HKFrontyardBaseball/releases/download/v0.1.0/FrontyardBaseball.zip]]></Link>
+        <Dependencies />
+        <Repository><![CDATA[https://github.com/BShadid/HKFrontyardBaseball]]></Repository>
+        <ReadMe><![CDATA[https://github.com/BShadid/HKFrontyardBaseball/raw/refs/heads/main/README.md]]></ReadMe>
+        <Issues><![CDATA[https://github.com/BShadid/HKFrontyardBaseball/issues]]></Issues>
+        <Integrations>
+            <Integration>Randomizer 4</Integration>
+        </Integrations>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>TCM</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
         <Name>Unsteady Body</Name>
         <Description>Steady Body has a second side. Turn it over at a bench and every nail strike sends the Knight flying: backwards, skywards, and into places they were never meant to reach.</Description>
         <Version>0.1.0.0</Version>
@@ -13955,21 +13975,6 @@ Enjoy!</Description>
         </Integrations>
         <Tags>
             <Tag>Charm</Tag>
-        </Tags>
-    </Manifest>
-    <Manifest>
-        <Name>Baseball Minigame</Name>
-        <Description>Somebody left a baseball bat by the well in Dirtmouth, and Hornet has agreed to pitch. Hit home runs from Greenpath to the Path of Pain for relics (and Randomizer 4 checks).</Description>
-        <Version>0.1.0.0</Version>
-        <Link SHA256="133f0c53ec67c51ceea72341d67811ed47aed61bb4732ed121284ad000d15def"><![CDATA[https://github.com/BShadid/HKFrontyardBaseball/releases/download/v0.1.0/FrontyardBaseball.zip]]></Link>
-        <Dependencies />
-        <Repository><![CDATA[https://github.com/BShadid/HKFrontyardBaseball]]></Repository>
-        <ReadMe><![CDATA[https://github.com/BShadid/HKFrontyardBaseball/raw/refs/heads/main/README.md]]></ReadMe>
-        <Issues><![CDATA[https://github.com/BShadid/HKFrontyardBaseball/issues]]></Issues>
-        <Integrations>
-            <Integration>Randomizer 4</Integration>
-        </Integrations>
-        <Tags>
             <Tag>Gameplay</Tag>
             <Tag>LLM-Assisted</Tag>
         </Tags>
