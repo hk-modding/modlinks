@@ -6929,9 +6929,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>GodSeekerPlus</Name>
         <Description>Various tweaks and utilities to enhance your Godhome experience</Description>
-        <Version>0.25.0.0</Version>
-        <Link SHA256="764DE0440103EC49F1F840DF144E678B79695F07B54D81BCCDC5F6B3E1753A52">
-            <![CDATA[https://github.com/Clazex/HollowKnight.GodSeekerPlus/releases/download/v0.25.0/GodSeekerPlus.zip]]>
+        <Version>0.26.0.0</Version>
+        <Link SHA256="6DFEB2E7B98087F7692ABA4EEAC478E1307736E6B5F59E90716EBA63319075AD">
+            <![CDATA[https://github.com/Clazex/HollowKnight.GodSeekerPlus/releases/download/v0.26.0/GodSeekerPlus.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Osmi</Dependency>
@@ -6940,6 +6940,9 @@ Enjoy!</Description>
         <Repository>
             <![CDATA[https://github.com/Clazex/HollowKnight.GodSeekerPlus/]]>
         </Repository>
+        <Issues>
+            <![CDATA[https://github.com/Clazex/HollowKnight.GodSeekerPlus/issues/]]>
+        </Issues>
         <Tags>
             <Tag>Gameplay</Tag>
             <Tag>Utility</Tag>
@@ -6950,6 +6953,7 @@ Enjoy!</Description>
             <Author>HKLab</Author>
             <Author>nQvTgLrp</Author>
             <Author>Roy</Author>
+            <Author>RunninglVlan</Author>
         </Authors>
     </Manifest>
     <Manifest>
@@ -8613,9 +8617,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>BugPrince</Name>
         <Description>A Randomizer 4 connection which combines Blue Prince mechanics with Hollow Knight transition randomizer.</Description>
-        <Version>1.5.4.0</Version>
-        <Link SHA256="6dbce68f1d5742ad5bb5356051104f94215167ba0bb5ad85b15c00dfdc598998">
-            <![CDATA[https://github.com/dplochcoder/HollowKnight.BugPrince/releases/download/v1.5.4.0/BugPrince.zip]]>
+        <Version>1.5.5.0</Version>
+        <Link SHA256="92fbbf5eca944fb78d00042834978a2ac42cf463f69ce039ff5119ec25c42c52">
+            <![CDATA[https://github.com/dplochcoder/HollowKnight.BugPrince/releases/download/v1.5.5.0/BugPrince.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Benchwarp</Dependency>
@@ -11540,9 +11544,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>UltimateChickenKnight</Name>
         <Description>Ultimate Chicken Horse in Hollow Knight, using HKMP and the Architect mod.</Description>
-        <Version>2.0.1.0</Version>
-        <Link SHA256="2a6aee33bd0e4bfb3ed99c90cc51b53edc681d0594b99f3b83e4c5cf5fd8788b">
-            <![CDATA[https://github.com/cometcake575/UltimateChickenKnight/releases/download/2.0.1.0/UltimateChickenKnight.zip]]>
+        <Version>2.0.2.0</Version>
+        <Link SHA256="0982485898911998708ed25e750437f1abb687ce30c2bd5c07cce57cc7b247dc">
+            <![CDATA[https://github.com/cometcake575/UltimateChickenKnight/releases/download/2.0.2.0/UltimateChickenKnight.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Architect</Dependency>
@@ -12961,8 +12965,8 @@ Enjoy!</Description>
         <Name>Charm Rebalanced</Name>
         <DisplayName>Charm Rebalanced Mod</DisplayName>
         <Description>Click [View Readme] to see all the changes. If you enjoy the mod, please consider giving the GitHub repository a star, this will help spread the mod to more people!</Description>
-        <Version>3.0.7.0</Version>
-        <Link SHA256="15c78ed5d2a4a49d2badb58be2d749fb2464cebbe3edad04ec29f3c08dcfccb0"><![CDATA[https://github.com/GyVn87/Charm-Rebalanced-Mod/releases/download/v3.0.7.0/CharmRebalanced.zip]]></Link>
+        <Version>3.0.8.0</Version>
+        <Link SHA256="daf4ece32e429b89b37520ae7c49c3f782f12330911f4b7f8b6d3cb3d38fd2a8"><![CDATA[https://github.com/GyVn87/Charm-Rebalanced-Mod/releases/download/v3.0.8.0/CharmRebalanced.zip]]></Link>
         <Dependencies>
             <Dependency>SFCore</Dependency>
         </Dependencies>
@@ -13500,9 +13504,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>HKMP.Rounds</Name>
         <Description>An HKMP addon that adds a round-based system, automatic round starts, and PvP win statistics.</Description>
-        <Version>2.0.0.0</Version>
-        <Link SHA256="07bdaace477b9b14b19226d42da0c6e4c00da94512412be11690ef2bccd1d64f">
-            <![CDATA[https://github.com/aristocrat27/HKMP.Rounds/releases/download/2.0.0.0/HKMP.Rounds.zip]]>
+        <Version>2.0.1.0</Version>
+        <Link SHA256="17c6c5955bee146000adcfc5ccce4acceb091568dddd1b88c2845d60ba27d78a">
+            <![CDATA[https://github.com/aristocrat27/HKMP.Rounds/releases/download/2.0.1.0/HKMP.Rounds.zip]]>
         </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
@@ -13879,8 +13883,8 @@ Enjoy!</Description>
 	<Manifest>
 		<Name>ParryMod</Name>
 		<Description>Sekiro-inspired parry with hand-drawn animations, custom sounds and boss reactions. Adds Shinobi's Charm.</Description>
-		<Version>1.0.1.0</Version>
-		<Link SHA256="cfba49177c0ba589f7a44b004517fb72a238b370ebd4b10d0fb8d415aa58d64a"><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/v1.0.1.0/ParryMod.zip]]></Link>
+		<Version>1.0.2.0</Version>
+		<Link SHA256="305a48b1fae3917eec6fe5685233c25d665fda75e81c7528748a1538dd1316b1"><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/1.0.2.0/ParryMod.zip]]></Link>
 		<Dependencies>
 			<Dependency>SFCore</Dependency>
 		</Dependencies>
@@ -13937,7 +13941,7 @@ Enjoy!</Description>
             <Author>rennpas</Author>
         </Authors>
     </Manifest>
-	<Manifest>
+    <Manifest>
         <Name>Unsteady Body</Name>
         <Description>Steady Body has a second side. Turn it over at a bench and every nail strike sends the Knight flying: backwards, skywards, and into places they were never meant to reach.</Description>
         <Version>0.1.0.0</Version>
@@ -13951,6 +13955,21 @@ Enjoy!</Description>
         </Integrations>
         <Tags>
             <Tag>Charm</Tag>
+        </Tags>
+    </Manifest>
+    <Manifest>
+        <Name>Baseball Minigame</Name>
+        <Description>Somebody left a baseball bat by the well in Dirtmouth, and Hornet has agreed to pitch. Hit home runs from Greenpath to the Path of Pain for relics (and Randomizer 4 checks).</Description>
+        <Version>0.1.0.0</Version>
+        <Link SHA256="133f0c53ec67c51ceea72341d67811ed47aed61bb4732ed121284ad000d15def"><![CDATA[https://github.com/BShadid/HKFrontyardBaseball/releases/download/v0.1.0/FrontyardBaseball.zip]]></Link>
+        <Dependencies />
+        <Repository><![CDATA[https://github.com/BShadid/HKFrontyardBaseball]]></Repository>
+        <ReadMe><![CDATA[https://github.com/BShadid/HKFrontyardBaseball/raw/refs/heads/main/README.md]]></ReadMe>
+        <Issues><![CDATA[https://github.com/BShadid/HKFrontyardBaseball/issues]]></Issues>
+        <Integrations>
+            <Integration>Randomizer 4</Integration>
+        </Integrations>
+        <Tags>
             <Tag>Gameplay</Tag>
             <Tag>LLM-Assisted</Tag>
         </Tags>
