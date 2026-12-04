@@ -13879,8 +13879,8 @@ Enjoy!</Description>
 	<Manifest>
 		<Name>ParryMod</Name>
 		<Description>Sekiro-inspired parry with hand-drawn animations, custom sounds and boss reactions. Adds Shinobi's Charm.</Description>
-		<Version>1.0.1.0</Version>
-		<Link SHA256="cfba49177c0ba589f7a44b004517fb72a238b370ebd4b10d0fb8d415aa58d64a"><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/v1.0.1.0/ParryMod.zip]]></Link>
+		<Version>1.0.2.0</Version>
+		<Link SHA256="305a48b1fae3917eec6fe5685233c25d665fda75e81c7528748a1538dd1316b1"><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/1.0.2.0/ParryMod.zip]]></Link>
 		<Dependencies>
 			<Dependency>SFCore</Dependency>
 		</Dependencies>
