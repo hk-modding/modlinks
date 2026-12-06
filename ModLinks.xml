@@ -11466,9 +11466,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>Architect</Name>
         <Description>A Hollow Knight level editor mod, easily make and share custom levels with an in-game level editor and level sharer.</Description>
-        <Version>3.41.0.0</Version>
-        <Link SHA256="c948266dcd1621ee6ac01f14ac22f32acf8e8f92c6744f232514aa111d316547">
-            <![CDATA[https://github.com/cometcake575/Architect-HK/releases/download/3.41.0.0/Architect.zip]]>
+        <Version>3.42.0.0</Version>
+        <Link SHA256="ebcc591798d10f9a4de941573b2ccd56d3e53a98ed4a023a2bc6d01c6b914cfd">
+            <![CDATA[https://github.com/cometcake575/Architect-HK/releases/download/3.42.0.0/Architect.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Satchel</Dependency>
@@ -13521,9 +13521,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>HKMP.Rounds</Name>
         <Description>An HKMP addon that adds a round-based system, automatic round starts, and PvP win statistics.</Description>
-        <Version>2.0.1.0</Version>
-        <Link SHA256="17c6c5955bee146000adcfc5ccce4acceb091568dddd1b88c2845d60ba27d78a">
-            <![CDATA[https://github.com/aristocrat27/HKMP.Rounds/releases/download/2.0.1.0/HKMP.Rounds.zip]]>
+        <Version>2.0.1.1</Version>
+        <Link SHA256="0c762d92daa92ed1582e53d50955abbea797790752104853fcf5b59a9ce4b563">
+            <![CDATA[https://github.com/aristocrat27/HKMP.Rounds/releases/download/2.0.1.1/HKMP.Rounds.zip]]>
         </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
@@ -13876,9 +13876,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>HKMP.MoreTeams</Name>
         <Description>An HKMP addon that adds 8 additional teams and the ability to create custom ones.</Description>
-        <Version>1.0.1.0</Version>
-        <Link SHA256="ec824db10b794b7cb5fda06e6bc6e0697d666920d7d255b76c1a3e586f173af4">
-            <![CDATA[https://github.com/aristocrat27/HKMP.MoreTeams/releases/download/1.0.1.0/HKMP.MoreTeams.zip]]>
+        <Version>1.0.1.1</Version>
+        <Link SHA256="9637758ef2684204031c22593202a21c3b506c219d9899df27f534c1d2811aca">
+            <![CDATA[https://github.com/aristocrat27/HKMP.MoreTeams/releases/download/1.0.1.1/HKMP.MoreTeams.zip]]>
         </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
@@ -13997,6 +13997,32 @@ Enjoy!</Description>
         </Tags>
         <Authors>
             <Author>TCM</Author>
+        </Authors>
+    </Manifest>
+	<Manifest>
+        <Name>HKMP.SharedGeo</Name>
+        <Description>An HKMP addon that adds a shared team geo wallet with HKMP.MoreTeams support.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="0cef6b09e07ed4e6f067acc2238b29448bd9609398bd08a1a7ccd212859436f1">
+            <![CDATA[https://github.com/aristocrat27/HKMP.SharedGeo/releases/download/1.0.0.0/HKMP.SharedGeo.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>HKMP</Dependency>
+            <Dependency>Satchel</Dependency>
+            <Dependency>ItemChanger</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/aristocrat27/HKMP.SharedGeo]]>
+        </Repository>
+<Integrations>
+        <Integration>HKMP.MoreTeams</Integration>
+    </Integrations>
+        <Tags>
+            <Tag>Accessibility</Tag>
+            <Tag>Utility</Tag>
+        </Tags>
+        <Authors>
+            <Author>Aristocrat</Author>
         </Authors>
     </Manifest>
 </ModLinks>
