@@ -13982,4 +13982,30 @@ Enjoy!</Description>
             <Author>TCM</Author>
         </Authors>
     </Manifest>
+	<Manifest>
+        <Name>HKMP.SharedGeo</Name>
+        <Description>An HKMP addon that adds a shared team geo wallet with HKMP.MoreTeams support.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="0cef6b09e07ed4e6f067acc2238b29448bd9609398bd08a1a7ccd212859436f1">
+            <![CDATA[https://github.com/aristocrat27/HKMP.SharedGeo/releases/download/1.0.0.0/HKMP.SharedGeo.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>HKMP</Dependency>
+            <Dependency>Satchel</Dependency>
+            <Dependency>ItemChanger</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/aristocrat27/HKMP.SharedGeo]]>
+        </Repository>
+<Integrations>
+        <Integration>HKMP.MoreTeams</Integration>
+    </Integrations>
+        <Tags>
+            <Tag>Accessibility</Tag>
+            <Tag>Utility</Tag>
+        </Tags>
+        <Authors>
+            <Author>Aristocrat</Author>
+        </Authors>
+    </Manifest>
 </ModLinks>
