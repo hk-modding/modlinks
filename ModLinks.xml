@@ -14025,4 +14025,22 @@ Enjoy!</Description>
             <Author>Aristocrat</Author>
         </Authors>
     </Manifest>
+	<Manifest>
+  		<Name>CosmicClone</Name>
+  		<Description>Spawns customizable shadow clones that mimic your movements, nail slashes, and spells to chase you.</Description>
+  		<Version>1.0.0.0</Version>
+  		<Link SHA256="83b8f9aa5d243e17bd3102ef7cd10c173775cba0fd5221055b1cf294c76832d0">
+			<![CDATA[https://github.com/SleddedFrog/Hollow-Knight-CosmicClone/releases/download/Releases/CosmicClone-v1.0.0.zip]]>
+		</Link>
+  		<Dependencies />
+  		<Repository>
+			<![CDATA[https://github.com/SleddedFrog/Hollow-Knight-CosmicClone]]>
+		</Repository>
+ 	 	<Tags>
+    		<Tag>Gameplay</Tag>
+  		</Tags>
+		<Authors>
+			<Author>SleddedFrog</Author>
+		</Authors>
+	</Manifest>
 </ModLinks>
