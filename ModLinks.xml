@@ -30,6 +30,23 @@
 	        <Author>Pikatyu8</Author>
 	    </Authors>
 	</Manifest>
+	   <Manifest>
+        <Name>CustomMenuBackground</Name>
+        <DisplayName>Custom Menu Background</DisplayName>
+        <Description>Replaces the main menu background with your own images. Put them in the mod's images folder and pick one (or random) in Options > Mods.</Description>
+        <Version>0.2.0.0</Version>
+        <Link SHA256="e627aa277dab0515a82280872716c65c92473026d2266846d45800bf3823c7ec"><![CDATA[https://github.com/sergiarjogo-prog/CustomMenuBackgroundImages/releases/download/v1.0.0/CustomMenuBackgroundImages.zip]]></Link>
+        <Dependencies></Dependencies>
+        <Repository><![CDATA[https://github.com/sergiarjogo-prog/CustomMenuBackgroundImages]]></Repository>
+        <Issues><![CDATA[https://github.com/sergiarjogo-prog/CustomMenuBackgroundImages/issues]]></Issues>
+        <Tags>
+            <Tag>Cosmetic</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>sergiarjogo-prog</Author>
+        </Authors>
+    </Manifest>
     <Manifest>
         <Name>NightmareAccess</Name>
         <DisplayName>Nightmare Access</DisplayName>
@@ -11449,9 +11466,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>Architect</Name>
         <Description>A Hollow Knight level editor mod, easily make and share custom levels with an in-game level editor and level sharer.</Description>
-        <Version>3.41.0.0</Version>
-        <Link SHA256="c948266dcd1621ee6ac01f14ac22f32acf8e8f92c6744f232514aa111d316547">
-            <![CDATA[https://github.com/cometcake575/Architect-HK/releases/download/3.41.0.0/Architect.zip]]>
+        <Version>3.42.0.0</Version>
+        <Link SHA256="ebcc591798d10f9a4de941573b2ccd56d3e53a98ed4a023a2bc6d01c6b914cfd">
+            <![CDATA[https://github.com/cometcake575/Architect-HK/releases/download/3.42.0.0/Architect.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Satchel</Dependency>
@@ -13504,9 +13521,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>HKMP.Rounds</Name>
         <Description>An HKMP addon that adds a round-based system, automatic round starts, and PvP win statistics.</Description>
-        <Version>2.0.1.0</Version>
-        <Link SHA256="17c6c5955bee146000adcfc5ccce4acceb091568dddd1b88c2845d60ba27d78a">
-            <![CDATA[https://github.com/aristocrat27/HKMP.Rounds/releases/download/2.0.1.0/HKMP.Rounds.zip]]>
+        <Version>2.0.1.1</Version>
+        <Link SHA256="0c762d92daa92ed1582e53d50955abbea797790752104853fcf5b59a9ce4b563">
+            <![CDATA[https://github.com/aristocrat27/HKMP.Rounds/releases/download/2.0.1.1/HKMP.Rounds.zip]]>
         </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
@@ -13859,9 +13876,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>HKMP.MoreTeams</Name>
         <Description>An HKMP addon that adds 8 additional teams and the ability to create custom ones.</Description>
-        <Version>1.0.1.0</Version>
-        <Link SHA256="ec824db10b794b7cb5fda06e6bc6e0697d666920d7d255b76c1a3e586f173af4">
-            <![CDATA[https://github.com/aristocrat27/HKMP.MoreTeams/releases/download/1.0.1.0/HKMP.MoreTeams.zip]]>
+        <Version>1.0.1.1</Version>
+        <Link SHA256="9637758ef2684204031c22593202a21c3b506c219d9899df27f534c1d2811aca">
+            <![CDATA[https://github.com/aristocrat27/HKMP.MoreTeams/releases/download/1.0.1.1/HKMP.MoreTeams.zip]]>
         </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
@@ -13941,4 +13958,90 @@ Enjoy!</Description>
             <Author>rennpas</Author>
         </Authors>
     </Manifest>
+    <Manifest>
+        <Name>Baseball Minigame</Name>
+        <Description>Somebody left a baseball bat by the well in Dirtmouth, and Hornet has agreed to pitch. Hit home runs from Greenpath to the Path of Pain for relics (and Randomizer 4 checks).</Description>
+        <Version>0.1.0.0</Version>
+        <Link SHA256="133f0c53ec67c51ceea72341d67811ed47aed61bb4732ed121284ad000d15def"><![CDATA[https://github.com/BShadid/HKFrontyardBaseball/releases/download/v0.1.0/FrontyardBaseball.zip]]></Link>
+        <Dependencies />
+        <Repository><![CDATA[https://github.com/BShadid/HKFrontyardBaseball]]></Repository>
+        <ReadMe><![CDATA[https://github.com/BShadid/HKFrontyardBaseball/raw/refs/heads/main/README.md]]></ReadMe>
+        <Issues><![CDATA[https://github.com/BShadid/HKFrontyardBaseball/issues]]></Issues>
+        <Integrations>
+            <Integration>Randomizer 4</Integration>
+        </Integrations>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>TCM</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>Unsteady Body</Name>
+        <Description>Steady Body has a second side. Turn it over at a bench and every nail strike sends the Knight flying: backwards, skywards, and into places they were never meant to reach.</Description>
+        <Version>0.1.0.0</Version>
+        <Link SHA256="df294087c02a5fd1f0fc09c94b99d72ffaf48c02a8ff380017220ec71cf38fd6">https://github.com/BShadid/HKUnsteadyBodyMod/releases/download/v0.1/UnsteadyBody.zip</Link>
+        <Dependencies/>
+        <Repository>https://github.com/BShadid/HKUnsteadyBodyMod</Repository>
+        <Issues>https://github.com/BShadid/HKUnsteadyBodyMod/issues</Issues>
+        <Integrations>
+            <Integration>ItemChanger</Integration>
+            <Integration>Custom Knight</Integration>
+        </Integrations>
+        <Tags>
+            <Tag>Charm</Tag>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>TCM</Author>
+        </Authors>
+    </Manifest>
+	<Manifest>
+        <Name>HKMP.SharedGeo</Name>
+        <Description>An HKMP addon that adds a shared team geo wallet with HKMP.MoreTeams support.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="0cef6b09e07ed4e6f067acc2238b29448bd9609398bd08a1a7ccd212859436f1">
+            <![CDATA[https://github.com/aristocrat27/HKMP.SharedGeo/releases/download/1.0.0.0/HKMP.SharedGeo.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>HKMP</Dependency>
+            <Dependency>Satchel</Dependency>
+            <Dependency>ItemChanger</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/aristocrat27/HKMP.SharedGeo]]>
+        </Repository>
+<Integrations>
+        <Integration>HKMP.MoreTeams</Integration>
+    </Integrations>
+        <Tags>
+            <Tag>Accessibility</Tag>
+            <Tag>Utility</Tag>
+        </Tags>
+        <Authors>
+            <Author>Aristocrat</Author>
+        </Authors>
+    </Manifest>
+	<Manifest>
+  		<Name>CosmicClone</Name>
+  		<Description>Spawns customizable shadow clones that mimic your movements, nail slashes, and spells to chase you.</Description>
+  		<Version>1.0.0.0</Version>
+  		<Link SHA256="83b8f9aa5d243e17bd3102ef7cd10c173775cba0fd5221055b1cf294c76832d0">
+			<![CDATA[https://github.com/SleddedFrog/Hollow-Knight-CosmicClone/releases/download/Releases/CosmicClone-v1.0.0.zip]]>
+		</Link>
+  		<Dependencies />
+  		<Repository>
+			<![CDATA[https://github.com/SleddedFrog/Hollow-Knight-CosmicClone]]>
+		</Repository>
+ 	 	<Tags>
+    		<Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+  		</Tags>
+		<Authors>
+			<Author>SleddedFrog</Author>
+		</Authors>
+	</Manifest>
 </ModLinks>
