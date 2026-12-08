@@ -11466,9 +11466,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>Architect</Name>
         <Description>A Hollow Knight level editor mod, easily make and share custom levels with an in-game level editor and level sharer.</Description>
-        <Version>3.42.0.0</Version>
-        <Link SHA256="ebcc591798d10f9a4de941573b2ccd56d3e53a98ed4a023a2bc6d01c6b914cfd">
-            <![CDATA[https://github.com/cometcake575/Architect-HK/releases/download/3.42.0.0/Architect.zip]]>
+        <Version>3.42.0.1</Version>
+        <Link SHA256="26575f01d9bf3712eeec2a2814b116fee108efce48d5e4bb3ad0557f6f340ed9">
+            <![CDATA[https://github.com/cometcake575/Architect-HK/releases/download/3.42.0.1/Architect.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Satchel</Dependency>
@@ -13543,9 +13543,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>HKMP.Timer</Name>
         <Description>Synchronized timer/stopwatch for Hollow Knight multiplayer through HKMP.</Description>
-        <Version>1.2.0.0</Version>
-        <Link SHA256="d3e513699b0208975ccd077a574726fc035dd6ee806f2cdd6fd4db787772841c">
-            <![CDATA[https://github.com/aristocrat27/HKMP.Timer/releases/download/1.2.0.0/HKMP.Timer.zip]]>
+        <Version>1.2.0.1</Version>
+        <Link SHA256="a17522bc3ef132405edd4a7351f4b00917e1840c78f1f1c9f2afa692dbc3ae52">
+            <![CDATA[https://github.com/aristocrat27/HKMP.Timer/releases/download/1.2.0.1/HKMP.Timer.zip]]>
         </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
@@ -13583,9 +13583,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>HollowKnightTAS</Name>
         <Description>A TAS toolkit for Hollow Knight with a visual Studio editor, frame-by-frame input editing, recording and replay, timeline branching, MP4 export, and local control for AI agents and scripts. Windows only.</Description>
-        <Version>0.1.7.0</Version>
-        <Link SHA256="af993061af51ef7ed12804704dec0fbf250f06e8a519e395d2dc1a3f243ce58f">
-            <![CDATA[https://github.com/windplusflower/HollowKnightTASMod/releases/download/v0.1.7/HollowKnightTAS.zip]]>
+        <Version>1.2.5.0</Version>
+        <Link SHA256="03d10c8cfa933e4118b25fb1123bbf5bc5f9cbd56add6fd7185fafc98916a9e9">
+            <![CDATA[https://github.com/windplusflower/HollowKnightTASMod/releases/download/v1.2.5/HollowKnightTAS.zip]]>
         </Link>
         <Dependencies />
         <Repository>
