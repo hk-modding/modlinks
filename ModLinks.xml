@@ -13583,9 +13583,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>HollowKnightTAS</Name>
         <Description>A TAS toolkit for Hollow Knight with a visual Studio editor, frame-by-frame input editing, recording and replay, timeline branching, MP4 export, and local control for AI agents and scripts. Windows only.</Description>
-        <Version>0.1.7.0</Version>
-        <Link SHA256="af993061af51ef7ed12804704dec0fbf250f06e8a519e395d2dc1a3f243ce58f">
-            <![CDATA[https://github.com/windplusflower/HollowKnightTASMod/releases/download/v0.1.7/HollowKnightTAS.zip]]>
+        <Version>1.2.5.0</Version>
+        <Link SHA256="03d10c8cfa933e4118b25fb1123bbf5bc5f9cbd56add6fd7185fafc98916a9e9">
+            <![CDATA[https://github.com/windplusflower/HollowKnightTASMod/releases/download/v1.2.5/HollowKnightTAS.zip]]>
         </Link>
         <Dependencies />
         <Repository>
