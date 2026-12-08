@@ -11466,9 +11466,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>Architect</Name>
         <Description>A Hollow Knight level editor mod, easily make and share custom levels with an in-game level editor and level sharer.</Description>
-        <Version>3.42.0.0</Version>
-        <Link SHA256="ebcc591798d10f9a4de941573b2ccd56d3e53a98ed4a023a2bc6d01c6b914cfd">
-            <![CDATA[https://github.com/cometcake575/Architect-HK/releases/download/3.42.0.0/Architect.zip]]>
+        <Version>3.42.0.1</Version>
+        <Link SHA256="26575f01d9bf3712eeec2a2814b116fee108efce48d5e4bb3ad0557f6f340ed9">
+            <![CDATA[https://github.com/cometcake575/Architect-HK/releases/download/3.42.0.1/Architect.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Satchel</Dependency>
