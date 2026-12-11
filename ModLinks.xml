@@ -14074,7 +14074,7 @@ Enjoy!</Description>
 		<DisplayName>Hollow Pixelizer</DisplayName>
 		<Description>Turns the whole game into pixel art, live: pixel size x2-x12, grid-snapped camera, redrawn characters, particles and glows, light steps, per-room colour palettes, CRT, and pixel menus and fonts. Makes everything from your own copy of the game.</Description>
 		<Version>0.2.0.0</Version>
-		<Link SHA256="0F26B244FA233E3F8869CEB1AD853CD79F2B725D2CAFAFB06A1EBD2192D2C03B">
+		<Link SHA256="C5FC31860B7A58260F52FE696B3320CD0067588018178D8BE7493C38DA39E470">
 			<![CDATA[https://github.com/QuestionMark00/HollowPixelizer/releases/download/v0.2.0/HollowPixelizer-0.2.0.zip]]>
 		</Link>
 		<Dependencies />
