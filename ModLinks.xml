@@ -14069,4 +14069,27 @@ Enjoy!</Description>
 			<Author>yanouzz</Author>
 		</Authors>
 	</Manifest>
+	<Manifest>
+		<Name>HollowPixels</Name>
+		<DisplayName>Hollow Pixels</DisplayName>
+		<Description>Turns the whole game into pixel art, live: pixel size x2-x12, grid-snapped camera, redrawn characters, particles and glows, light steps, per-room colour palettes, CRT, and pixel menus and fonts. Makes everything from your own copy of the game.</Description>
+		<Version>0.2.0.0</Version>
+		<Link SHA256="610D45E520C0D557F9838FB71137045A7A80DF0FF4B23DF8B1F5B229BD3CD52E">
+			<![CDATA[https://github.com/QuestionMark00/HollowPixels/releases/download/v0.2.0/HollowPixels-0.2.0.zip]]>
+		</Link>
+		<Dependencies />
+		<Repository>
+			<![CDATA[https://github.com/QuestionMark00/HollowPixels/]]>
+		</Repository>
+		<Issues>
+			<![CDATA[https://github.com/QuestionMark00/HollowPixels/issues]]>
+		</Issues>
+		<Tags>
+			<Tag>Cosmetic</Tag>
+			<Tag>LLM-Assisted</Tag>
+		</Tags>
+		<Authors>
+			<Author>QuestionMark00</Author>
+		</Authors>
+	</Manifest>
 </ModLinks>
