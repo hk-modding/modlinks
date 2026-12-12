@@ -14069,4 +14069,20 @@ Enjoy!</Description>
 			<Author>yanouzz</Author>
 		</Authors>
 	</Manifest>
+	    <Manifest>
+        <Name>OpenCrossroads</Name>
+        <DisplayName>Open Crossroads</DisplayName>
+        <Description>Removes the four blockades in the Infected Crossroads.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="399719be80d3affb6bab6dad75b84b1a527fd857e0e22c670d692673837ef109"><![CDATA[https://github.com/FiNu235/OpenCrossroads/releases/download/1.0.0.0/OpenCrossroads.zip]]></Link>
+        <Dependencies />
+        <Repository><![CDATA[https://github.com/FiNu235/OpenCrossroads]]></Repository>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>FiNu_235</Author>
+        </Authors>
+    </Manifest>
 </ModLinks>
