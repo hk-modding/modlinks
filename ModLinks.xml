@@ -14069,4 +14069,27 @@ Enjoy!</Description>
 			<Author>yanouzz</Author>
 		</Authors>
 	</Manifest>
+	<Manifest>
+  <Name>CompanionMod</Name>
+  <DisplayName>Companion</DisplayName>
+  <Description>A Knight clone that follows you and fights with your unlocked abilities. It cannot die, only stagger.</Description>
+  <Version>1.0.0.0</Version>
+  <Link SHA256="5D1A6D305B01DDA1BBC566D02B5FFA2C9134C4F7C113B70CEE86D3D95AE5D89A">
+    <![CDATA[https://github.com/Codingdell/HollowKnight.CompanionMod/releases/download/v1.0.0/CompanionMod.zip]]>
+  </Link>
+  <Dependencies />
+  <Repository><![CDATA[https://github.com/Codingdell/HollowKnight.CompanionMod]]></Repository>
+  <ReadMe><![CDATA[https://github.com/Codingdell/HollowKnight.CompanionMod/blob/main/README.md]]></ReadMe>
+  <Issues><![CDATA[https://github.com/Codingdell/HollowKnight.CompanionMod/issues]]></Issues>
+  <Integrations>
+    <Integration>Custom Knight</Integration>
+  </Integrations>
+  <Tags>
+    <Tag>Gameplay</Tag>
+    <Tag>LLM-Assisted</Tag>
+  </Tags>
+  <Authors>
+    <Author>JamesStar</Author>
+  </Authors>
+</Manifest>
 </ModLinks>
