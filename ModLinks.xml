@@ -3,34 +3,34 @@
     xmlns:xsd="http://www.w3.org/2001/XMLSchema"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="https://github.com/HollowKnight-Modding/HollowKnight.ModLinks/HollowKnight.ModManager https://raw.githubusercontent.com/HollowKnight-Modding/HollowKnight.ModLinks/main/Schemas/ModLinks.xml">
-	<Manifest>
-	    <Name>core.GMIC</Name>
-	    <DisplayName>core.G'MIC</DisplayName>
-	    <Description>a collection of HK-compatible shaders from G'MIC</Description>
-	    <Version>0.1.0.0</Version>
-	    <Link SHA256="c876ccb9c4cede827ed53d9b590f035811b6e1525873e1ef1514365713f4efdb"><![CDATA[https://github.com/Pikatyu8/core.G-MIC/releases/download/v0.1.0/core.GMIC.dll]]></Link>
-	    <Dependencies>
-	        <Dependency>Satchel</Dependency>
-	    </Dependencies>
-	    <Repository>
-	        <![CDATA[https://github.com/Pikatyu8/core.G-MIC]]>
-	    </Repository>
-	    <ReadMe>
-	        <![CDATA[https://github.com/Pikatyu8/core.G-MIC/raw/refs/heads/main/README.md]]>
-	    </ReadMe>
-	    <Issues>
-	        <![CDATA[https://github.com/Pikatyu8/core.G-MIC/issues]]>
-	    </Issues>
-	    <Tags>
-	        <Tag>Cosmetic</Tag>
-	        <Tag>Library</Tag>
-	        <Tag>LLM-Assisted</Tag>
-	    </Tags>
-	    <Authors>
-	        <Author>Pikatyu8</Author>
-	    </Authors>
-	</Manifest>
-	   <Manifest>
+    <Manifest>
+        <Name>core.GMIC</Name>
+        <DisplayName>core.G'MIC</DisplayName>
+        <Description>a collection of HK-compatible shaders from G'MIC</Description>
+        <Version>0.1.0.0</Version>
+        <Link SHA256="c876ccb9c4cede827ed53d9b590f035811b6e1525873e1ef1514365713f4efdb"><![CDATA[https://github.com/Pikatyu8/core.G-MIC/releases/download/v0.1.0/core.GMIC.dll]]></Link>
+        <Dependencies>
+            <Dependency>Satchel</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/Pikatyu8/core.G-MIC]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://github.com/Pikatyu8/core.G-MIC/raw/refs/heads/main/README.md]]>
+        </ReadMe>
+        <Issues>
+            <![CDATA[https://github.com/Pikatyu8/core.G-MIC/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Cosmetic</Tag>
+            <Tag>Library</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>Pikatyu8</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
         <Name>CustomMenuBackground</Name>
         <DisplayName>Custom Menu Background</DisplayName>
         <Description>Replaces the main menu background with your own images. Put them in the mod's images folder and pick one (or random) in Options > Mods.</Description>
@@ -13860,11 +13860,14 @@ Enjoy!</Description>
     </Manifest>
     <Manifest>
         <Name>Stumble</Name>
-        <Description>The Knight is a little clumsy: every so often while running, they trip, fall flat on their face, and have to pick themselves back up. With the Mantis Claw, they sometimes lose their grip on walls too.</Description>
-        <Version>0.2.0.0</Version>
-        <Link SHA256="0d0b8b4523fdd4353bfd449a125775bd843222b3ea08eb422a7945b1dc058b22">https://github.com/BShadid/HKStumbleMod/releases/download/v0.2/Stumble.zip</Link>
+        <Description>The Knight is a little clumsy: they trip while running, slip off walls, and have to pick themselves back up. With HKMP, friends can help.</Description>
+        <Version>0.4.0.0</Version>
+        <Link SHA256="56ac699bdc9293b4090b209282410b059453f0cfed8b163a143b46335ac348a2">https://github.com/BShadid/HKStumbleMod/releases/download/v0.4/Stumble.zip</Link>
         <Dependencies/>
         <Repository>https://github.com/BShadid/HKStumbleMod</Repository>
+        <Integrations>
+            <Integration>HKMP</Integration>
+        </Integrations>
         <Tags>
             <Tag>Gameplay</Tag>
             <Tag>LLM-Assisted</Tag>
@@ -13886,9 +13889,9 @@ Enjoy!</Description>
         <Repository>
             <![CDATA[https://github.com/aristocrat27/HKMP.MoreTeams]]>
         </Repository>
-<Integrations>
-        <Integration>HKMP.List</Integration>
-    </Integrations>
+        <Integrations>
+            <Integration>HKMP.List</Integration>
+        </Integrations>
         <Tags>
             <Tag>Accessibility</Tag>
             <Tag>Utility</Tag>
@@ -13897,40 +13900,40 @@ Enjoy!</Description>
             <Author>Aristocrat</Author>
         </Authors>
     </Manifest>
-	<Manifest>
-		<Name>ParryMod</Name>
-		<Description>Sekiro-inspired parry with hand-drawn animations, custom sounds and boss reactions. Adds Shinobi's Charm.</Description>
-		<Version>1.0.2.0</Version>
-		<Link SHA256="305a48b1fae3917eec6fe5685233c25d665fda75e81c7528748a1538dd1316b1"><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/1.0.2.0/ParryMod.zip]]></Link>
-		<Dependencies>
-			<Dependency>SFCore</Dependency>
-		</Dependencies>
-		<Repository><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods]]></Repository>
-		<Issues><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/issues]]></Issues>
-		<Tags>
-			<Tag>Gameplay</Tag>
-			<Tag>LLM-Assisted</Tag>
-		</Tags>
-		<Authors>
-			<Author>Lewixen</Author>
-		</Authors>
-	</Manifest>
-	<Manifest>
-		<Name>Back Dash</Name>
-		<Description>Brings back the cut beta back dash: dash backwards without turning around, also as a shadow dash.</Description>
-		<Version>1.0.0.0</Version>
-		<Link SHA256="d8a7f66f3fabd9f151f70a76a09466bfdfe5e90bbec54d3091f40bc2cbe0e0c5"><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/v1.0.0.0/BackDash.zip]]></Link>
-		<Dependencies />
-		<Repository><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/blob/main/BACKDASH.md]]></Repository>
-		<Issues><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/issues]]></Issues>
-		<Tags>
-			<Tag>Gameplay</Tag>
-			<Tag>LLM-Assisted</Tag>
-		</Tags>
-		<Authors>
-			<Author>Lewixen</Author>
-		</Authors>
-	</Manifest>
+    <Manifest>
+        <Name>ParryMod</Name>
+        <Description>Sekiro-inspired parry with hand-drawn animations, custom sounds and boss reactions. Adds Shinobi's Charm.</Description>
+        <Version>1.0.3.0</Version>
+        <Link SHA256="30fb7060f2f8d474f15366e21326731878954a77e1b4f5d8f9b261fb2940a2a0"><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/1.0.3.0/ParryMod.zip]]></Link>
+        <Dependencies>
+            <Dependency>SFCore</Dependency>
+        </Dependencies>
+        <Repository><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods]]></Repository>
+        <Issues><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/issues]]></Issues>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>Lewixen</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>Back Dash</Name>
+        <Description>Brings back the cut beta back dash: dash backwards without turning around, also as a shadow dash.</Description>
+        <Version>1.0.1.0</Version>
+        <Link SHA256="159e374d4bd7ae62b74be684ec416b71ae17144230a0c51ddf9485288e53c375"><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/1.0.1.0/BackDash.zip]]></Link>
+        <Dependencies />
+        <Repository><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/blob/main/BACKDASH.md]]></Repository>
+        <Issues><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/issues]]></Issues>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>Lewixen</Author>
+        </Authors>
+    </Manifest>
     <Manifest>
         <Name>CreatureSpawner</Name>
         <DisplayName>Creature Spawner</DisplayName>
@@ -13981,8 +13984,8 @@ Enjoy!</Description>
     <Manifest>
         <Name>Unsteady Body</Name>
         <Description>Steady Body has a second side. Turn it over at a bench and every nail strike sends the Knight flying: backwards, skywards, and into places they were never meant to reach.</Description>
-        <Version>0.1.0.0</Version>
-        <Link SHA256="df294087c02a5fd1f0fc09c94b99d72ffaf48c02a8ff380017220ec71cf38fd6">https://github.com/BShadid/HKUnsteadyBodyMod/releases/download/v0.1/UnsteadyBody.zip</Link>
+        <Version>0.1.1.0</Version>
+        <Link SHA256="b2a7f91594178e7eda550b6e6e1717d317482d973e53b70ff08c8aa111414f8e">https://github.com/BShadid/HKUnsteadyBodyMod/releases/download/v0.1.1/UnsteadyBody.zip</Link>
         <Dependencies/>
         <Repository>https://github.com/BShadid/HKUnsteadyBodyMod</Repository>
         <Issues>https://github.com/BShadid/HKUnsteadyBodyMod/issues</Issues>
@@ -13999,7 +14002,7 @@ Enjoy!</Description>
             <Author>TCM</Author>
         </Authors>
     </Manifest>
-	<Manifest>
+    <Manifest>
         <Name>HKMP.SharedGeo</Name>
         <Description>An HKMP addon that adds a shared team geo wallet with HKMP.MoreTeams support.</Description>
         <Version>1.0.0.0</Version>
@@ -14014,9 +14017,9 @@ Enjoy!</Description>
         <Repository>
             <![CDATA[https://github.com/aristocrat27/HKMP.SharedGeo]]>
         </Repository>
-<Integrations>
-        <Integration>HKMP.MoreTeams</Integration>
-    </Integrations>
+        <Integrations>
+            <Integration>HKMP.MoreTeams</Integration>
+        </Integrations>
         <Tags>
             <Tag>Accessibility</Tag>
             <Tag>Utility</Tag>
@@ -14025,48 +14028,110 @@ Enjoy!</Description>
             <Author>Aristocrat</Author>
         </Authors>
     </Manifest>
-	<Manifest>
-  		<Name>CosmicClone</Name>
-  		<Description>Spawns customizable shadow clones that mimic your movements, nail slashes, and spells to chase you.</Description>
-  		<Version>1.0.0.0</Version>
-  		<Link SHA256="83b8f9aa5d243e17bd3102ef7cd10c173775cba0fd5221055b1cf294c76832d0">
-			<![CDATA[https://github.com/SleddedFrog/Hollow-Knight-CosmicClone/releases/download/Releases/CosmicClone-v1.0.0.zip]]>
-		</Link>
-  		<Dependencies />
-  		<Repository>
-			<![CDATA[https://github.com/SleddedFrog/Hollow-Knight-CosmicClone]]>
-		</Repository>
- 	 	<Tags>
-    		<Tag>Gameplay</Tag>
+    <Manifest>
+        <Name>CosmicClone</Name>
+        <Description>Spawns customizable shadow clones that mimic your movements, nail slashes, and spells to chase you.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="83b8f9aa5d243e17bd3102ef7cd10c173775cba0fd5221055b1cf294c76832d0">
+            <![CDATA[https://github.com/SleddedFrog/Hollow-Knight-CosmicClone/releases/download/Releases/CosmicClone-v1.0.0.zip]]>
+        </Link>
+        <Dependencies />
+        <Repository>
+            <![CDATA[https://github.com/SleddedFrog/Hollow-Knight-CosmicClone]]>
+        </Repository>
+        <Tags>
+            <Tag>Gameplay</Tag>
             <Tag>LLM-Assisted</Tag>
-  		</Tags>
-		<Authors>
-			<Author>SleddedFrog</Author>
-		</Authors>
-	</Manifest>
-	<Manifest>
-		<Name>AspectRatioFixes</Name>
-		<DisplayName>Aspect Ratio Fixes</DisplayName>
-		<Description>Aspect ratio fixes for ultrawide screens and display switching (formerly Cinematic Aspect). Video cinematics shown in 16:9 without distortion on non-16:9 screens, and native resolution at startup when the saved one doesn't match the monitor (e.g. 32:9 monitor to 4K TV). Made to go with WideCamera.</Description>
-		<Version>1.1.0.0</Version>
-		<Link SHA256="0400D7335CEE7FE70D5EE383C9AAF5BB7E79DED3C921EA48011EAE09E172BC79">
-			<![CDATA[https://github.com/yanouzz/AspectRatioFixes/releases/download/v1.1.0.0/AspectRatioFixes.zip]]>
-		</Link>
-		<Dependencies>
-			<Dependency>WideCamera</Dependency>
-		</Dependencies>
-		<Repository>
-			<![CDATA[https://github.com/yanouzz/AspectRatioFixes/]]>
-		</Repository>
-		<Issues>
-			<![CDATA[https://github.com/yanouzz/AspectRatioFixes/issues]]>
-		</Issues>
-		<Tags>
-			<Tag>Utility</Tag>
-			<Tag>LLM-Assisted</Tag>
-		</Tags>
-		<Authors>
-			<Author>yanouzz</Author>
-		</Authors>
-	</Manifest>
+        </Tags>
+        <Authors>
+            <Author>SleddedFrog</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>AspectRatioFixes</Name>
+        <DisplayName>Aspect Ratio Fixes</DisplayName>
+        <Description>Aspect ratio fixes for ultrawide screens and display switching (formerly Cinematic Aspect). Video cinematics shown in 16:9 without distortion on non-16:9 screens, and native resolution at startup when the saved one doesn't match the monitor (e.g. 32:9 monitor to 4K TV). Made to go with WideCamera.</Description>
+        <Version>1.1.0.0</Version>
+        <Link SHA256="0400D7335CEE7FE70D5EE383C9AAF5BB7E79DED3C921EA48011EAE09E172BC79">
+            <![CDATA[https://github.com/yanouzz/AspectRatioFixes/releases/download/v1.1.0.0/AspectRatioFixes.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>WideCamera</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/yanouzz/AspectRatioFixes/]]>
+        </Repository>
+        <Issues>
+            <![CDATA[https://github.com/yanouzz/AspectRatioFixes/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Utility</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>yanouzz</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>OpenCrossroads</Name>
+        <DisplayName>Open Crossroads</DisplayName>
+        <Description>Removes the four blockades in the Infected Crossroads.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="399719be80d3affb6bab6dad75b84b1a527fd857e0e22c670d692673837ef109"><![CDATA[https://github.com/FiNu235/OpenCrossroads/releases/download/1.0.0.0/OpenCrossroads.zip]]></Link>
+        <Dependencies />
+        <Repository><![CDATA[https://github.com/FiNu235/OpenCrossroads]]></Repository>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>FiNu_235</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>HollowPixelizer</Name>
+        <DisplayName>Hollow Pixelizer</DisplayName>
+        <Description>Turns the whole game into pixel art, live: pixel size x2-x12, grid-snapped camera, redrawn characters, particles and glows, light steps, per-room colour palettes, CRT, and pixel menus and fonts. Makes everything from your own copy of the game.</Description>
+        <Version>0.2.0.0</Version>
+        <Link SHA256="C5FC31860B7A58260F52FE696B3320CD0067588018178D8BE7493C38DA39E470">
+            <![CDATA[https://github.com/QuestionMark00/HollowPixelizer/releases/download/v0.2.0/HollowPixelizer-0.2.0.zip]]>
+        </Link>
+        <Dependencies />
+        <Repository>
+            <![CDATA[https://github.com/QuestionMark00/HollowPixelizer/]]>
+        </Repository>
+        <Issues>
+            <![CDATA[https://github.com/QuestionMark00/HollowPixelizer/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Cosmetic</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>QuestionMark00</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>CompanionMod</Name>
+        <DisplayName>Companion</DisplayName>
+        <Description>A party of up to four companions that follow you and fight in Hollow Knight: Knight clones with your abilities, or Hornet.</Description>
+        <Version>1.2.0.0</Version>
+        <Link SHA256="C3DD585ED95B2C7FD28594D6FDD50947FE06F05D47BC3478EE17C13271ED4CC8">
+            <![CDATA[https://github.com/Codingdell/HollowKnight.CompanionMod/releases/download/v1.2.0/CompanionMod.zip]]>
+        </Link>
+        <Dependencies />
+        <Repository><![CDATA[https://github.com/Codingdell/HollowKnight.CompanionMod]]></Repository>
+        <ReadMe><![CDATA[https://github.com/Codingdell/HollowKnight.CompanionMod/blob/main/README.md]]></ReadMe>
+        <Issues><![CDATA[https://github.com/Codingdell/HollowKnight.CompanionMod/issues]]></Issues>
+        <Integrations>
+            <Integration>Custom Knight</Integration>
+        </Integrations>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>JamesStar</Author>
+        </Authors>
+    </Manifest>
 </ModLinks>
