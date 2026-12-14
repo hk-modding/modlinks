@@ -14108,4 +14108,27 @@ Enjoy!</Description>
             <Author>QuestionMark00</Author>
         </Authors>
     </Manifest>
+    <Manifest>
+        <Name>CompanionMod</Name>
+        <DisplayName>Companion</DisplayName>
+        <Description>A party of up to four companions that follow you and fight in Hollow Knight: Knight clones with your abilities, or Hornet.</Description>
+        <Version>1.2.0.0</Version>
+        <Link SHA256="C3DD585ED95B2C7FD28594D6FDD50947FE06F05D47BC3478EE17C13271ED4CC8">
+            <![CDATA[https://github.com/Codingdell/HollowKnight.CompanionMod/releases/download/v1.2.0/CompanionMod.zip]]>
+        </Link>
+        <Dependencies />
+        <Repository><![CDATA[https://github.com/Codingdell/HollowKnight.CompanionMod]]></Repository>
+        <ReadMe><![CDATA[https://github.com/Codingdell/HollowKnight.CompanionMod/blob/main/README.md]]></ReadMe>
+        <Issues><![CDATA[https://github.com/Codingdell/HollowKnight.CompanionMod/issues]]></Issues>
+        <Integrations>
+            <Integration>Custom Knight</Integration>
+        </Integrations>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>JamesStar</Author>
+        </Authors>
+    </Manifest>
 </ModLinks>
