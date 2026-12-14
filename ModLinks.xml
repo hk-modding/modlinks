@@ -13860,11 +13860,14 @@ Enjoy!</Description>
     </Manifest>
     <Manifest>
         <Name>Stumble</Name>
-        <Description>The Knight is a little clumsy: every so often while running, they trip, fall flat on their face, and have to pick themselves back up. With the Mantis Claw, they sometimes lose their grip on walls too.</Description>
-        <Version>0.2.0.0</Version>
-        <Link SHA256="0d0b8b4523fdd4353bfd449a125775bd843222b3ea08eb422a7945b1dc058b22">https://github.com/BShadid/HKStumbleMod/releases/download/v0.2/Stumble.zip</Link>
+        <Description>The Knight is a little clumsy: they trip while running, slip off walls, and have to pick themselves back up. With HKMP, friends can help.</Description>
+        <Version>0.4.0.0</Version>
+        <Link SHA256="56ac699bdc9293b4090b209282410b059453f0cfed8b163a143b46335ac348a2">https://github.com/BShadid/HKStumbleMod/releases/download/v0.4/Stumble.zip</Link>
         <Dependencies/>
         <Repository>https://github.com/BShadid/HKStumbleMod</Repository>
+        <Integrations>
+            <Integration>HKMP</Integration>
+        </Integrations>
         <Tags>
             <Tag>Gameplay</Tag>
             <Tag>LLM-Assisted</Tag>
