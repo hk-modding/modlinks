@@ -13918,8 +13918,8 @@ Enjoy!</Description>
     <Manifest>
         <Name>Back Dash</Name>
         <Description>Brings back the cut beta back dash: dash backwards without turning around, also as a shadow dash.</Description>
-        <Version>1.0.0.0</Version>
-        <Link SHA256="d8a7f66f3fabd9f151f70a76a09466bfdfe5e90bbec54d3091f40bc2cbe0e0c5"><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/v1.0.0.0/BackDash.zip]]></Link>
+        <Version>1.0.1.0</Version>
+        <Link SHA256="159e374d4bd7ae62b74be684ec416b71ae17144230a0c51ddf9485288e53c375"><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/1.0.1.0/BackDash.zip]]></Link>
         <Dependencies />
         <Repository><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/blob/main/BACKDASH.md]]></Repository>
         <Issues><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/issues]]></Issues>
