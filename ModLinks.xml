@@ -30,7 +30,7 @@
             <Author>Pikatyu8</Author>
         </Authors>
     </Manifest>
-        <Manifest>
+    <Manifest>
         <Name>CustomMenuBackground</Name>
         <DisplayName>Custom Menu Background</DisplayName>
         <Description>Replaces the main menu background with your own images. Put them in the mod's images folder and pick one (or random) in Options > Mods.</Description>
