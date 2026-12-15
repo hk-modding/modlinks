@@ -33,7 +33,7 @@
     <Manifest>
         <Name>CustomMenuBackground</Name>
         <DisplayName>Custom Menu Background</DisplayName>
-        <Description>Adds your own images as menu styles in Extras > Menu Style. Put them in the mod's images folder and restart the game.</Description>
+        <Description>Adds your own images as menu styles in Extras &gt; Menu Style. Put them in the mod's images folder and restart the game.</Description>
         <Version>1.0.1.0</Version>
         <Link SHA256="B1773DB687E68C71269E48A6384FE204977D697F01D1DD9EC66D4CF8E0865666"><![CDATA[https://github.com/sergiarjogo-prog/CustomMenuBackgroundImages/releases/download/v1.0.1/CustomMenuBackground.zip]]></Link>
         <Dependencies>
