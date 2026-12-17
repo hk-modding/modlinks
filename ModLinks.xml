@@ -14157,4 +14157,30 @@ Enjoy!</Description>
             <Author>gao94612</Author>
         </Authors>
     </Manifest>
+    <Manifest>
+        <Name>HKMPEnemySync</Name>
+        <DisplayName>HKMPEnemySync</DisplayName>
+        <Description>My bad attempt at enemy syncing</Description>
+        <Version>0.1.0a</Version>
+        <Link SHA256="b6b6c2ff9c170a75d38fe283aea49dfb3630a13857621a01d4e28bd892718085"><![CDATA[https://github.com/Folafel/HkmpEnemySync/releases/download/v0.1.0-alpha/HkmpEnemySync.dll]]></Link>
+        <Dependencies>
+            <Dependency>HKMP</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/Folafel/HkmpEnemySync]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://raw.githubusercontent.com/Folafel/HkmpEnemySync/refs/heads/main/README.md]]>
+        </ReadMe>
+        <Issues>
+            <![CDATA[https://github.com/Folafel/HkmpEnemySync/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>Folafel</Author>
+        </Authors>
+    </Manifest>
 </ModLinks>
