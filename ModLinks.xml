@@ -11789,9 +11789,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>EnchantedMask</Name>
         <Description>Adds new powerups called Glyphs, which can be purchased from the Mask maker.</Description>
-        <Version>1.5.1.0</Version>
-        <Link SHA256="d2c9cadc674bdd169688f920abc2cbce70f3c799ee1996324f18bcf83b146581">
-            <![CDATA[https://github.com/danielstegink/HollowKnight.EnchantedMask/releases/download/1.5.1.0/EnchantedMask.zip]]>
+        <Version>1.5.2.0</Version>
+        <Link SHA256="C24E1FE63612F271DD339D78C0072C1DE27CE0202E61B88531649A43B7B1077B">
+            <![CDATA[https://github.com/danielstegink/HollowKnight.EnchantedMask/releases/download/1.5.2.0/EnchantedMask.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Satchel</Dependency>
