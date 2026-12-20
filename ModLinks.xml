@@ -3,7 +3,7 @@
     xmlns:xsd="http://www.w3.org/2001/XMLSchema"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="https://github.com/HollowKnight-Modding/HollowKnight.ModLinks/HollowKnight.ModManager https://raw.githubusercontent.com/HollowKnight-Modding/HollowKnight.ModLinks/main/Schemas/ModLinks.xml">
-        <Manifest>
+    <Manifest>
         <Name>Insane Radiance</Name>
         <DisplayName>Insane Radiance</DisplayName>
         <Description>Insane Radiance</Description>
@@ -16,7 +16,6 @@
             <![CDATA[https://github.com/Coyke010/Insane-Radiance]]>
         </Repository>
     </Manifest>
-
     <Manifest>
         <Name>core.GMIC</Name>
         <DisplayName>core.G'MIC</DisplayName>
