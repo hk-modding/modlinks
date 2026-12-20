@@ -3,6 +3,32 @@
     xmlns:xsd="http://www.w3.org/2001/XMLSchema"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="https://github.com/HollowKnight-Modding/HollowKnight.ModLinks/HollowKnight.ModManager https://raw.githubusercontent.com/HollowKnight-Modding/HollowKnight.ModLinks/main/Schemas/ModLinks.xml">
+        <Manifest>
+        <Name>BossTimer</Name>
+        <DisplayName>Boss Timer</DisplayName>
+        <Description>An HKTimer addon to time boss fights in the Hall of Gods. Check ReadMe for supported fights.</Description>
+        <Version>1.1.0.0</Version>
+        <Link SHA256="af718ec20f3da22da5d1ceb8f3a10c9ff5608c5650d04a4353a846e5e5e976cb"><![CDATA[https://github.com/Genio250/HK-Boss-Timer/releases/download/v1.1/Boss.Timer.zip]]></Link>
+        <Dependencies>
+            <Dependency>Satchel</Dependency>
+            <Dependency>HKTimer</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/Genio250/HK-Boss-Timer]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://github.com/Genio250/HK-Boss-Timer/blob/main/ReadMe.md]]>
+        </ReadMe>
+        <Issues>
+            <![CDATA[https://github.com/Genio250/HK-Boss-Timer/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Gameplay</Tag>
+        </Tags>
+        <Authors>
+            <Author>Genio250</Author>
+        </Authors>
+    </Manifest>
     <Manifest>
         <Name>core.GMIC</Name>
         <DisplayName>core.G'MIC</DisplayName>
@@ -11770,9 +11796,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>EnchantedMask</Name>
         <Description>Adds new powerups called Glyphs, which can be purchased from the Mask maker.</Description>
-        <Version>1.5.1.0</Version>
-        <Link SHA256="d2c9cadc674bdd169688f920abc2cbce70f3c799ee1996324f18bcf83b146581">
-            <![CDATA[https://github.com/danielstegink/HollowKnight.EnchantedMask/releases/download/1.5.1.0/EnchantedMask.zip]]>
+        <Version>1.5.2.0</Version>
+        <Link SHA256="C24E1FE63612F271DD339D78C0072C1DE27CE0202E61B88531649A43B7B1077B">
+            <![CDATA[https://github.com/danielstegink/HollowKnight.EnchantedMask/releases/download/1.5.2.0/EnchantedMask.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Satchel</Dependency>
