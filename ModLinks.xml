@@ -14146,9 +14146,9 @@ Enjoy!</Description>
         <Manifest>
         <Name>QuirrelBoss</Name>
         <Description>Adds a dream boss fight against Quirrel, accessible from the Blue Lake, the Hall of Gods and the Pantheon of Hallownest.</Description>
-        <Version>1.6.1.0</Version>
-        <Link SHA256="bb6550915753de5c4e88dcd05f5f1d778ea015d9d9643ccb1eb637b4e82b62f7">
-            <![CDATA[https://github.com/gao94612/QuirrelBoss/releases/download/v1.6.1/QuirrelBoss.zip]]>
+        <Version>1.7.0.0</Version>
+        <Link SHA256="3d741eaec7b836367cb2502aadebb9b1ea96a2a48971be8558b5d5fd950fced7">
+            <![CDATA[https://github.com/gao94612/QuirrelBoss/releases/download/v1.7.0/QuirrelBoss.zip]]>
         </Link>
         <Dependencies>
             <Dependency>More Godhome Space</Dependency>
