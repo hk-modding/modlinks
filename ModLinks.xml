@@ -830,25 +830,6 @@
         </Authors>
     </Manifest>
     <Manifest>
-        <Name>U-tils</Name>
-        <Description>Utilities by and for U-tale</Description>
-        <Version>0.0.0.1</Version>
-        <Link SHA256="470288d1496e4ee588e8dc2c30347685257ee956f1c7aaaae1e99c3d8cbe7a76"><![CDATA[https://github.com/U-tale/U-tils/releases/download/v2/U_tils.2.zip]]></Link>
-        <Dependencies />
-        <Repository>
-            <![CDATA[https://github.com/U-tale/U-tils]]>
-        </Repository>
-        <Issues>
-            <![CDATA[https://github.com/U-tale/U-tils/issues]]>
-        </Issues>
-        <Tags>
-            <Tag>Utility</Tag>
-        </Tags>
-        <Authors>
-            <Author>U-tale</Author>
-        </Authors>
-    </Manifest>
-    <Manifest>
         <Name>CharmReValance</Name>
         <Description>Charm and ability overhaul and customization</Description>
         <Version>1.25.10.07</Version>
