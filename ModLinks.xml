@@ -8274,16 +8274,16 @@ Enjoy!</Description>
     <Manifest>
         <Name>Fake Peppino</Name>
         <Description>Adds Fake Peppino boss from Pizza Tower.</Description>
-        <Version>1.2.0.1</Version>
+        <Version>1.2.0.2</Version>
         <Links>
-            <Linux SHA256="9A9CBDBCE2C76197EB5EFE83976F73BC6CB6A488AD10201CB29E8D80E05C8506">
-                <![CDATA[https://github.com/jngo102/FakePeppino/releases/download/1.2.0.1/FakePeppino_Linux.zip]]>
+            <Linux SHA256="D747335C819E2BBB03AA4EDE4871C0154C325C04ABD73C98E74A496A9DA3F24B">
+                <![CDATA[https://github.com/jngo102/FakePeppino/releases/download/1.2.0.2/FakePeppino_Linux.zip]]>
             </Linux>
-            <Mac SHA256="1E51A492CD28F354C88694F1C2085EC6736BFC2B2A2B87818981D98253C9B87B">
-                <![CDATA[https://github.com/jngo102/FakePeppino/releases/download/1.2.0.1/FakePeppino_OSX.zip]]>
+            <Mac SHA256="629466EED193435E3414AE1F1D8F1CF91CE0BE5448A3D97D6074D6B98B651F68">
+                <![CDATA[https://github.com/jngo102/FakePeppino/releases/download/1.2.0.2/FakePeppino_OSX.zip]]>
             </Mac>
-            <Windows SHA256="F47ED0E3FF87CBF436884E70299CBFCA09B030CC7CABE1429B9DE37F1E4DCBDB">
-                <![CDATA[https://github.com/jngo102/FakePeppino/releases/download/1.2.0.1/FakePeppino_Windows.zip]]>
+            <Windows SHA256="CA276A0F4082F0BC16C825933E2F1F27E92B46F64F6A19D3C7D1E74ABF0A59D7">
+                <![CDATA[https://github.com/jngo102/FakePeppino/releases/download/1.2.0.2/FakePeppino_Windows.zip]]>
             </Windows>
         </Links>
         <Dependencies>
