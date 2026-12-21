@@ -48,6 +48,12 @@ jobs:
           ssh-key: ${{ secrets.MODLINKS_CHECKS_DEPLOY_KEY }}
           path: checks
           persist-credentials: false
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 11.x
+      - name: Setup ilspycmd
+        run: |
+          dotnet tool install --global ilspycmd
       - name: Setup ModLinksShaVerifier
         run: |
           wget https://github.com/hk-modding/ModLinksShaScanner/releases/download/v1.4/linux.zip
