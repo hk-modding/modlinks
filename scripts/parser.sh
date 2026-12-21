@@ -62,7 +62,7 @@ while IFS= read -r COMBINATION; do
   else
     readarray -t -d '' allDllFiles < <(find "$SCRIPT_PATH/../__decomp/$MOD_NAME/" -type f -name '*.dll' -print0)
 
-    ilspycmd.cmd --ignore-decompilation-errors --outputdir "$SCRIPT_PATH/../__decomp/$MOD_NAME/" "${allDllFiles[@]}" &>"$SCRIPT_PATH/../__decomp/$MOD_NAME/tmp.log"
+    ilspycmd --ignore-decompilation-errors --outputdir "$SCRIPT_PATH/../__decomp/$MOD_NAME/" "${allDllFiles[@]}" &>"$SCRIPT_PATH/../__decomp/$MOD_NAME/tmp.log"
     if [ $? -ne 0 ]; then
       echo-error "Check" "Mod '$MOD_NAME' caused errors during decompilation!"
       echo-error "Check" "$(cat "$SCRIPT_PATH/../__decomp/$MOD_NAME/tmp.log")"
