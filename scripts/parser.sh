@@ -75,6 +75,10 @@ while IFS= read -r COMBINATION; do
         $((scanResults=scanResults+$?))
       fi 
     done
+    
+    if [ $scanResults -gt 0 ]; then
+      echo-error "Check" "Mod '$MOD_NAME' has $scanResults scan results!"
+    fi
   fi
 
   cd "$SCRIPT_PATH/../__decomp"
