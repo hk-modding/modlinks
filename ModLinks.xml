@@ -14177,4 +14177,25 @@ Enjoy!</Description>
             <Author>gao94612</Author>
         </Authors>
     </Manifest>
+    <Manifest>
+        <Name>RedKnight</Name>
+        <DisplayName>Red Knight</DisplayName>
+        <Description>A mod which literally just makes the Knight red</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="e9f0f8630e101988a8f60a4c11959acba7be2c053ba4a4f36cc53853730a6fb1"><![CDATA[https://github.com/Inschato/RedKnight/releases/download/v1.0.0.0/RedKnight.zip]]></Link>
+        <Dependencies/>
+        <Repository>
+            <![CDATA[https://github.com/Inschato/RedKnight]]>
+        </Repository>
+        <Issues>
+            <![CDATA[https://github.com/Inschato/RedKnight/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>Joke</Tag>
+        </Tags>
+        <Authors>
+            <Author>Inschato</Author>
+        </Authors>
+    </Manifest>
 </ModLinks>
