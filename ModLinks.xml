@@ -14182,7 +14182,9 @@ Enjoy!</Description>
         <DisplayName>HKMPEnemySync</DisplayName>
         <Description>My bad attempt at enemy syncing</Description>
         <Version>0.1.0a</Version>
-        <Link SHA256="477507fa0c2f27a99a93128fb39301a5fce6d5c7f16e91ea5d522ba74b2e1b82"><![CDATA[https://github.com/Folafel/HkmpEnemySync/releases/download/v0.1.0-alpha/HkmpEnemySync.dll]]></Link>
+        <Link SHA256="477507fa0c2f27a99a93128fb39301a5fce6d5c7f16e91ea5d522ba74b2e1b82">
+            <![CDATA[https://github.com/Folafel/HkmpEnemySync/releases/download/v0.1.0-alpha/HkmpEnemySync.dll]]>
+        </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
         </Dependencies>
