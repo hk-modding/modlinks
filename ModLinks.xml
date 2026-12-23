@@ -30,6 +30,19 @@
         </Authors>
     </Manifest>
     <Manifest>
+        <Name>Insane Radiance</Name>
+        <DisplayName>Insane Radiance</DisplayName>
+        <Description>Insane Radiance</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="4ab52dd720969566420988bf7c77df48ff63a29dcb46dda7e8e73c536924dc24"><![CDATA[https://github.com/Coyke010/Insane-Radiance/releases/download/v1.0.0/INSANE.zip]]></Link>
+        <Dependencies>
+            <Dependency>Satchel</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/Coyke010/Insane-Radiance]]>
+        </Repository>
+    </Manifest>
+    <Manifest>
         <Name>core.GMIC</Name>
         <DisplayName>core.G'MIC</DisplayName>
         <Description>a collection of HK-compatible shaders from G'MIC</Description>
@@ -853,25 +866,6 @@
         </Tags>
         <Authors>
             <Author>Sponge2</Author>
-        </Authors>
-    </Manifest>
-    <Manifest>
-        <Name>U-tils</Name>
-        <Description>Utilities by and for U-tale</Description>
-        <Version>0.0.0.1</Version>
-        <Link SHA256="470288d1496e4ee588e8dc2c30347685257ee956f1c7aaaae1e99c3d8cbe7a76"><![CDATA[https://github.com/U-tale/U-tils/releases/download/v2/U_tils.2.zip]]></Link>
-        <Dependencies />
-        <Repository>
-            <![CDATA[https://github.com/U-tale/U-tils]]>
-        </Repository>
-        <Issues>
-            <![CDATA[https://github.com/U-tale/U-tils/issues]]>
-        </Issues>
-        <Tags>
-            <Tag>Utility</Tag>
-        </Tags>
-        <Authors>
-            <Author>U-tale</Author>
         </Authors>
     </Manifest>
     <Manifest>
@@ -8280,16 +8274,16 @@ Enjoy!</Description>
     <Manifest>
         <Name>Fake Peppino</Name>
         <Description>Adds Fake Peppino boss from Pizza Tower.</Description>
-        <Version>1.2.0.1</Version>
+        <Version>1.2.0.2</Version>
         <Links>
-            <Linux SHA256="9A9CBDBCE2C76197EB5EFE83976F73BC6CB6A488AD10201CB29E8D80E05C8506">
-                <![CDATA[https://github.com/jngo102/FakePeppino/releases/download/1.2.0.1/FakePeppino_Linux.zip]]>
+            <Linux SHA256="D747335C819E2BBB03AA4EDE4871C0154C325C04ABD73C98E74A496A9DA3F24B">
+                <![CDATA[https://github.com/jngo102/FakePeppino/releases/download/1.2.0.2/FakePeppino_Linux.zip]]>
             </Linux>
-            <Mac SHA256="1E51A492CD28F354C88694F1C2085EC6736BFC2B2A2B87818981D98253C9B87B">
-                <![CDATA[https://github.com/jngo102/FakePeppino/releases/download/1.2.0.1/FakePeppino_OSX.zip]]>
+            <Mac SHA256="629466EED193435E3414AE1F1D8F1CF91CE0BE5448A3D97D6074D6B98B651F68">
+                <![CDATA[https://github.com/jngo102/FakePeppino/releases/download/1.2.0.2/FakePeppino_OSX.zip]]>
             </Mac>
-            <Windows SHA256="F47ED0E3FF87CBF436884E70299CBFCA09B030CC7CABE1429B9DE37F1E4DCBDB">
-                <![CDATA[https://github.com/jngo102/FakePeppino/releases/download/1.2.0.1/FakePeppino_Windows.zip]]>
+            <Windows SHA256="CA276A0F4082F0BC16C825933E2F1F27E92B46F64F6A19D3C7D1E74ABF0A59D7">
+                <![CDATA[https://github.com/jngo102/FakePeppino/releases/download/1.2.0.2/FakePeppino_Windows.zip]]>
             </Windows>
         </Links>
         <Dependencies>
@@ -14165,9 +14159,9 @@ Enjoy!</Description>
         <Manifest>
         <Name>QuirrelBoss</Name>
         <Description>Adds a dream boss fight against Quirrel, accessible from the Blue Lake, the Hall of Gods and the Pantheon of Hallownest.</Description>
-        <Version>1.6.1.0</Version>
-        <Link SHA256="bb6550915753de5c4e88dcd05f5f1d778ea015d9d9643ccb1eb637b4e82b62f7">
-            <![CDATA[https://github.com/gao94612/QuirrelBoss/releases/download/v1.6.1/QuirrelBoss.zip]]>
+        <Version>1.7.0.0</Version>
+        <Link SHA256="3d741eaec7b836367cb2502aadebb9b1ea96a2a48971be8558b5d5fd950fced7">
+            <![CDATA[https://github.com/gao94612/QuirrelBoss/releases/download/v1.7.0/QuirrelBoss.zip]]>
         </Link>
         <Dependencies>
             <Dependency>More Godhome Space</Dependency>
@@ -14207,6 +14201,27 @@ Enjoy!</Description>
         </Tags>
         <Authors>
             <Author>Folafel</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>RedKnight</Name>
+        <DisplayName>Red Knight</DisplayName>
+        <Description>A mod which literally just makes the Knight red</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="e9f0f8630e101988a8f60a4c11959acba7be2c053ba4a4f36cc53853730a6fb1"><![CDATA[https://github.com/Inschato/RedKnight/releases/download/v1.0.0.0/RedKnight.zip]]></Link>
+        <Dependencies/>
+        <Repository>
+            <![CDATA[https://github.com/Inschato/RedKnight]]>
+        </Repository>
+        <Issues>
+            <![CDATA[https://github.com/Inschato/RedKnight/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>Joke</Tag>
+        </Tags>
+        <Authors>
+            <Author>Inschato</Author>
         </Authors>
     </Manifest>
 </ModLinks>
