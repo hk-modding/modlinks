@@ -14184,6 +14184,34 @@ Enjoy!</Description>
         </Authors>
     </Manifest>
     <Manifest>
+        <Name>HKMPEnemySync</Name>
+        <DisplayName>HKMPEnemySync</DisplayName>
+        <Description>My bad attempt at enemy syncing</Description>
+        <Version>0.1.0.0</Version>
+        <Link SHA256="477507fa0c2f27a99a93128fb39301a5fce6d5c7f16e91ea5d522ba74b2e1b82">
+            <![CDATA[https://github.com/Folafel/HkmpEnemySync/releases/download/v0.1.0-alpha/HkmpEnemySync.dll]]>
+        </Link>
+        <Dependencies>
+            <Dependency>HKMP</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/Folafel/HkmpEnemySync]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://raw.githubusercontent.com/Folafel/HkmpEnemySync/refs/heads/main/README.md]]>
+        </ReadMe>
+        <Issues>
+            <![CDATA[https://github.com/Folafel/HkmpEnemySync/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>Folafel</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
         <Name>RedKnight</Name>
         <DisplayName>Red Knight</DisplayName>
         <Description>A mod which literally just makes the Knight red</Description>
