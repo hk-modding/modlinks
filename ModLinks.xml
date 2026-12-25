@@ -3,34 +3,92 @@
     xmlns:xsd="http://www.w3.org/2001/XMLSchema"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="https://github.com/HollowKnight-Modding/HollowKnight.ModLinks/HollowKnight.ModManager https://raw.githubusercontent.com/HollowKnight-Modding/HollowKnight.ModLinks/main/Schemas/ModLinks.xml">
-	<Manifest>
-	    <Name>core.GMIC</Name>
-	    <DisplayName>core.G'MIC</DisplayName>
-	    <Description>a collection of HK-compatible shaders from G'MIC</Description>
-	    <Version>0.1.0.0</Version>
-	    <Link SHA256="c876ccb9c4cede827ed53d9b590f035811b6e1525873e1ef1514365713f4efdb"><![CDATA[https://github.com/Pikatyu8/core.G-MIC/releases/download/v0.1.0/core.GMIC.dll]]></Link>
-	    <Dependencies>
-	        <Dependency>Satchel</Dependency>
-	    </Dependencies>
-	    <Repository>
-	        <![CDATA[https://github.com/Pikatyu8/core.G-MIC]]>
-	    </Repository>
-	    <ReadMe>
-	        <![CDATA[https://github.com/Pikatyu8/core.G-MIC/raw/refs/heads/main/README.md]]>
-	    </ReadMe>
-	    <Issues>
-	        <![CDATA[https://github.com/Pikatyu8/core.G-MIC/issues]]>
-	    </Issues>
-	    <Tags>
-	        <Tag>Cosmetic</Tag>
-	        <Tag>Library</Tag>
-	        <Tag>LLM-Assisted</Tag>
-	    </Tags>
-	    <Authors>
-	        <Author>Pikatyu8</Author>
-	    </Authors>
-	</Manifest>
-    
+        <Manifest>
+        <Name>BossTimer</Name>
+        <DisplayName>Boss Timer</DisplayName>
+        <Description>An HKTimer addon to time boss fights in the Hall of Gods. Check ReadMe for supported fights.</Description>
+        <Version>1.1.0.0</Version>
+        <Link SHA256="af718ec20f3da22da5d1ceb8f3a10c9ff5608c5650d04a4353a846e5e5e976cb"><![CDATA[https://github.com/Genio250/HK-Boss-Timer/releases/download/v1.1/Boss.Timer.zip]]></Link>
+        <Dependencies>
+            <Dependency>Satchel</Dependency>
+            <Dependency>HKTimer</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/Genio250/HK-Boss-Timer]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://github.com/Genio250/HK-Boss-Timer/blob/main/ReadMe.md]]>
+        </ReadMe>
+        <Issues>
+            <![CDATA[https://github.com/Genio250/HK-Boss-Timer/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Gameplay</Tag>
+        </Tags>
+        <Authors>
+            <Author>Genio250</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>Insane Radiance</Name>
+        <DisplayName>Insane Radiance</DisplayName>
+        <Description>Insane Radiance</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="4ab52dd720969566420988bf7c77df48ff63a29dcb46dda7e8e73c536924dc24"><![CDATA[https://github.com/Coyke010/Insane-Radiance/releases/download/v1.0.0/INSANE.zip]]></Link>
+        <Dependencies>
+            <Dependency>Satchel</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/Coyke010/Insane-Radiance]]>
+        </Repository>
+    </Manifest>
+    <Manifest>
+        <Name>core.GMIC</Name>
+        <DisplayName>core.G'MIC</DisplayName>
+        <Description>a collection of HK-compatible shaders from G'MIC</Description>
+        <Version>0.1.0.0</Version>
+        <Link SHA256="c876ccb9c4cede827ed53d9b590f035811b6e1525873e1ef1514365713f4efdb"><![CDATA[https://github.com/Pikatyu8/core.G-MIC/releases/download/v0.1.0/core.GMIC.dll]]></Link>
+        <Dependencies>
+            <Dependency>Satchel</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/Pikatyu8/core.G-MIC]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://github.com/Pikatyu8/core.G-MIC/raw/refs/heads/main/README.md]]>
+        </ReadMe>
+        <Issues>
+            <![CDATA[https://github.com/Pikatyu8/core.G-MIC/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Cosmetic</Tag>
+            <Tag>Library</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>Pikatyu8</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>CustomMenuBackground</Name>
+        <DisplayName>Custom Menu Background</DisplayName>
+        <Description>Adds your own images as menu styles in Extras &gt; Menu Style. Put them in the mod's images folder and restart the game.</Description>
+        <Version>1.0.1.0</Version>
+        <Link SHA256="B1773DB687E68C71269E48A6384FE204977D697F01D1DD9EC66D4CF8E0865666"><![CDATA[https://github.com/sergiarjogo-prog/CustomMenuBackgroundImages/releases/download/v1.0.1/CustomMenuBackground.zip]]></Link>
+        <Dependencies>
+            <Dependency>SFCore</Dependency>
+        </Dependencies>
+        <Repository><![CDATA[https://github.com/sergiarjogo-prog/CustomMenuBackgroundImages]]></Repository>
+        <Issues><![CDATA[https://github.com/sergiarjogo-prog/CustomMenuBackgroundImages/issues]]></Issues>
+        <Tags>
+            <Tag>Cosmetic</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>sergiarjogo-prog</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
         <Name>NightmareAccess</Name>
         <DisplayName>Nightmare Access</DisplayName>
         <Description>Adds randomized non-consumable access requirements (Geo, Eggs, Essence, abilities, collectibles, etc.) to Randomizer 4 items and locations.</Description>
@@ -808,25 +866,6 @@
         </Tags>
         <Authors>
             <Author>Sponge2</Author>
-        </Authors>
-    </Manifest>
-    <Manifest>
-        <Name>U-tils</Name>
-        <Description>Utilities by and for U-tale</Description>
-        <Version>0.0.0.1</Version>
-        <Link SHA256="470288d1496e4ee588e8dc2c30347685257ee956f1c7aaaae1e99c3d8cbe7a76"><![CDATA[https://github.com/U-tale/U-tils/releases/download/v2/U_tils.2.zip]]></Link>
-        <Dependencies />
-        <Repository>
-            <![CDATA[https://github.com/U-tale/U-tils]]>
-        </Repository>
-        <Issues>
-            <![CDATA[https://github.com/U-tale/U-tils/issues]]>
-        </Issues>
-        <Tags>
-            <Tag>Utility</Tag>
-        </Tags>
-        <Authors>
-            <Author>U-tale</Author>
         </Authors>
     </Manifest>
     <Manifest>
@@ -1897,8 +1936,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>MoreStags</Name>
         <Description>A Randomizer connection which adds new stag stations</Description>
-        <Version>1.1.2.8</Version>
-        <Link SHA256="CAF0BE52A21F315093E0F54721AF116095601A451BC197AEAC307041FB6C801B"><![CDATA[https://github.com/TheMathGeek314/MoreStags/releases/download/v1.1.2.8/MoreStags.zip]]></Link>
+        <Version>1.1.2.10</Version>
+        <Link SHA256="A64704EB6966E4AFBB348B56D26C9F8AE150D6AB2C0058BCEAD8032CFFEDE779"><![CDATA[https://github.com/TheMathGeek314/MoreStags/releases/download/v1.1.2.10/MoreStags.zip]]></Link>
         <Dependencies>
             <Dependency>AlreadyEnoughPlayMaker</Dependency>
             <Dependency>ItemChanger</Dependency>
@@ -6929,9 +6968,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>GodSeekerPlus</Name>
         <Description>Various tweaks and utilities to enhance your Godhome experience</Description>
-        <Version>0.25.0.0</Version>
-        <Link SHA256="764DE0440103EC49F1F840DF144E678B79695F07B54D81BCCDC5F6B3E1753A52">
-            <![CDATA[https://github.com/Clazex/HollowKnight.GodSeekerPlus/releases/download/v0.25.0/GodSeekerPlus.zip]]>
+        <Version>0.26.0.0</Version>
+        <Link SHA256="6DFEB2E7B98087F7692ABA4EEAC478E1307736E6B5F59E90716EBA63319075AD">
+            <![CDATA[https://github.com/Clazex/HollowKnight.GodSeekerPlus/releases/download/v0.26.0/GodSeekerPlus.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Osmi</Dependency>
@@ -6940,6 +6979,9 @@ Enjoy!</Description>
         <Repository>
             <![CDATA[https://github.com/Clazex/HollowKnight.GodSeekerPlus/]]>
         </Repository>
+        <Issues>
+            <![CDATA[https://github.com/Clazex/HollowKnight.GodSeekerPlus/issues/]]>
+        </Issues>
         <Tags>
             <Tag>Gameplay</Tag>
             <Tag>Utility</Tag>
@@ -6950,6 +6992,7 @@ Enjoy!</Description>
             <Author>HKLab</Author>
             <Author>nQvTgLrp</Author>
             <Author>Roy</Author>
+            <Author>RunninglVlan</Author>
         </Authors>
     </Manifest>
     <Manifest>
@@ -8231,16 +8274,16 @@ Enjoy!</Description>
     <Manifest>
         <Name>Fake Peppino</Name>
         <Description>Adds Fake Peppino boss from Pizza Tower.</Description>
-        <Version>1.2.0.1</Version>
+        <Version>1.2.0.2</Version>
         <Links>
-            <Linux SHA256="9A9CBDBCE2C76197EB5EFE83976F73BC6CB6A488AD10201CB29E8D80E05C8506">
-                <![CDATA[https://github.com/jngo102/FakePeppino/releases/download/1.2.0.1/FakePeppino_Linux.zip]]>
+            <Linux SHA256="D747335C819E2BBB03AA4EDE4871C0154C325C04ABD73C98E74A496A9DA3F24B">
+                <![CDATA[https://github.com/jngo102/FakePeppino/releases/download/1.2.0.2/FakePeppino_Linux.zip]]>
             </Linux>
-            <Mac SHA256="1E51A492CD28F354C88694F1C2085EC6736BFC2B2A2B87818981D98253C9B87B">
-                <![CDATA[https://github.com/jngo102/FakePeppino/releases/download/1.2.0.1/FakePeppino_OSX.zip]]>
+            <Mac SHA256="629466EED193435E3414AE1F1D8F1CF91CE0BE5448A3D97D6074D6B98B651F68">
+                <![CDATA[https://github.com/jngo102/FakePeppino/releases/download/1.2.0.2/FakePeppino_OSX.zip]]>
             </Mac>
-            <Windows SHA256="F47ED0E3FF87CBF436884E70299CBFCA09B030CC7CABE1429B9DE37F1E4DCBDB">
-                <![CDATA[https://github.com/jngo102/FakePeppino/releases/download/1.2.0.1/FakePeppino_Windows.zip]]>
+            <Windows SHA256="CA276A0F4082F0BC16C825933E2F1F27E92B46F64F6A19D3C7D1E74ABF0A59D7">
+                <![CDATA[https://github.com/jngo102/FakePeppino/releases/download/1.2.0.2/FakePeppino_Windows.zip]]>
             </Windows>
         </Links>
         <Dependencies>
@@ -8613,9 +8656,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>BugPrince</Name>
         <Description>A Randomizer 4 connection which combines Blue Prince mechanics with Hollow Knight transition randomizer.</Description>
-        <Version>1.5.4.0</Version>
-        <Link SHA256="6dbce68f1d5742ad5bb5356051104f94215167ba0bb5ad85b15c00dfdc598998">
-            <![CDATA[https://github.com/dplochcoder/HollowKnight.BugPrince/releases/download/v1.5.4.0/BugPrince.zip]]>
+        <Version>1.5.5.0</Version>
+        <Link SHA256="92fbbf5eca944fb78d00042834978a2ac42cf463f69ce039ff5119ec25c42c52">
+            <![CDATA[https://github.com/dplochcoder/HollowKnight.BugPrince/releases/download/v1.5.5.0/BugPrince.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Benchwarp</Dependency>
@@ -11445,9 +11488,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>Architect</Name>
         <Description>A Hollow Knight level editor mod, easily make and share custom levels with an in-game level editor and level sharer.</Description>
-        <Version>3.41.0.0</Version>
-        <Link SHA256="c948266dcd1621ee6ac01f14ac22f32acf8e8f92c6744f232514aa111d316547">
-            <![CDATA[https://github.com/cometcake575/Architect-HK/releases/download/3.41.0.0/Architect.zip]]>
+        <Version>3.42.1.0</Version>
+        <Link SHA256="7155a778a6789a9a5c76bd51b7d686c401dac2e712aa6bf376da786140ddb176">
+            <![CDATA[https://github.com/cometcake575/Architect-HK/releases/download/3.42.1.0/Architect.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Satchel</Dependency>
@@ -11540,9 +11583,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>UltimateChickenKnight</Name>
         <Description>Ultimate Chicken Horse in Hollow Knight, using HKMP and the Architect mod.</Description>
-        <Version>4.0.12.1</Version>
-        <Link SHA256="f13c0acb7a5c05bd4fb192cfcb263e472f23605ab2af4b58d7ec883ce1cdf8f0">
-            <![CDATA[https://github.com/cometcake575/UltimateChickenKnight/releases/download/1.0.12.1/UltimateChickenKnight.zip]]>
+        <Version>2.0.2.0</Version>
+        <Link SHA256="0982485898911998708ed25e750437f1abb687ce30c2bd5c07cce57cc7b247dc">
+            <![CDATA[https://github.com/cometcake575/UltimateChickenKnight/releases/download/2.0.2.0/UltimateChickenKnight.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Architect</Dependency>
@@ -11766,9 +11809,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>EnchantedMask</Name>
         <Description>Adds new powerups called Glyphs, which can be purchased from the Mask maker.</Description>
-        <Version>1.5.1.0</Version>
-        <Link SHA256="d2c9cadc674bdd169688f920abc2cbce70f3c799ee1996324f18bcf83b146581">
-            <![CDATA[https://github.com/danielstegink/HollowKnight.EnchantedMask/releases/download/1.5.1.0/EnchantedMask.zip]]>
+        <Version>1.5.2.0</Version>
+        <Link SHA256="C24E1FE63612F271DD339D78C0072C1DE27CE0202E61B88531649A43B7B1077B">
+            <![CDATA[https://github.com/danielstegink/HollowKnight.EnchantedMask/releases/download/1.5.2.0/EnchantedMask.zip]]>
         </Link>
         <Dependencies>
             <Dependency>Satchel</Dependency>
@@ -12782,7 +12825,7 @@ Enjoy!</Description>
         <Name>SyncDreamShield</Name>
         <Description>Syncs your Dream Shield with other players in HKMP</Description>
         <Version>1.0.1.0</Version>
-        <Link SHA256="B58857802574414137AF9D29FCDE3692F7DC6D30EF55063BAFF00DE853B22D15">
+        <Link SHA256="485BA5FCF42A21BFB6292D5F183516D40A706139749B01104C912CF2D5C1A90C">
             <![CDATA[https://github.com/BobbyTheCatfish/HKMP.SyncDreamShield/releases/download/0.1.0/SyncDreamShield.zip]]>
         </Link>
         <Dependencies>
@@ -12961,8 +13004,8 @@ Enjoy!</Description>
         <Name>Charm Rebalanced</Name>
         <DisplayName>Charm Rebalanced Mod</DisplayName>
         <Description>Click [View Readme] to see all the changes. If you enjoy the mod, please consider giving the GitHub repository a star, this will help spread the mod to more people!</Description>
-        <Version>3.0.7.0</Version>
-        <Link SHA256="15c78ed5d2a4a49d2badb58be2d749fb2464cebbe3edad04ec29f3c08dcfccb0"><![CDATA[https://github.com/GyVn87/Charm-Rebalanced-Mod/releases/download/v3.0.7.0/CharmRebalanced.zip]]></Link>
+        <Version>3.0.9.0</Version>
+        <Link SHA256="685bd8b6551a3d285edd49107fa611551d518f422a0b5cc326184c358db47a62"><![CDATA[https://github.com/GyVn87/Charm-Rebalanced-Mod/releases/download/v3.0.9.0/CharmRebalanced.zip]]></Link>
         <Dependencies>
             <Dependency>SFCore</Dependency>
         </Dependencies>
@@ -13500,9 +13543,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>HKMP.Rounds</Name>
         <Description>An HKMP addon that adds a round-based system, automatic round starts, and PvP win statistics.</Description>
-        <Version>2.0.0.0</Version>
-        <Link SHA256="07bdaace477b9b14b19226d42da0c6e4c00da94512412be11690ef2bccd1d64f">
-            <![CDATA[https://github.com/aristocrat27/HKMP.Rounds/releases/download/2.0.0.0/HKMP.Rounds.zip]]>
+        <Version>2.1.1.1</Version>
+        <Link SHA256="3d0f7eb644ecd7eb84086ba3dd9644fe07ffb037246680647ee2b17508085804">
+            <![CDATA[https://github.com/aristocrat27/HKMP.Rounds/releases/download/2.1.1.1/HKMP.Rounds.zip]]>
         </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
@@ -13514,6 +13557,7 @@ Enjoy!</Description>
         <Tags>
             <Tag>Gameplay</Tag>
             <Tag>Utility</Tag>
+            <Tag>LLM-Assisted</Tag>
         </Tags>
         <Authors>
             <Author>Aristocrat</Author>
@@ -13522,9 +13566,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>HKMP.Timer</Name>
         <Description>Synchronized timer/stopwatch for Hollow Knight multiplayer through HKMP.</Description>
-        <Version>1.2.0.0</Version>
-        <Link SHA256="d3e513699b0208975ccd077a574726fc035dd6ee806f2cdd6fd4db787772841c">
-            <![CDATA[https://github.com/aristocrat27/HKMP.Timer/releases/download/1.2.0.0/HKMP.Timer.zip]]>
+        <Version>1.2.0.1</Version>
+        <Link SHA256="a17522bc3ef132405edd4a7351f4b00917e1840c78f1f1c9f2afa692dbc3ae52">
+            <![CDATA[https://github.com/aristocrat27/HKMP.Timer/releases/download/1.2.0.1/HKMP.Timer.zip]]>
         </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
@@ -13536,6 +13580,7 @@ Enjoy!</Description>
         <Tags>
             <Tag>Accessibility</Tag>
             <Tag>Utility</Tag>
+            <Tag>LLM-Assisted</Tag>
         </Tags>
         <Authors>
             <Author>Aristocrat</Author>
@@ -13562,9 +13607,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>HollowKnightTAS</Name>
         <Description>A TAS toolkit for Hollow Knight with a visual Studio editor, frame-by-frame input editing, recording and replay, timeline branching, MP4 export, and local control for AI agents and scripts. Windows only.</Description>
-        <Version>0.1.7.0</Version>
-        <Link SHA256="af993061af51ef7ed12804704dec0fbf250f06e8a519e395d2dc1a3f243ce58f">
-            <![CDATA[https://github.com/windplusflower/HollowKnightTASMod/releases/download/v0.1.7/HollowKnightTAS.zip]]>
+        <Version>1.2.5.0</Version>
+        <Link SHA256="03d10c8cfa933e4118b25fb1123bbf5bc5f9cbd56add6fd7185fafc98916a9e9">
+            <![CDATA[https://github.com/windplusflower/HollowKnightTASMod/releases/download/v1.2.5/HollowKnightTAS.zip]]>
         </Link>
         <Dependencies />
         <Repository>
@@ -13647,8 +13692,8 @@ Enjoy!</Description>
         <Name>Hollow Knight 8-Player Co-op</Name>
         <DisplayName>Hollow Knight 8-Player Co-op</DisplayName>
         <Description>Local co-op for up to 8 players, with independent controls, charms and roles, shared progression, and configurable PvP arenas.</Description>
-        <Version>0.11.2.0</Version>
-        <Link SHA256="62FB936525F5A6A704A3C6854CBFC289C258F3DFD84A0148DEE4732BA9EDCB8A"><![CDATA[https://github.com/RaulSB-code/HollowKnight-Local8/releases/download/v0.11.2/HollowKnightLocal8-v0.11.2.zip]]></Link>
+        <Version>0.11.3.0</Version>
+        <Link SHA256="1E3E3094B2CA4DDD81F80BB6D423E3E338792BC8D72E4570D1DF37B598823EAE"><![CDATA[https://github.com/RaulSB-code/HollowKnight-Local8/releases/download/v0.11.3/HollowKnightLocal8-v0.11.3.zip]]></Link>
         <Dependencies />
         <Repository><![CDATA[https://github.com/RaulSB-code/HollowKnight-Local8]]></Repository>
         <ReadMe><![CDATA[https://raw.githubusercontent.com/RaulSB-code/HollowKnight-Local8/main/README.md]]></ReadMe>
@@ -13705,6 +13750,7 @@ Enjoy!</Description>
         <Tags>
             <Tag>Accessibility</Tag>
             <Tag>Utility</Tag>
+            <Tag>LLM-Assisted</Tag>
         </Tags>
         <Authors>
             <Author>Aristocrat</Author>
@@ -13750,6 +13796,7 @@ Enjoy!</Description>
         <Tags>
             <Tag>Accessibility</Tag>
             <Tag>Utility</Tag>
+            <Tag>LLM-Assisted</Tag>
         </Tags>
         <Authors>
             <Author>Aristocrat</Author>
@@ -13839,11 +13886,14 @@ Enjoy!</Description>
     </Manifest>
     <Manifest>
         <Name>Stumble</Name>
-        <Description>The Knight is a little clumsy: every so often while running, they trip, fall flat on their face, and have to pick themselves back up. With the Mantis Claw, they sometimes lose their grip on walls too.</Description>
-        <Version>0.2.0.0</Version>
-        <Link SHA256="0d0b8b4523fdd4353bfd449a125775bd843222b3ea08eb422a7945b1dc058b22">https://github.com/BShadid/HKStumbleMod/releases/download/v0.2/Stumble.zip</Link>
+        <Description>The Knight is a little clumsy: they trip while running, slip off walls, and have to pick themselves back up. With HKMP, friends can help.</Description>
+        <Version>0.4.0.0</Version>
+        <Link SHA256="56ac699bdc9293b4090b209282410b059453f0cfed8b163a143b46335ac348a2">https://github.com/BShadid/HKStumbleMod/releases/download/v0.4/Stumble.zip</Link>
         <Dependencies/>
         <Repository>https://github.com/BShadid/HKStumbleMod</Repository>
+        <Integrations>
+            <Integration>HKMP</Integration>
+        </Integrations>
         <Tags>
             <Tag>Gameplay</Tag>
             <Tag>LLM-Assisted</Tag>
@@ -13855,9 +13905,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>HKMP.MoreTeams</Name>
         <Description>An HKMP addon that adds 8 additional teams and the ability to create custom ones.</Description>
-        <Version>1.0.1.0</Version>
-        <Link SHA256="ec824db10b794b7cb5fda06e6bc6e0697d666920d7d255b76c1a3e586f173af4">
-            <![CDATA[https://github.com/aristocrat27/HKMP.MoreTeams/releases/download/1.0.1.0/HKMP.MoreTeams.zip]]>
+        <Version>1.0.1.1</Version>
+        <Link SHA256="9637758ef2684204031c22593202a21c3b506c219d9899df27f534c1d2811aca">
+            <![CDATA[https://github.com/aristocrat27/HKMP.MoreTeams/releases/download/1.0.1.1/HKMP.MoreTeams.zip]]>
         </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
@@ -13865,51 +13915,52 @@ Enjoy!</Description>
         <Repository>
             <![CDATA[https://github.com/aristocrat27/HKMP.MoreTeams]]>
         </Repository>
-<Integrations>
-        <Integration>HKMP.List</Integration>
-    </Integrations>
+        <Integrations>
+            <Integration>HKMP.List</Integration>
+        </Integrations>
         <Tags>
             <Tag>Accessibility</Tag>
             <Tag>Utility</Tag>
+            <Tag>LLM-Assisted</Tag>
         </Tags>
         <Authors>
             <Author>Aristocrat</Author>
         </Authors>
     </Manifest>
-	<Manifest>
-		<Name>ParryMod</Name>
-		<Description>Sekiro-inspired parry with hand-drawn animations, custom sounds and boss reactions. Adds Shinobi's Charm.</Description>
-		<Version>1.0.1.0</Version>
-		<Link SHA256="cfba49177c0ba589f7a44b004517fb72a238b370ebd4b10d0fb8d415aa58d64a"><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/v1.0.1.0/ParryMod.zip]]></Link>
-		<Dependencies>
-			<Dependency>SFCore</Dependency>
-		</Dependencies>
-		<Repository><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods]]></Repository>
-		<Issues><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/issues]]></Issues>
-		<Tags>
-			<Tag>Gameplay</Tag>
-			<Tag>LLM-Assisted</Tag>
-		</Tags>
-		<Authors>
-			<Author>Lewixen</Author>
-		</Authors>
-	</Manifest>
-	<Manifest>
-		<Name>Back Dash</Name>
-		<Description>Brings back the cut beta back dash: dash backwards without turning around, also as a shadow dash.</Description>
-		<Version>1.0.0.0</Version>
-		<Link SHA256="d8a7f66f3fabd9f151f70a76a09466bfdfe5e90bbec54d3091f40bc2cbe0e0c5"><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/v1.0.0.0/BackDash.zip]]></Link>
-		<Dependencies />
-		<Repository><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/blob/main/BACKDASH.md]]></Repository>
-		<Issues><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/issues]]></Issues>
-		<Tags>
-			<Tag>Gameplay</Tag>
-			<Tag>LLM-Assisted</Tag>
-		</Tags>
-		<Authors>
-			<Author>Lewixen</Author>
-		</Authors>
-	</Manifest>
+    <Manifest>
+        <Name>ParryMod</Name>
+        <Description>Sekiro-inspired parry with hand-drawn animations, custom sounds and boss reactions. Adds Shinobi's Charm.</Description>
+        <Version>1.0.3.0</Version>
+        <Link SHA256="30fb7060f2f8d474f15366e21326731878954a77e1b4f5d8f9b261fb2940a2a0"><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/1.0.3.0/ParryMod.zip]]></Link>
+        <Dependencies>
+            <Dependency>SFCore</Dependency>
+        </Dependencies>
+        <Repository><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods]]></Repository>
+        <Issues><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/issues]]></Issues>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>Lewixen</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>Back Dash</Name>
+        <Description>Brings back the cut beta back dash: dash backwards without turning around, also as a shadow dash.</Description>
+        <Version>1.0.1.0</Version>
+        <Link SHA256="159e374d4bd7ae62b74be684ec416b71ae17144230a0c51ddf9485288e53c375"><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/releases/download/1.0.1.0/BackDash.zip]]></Link>
+        <Dependencies />
+        <Repository><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/blob/main/BACKDASH.md]]></Repository>
+        <Issues><![CDATA[https://github.com/Lewixen/Parry-and-Back-Dash-Mods/issues]]></Issues>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>Lewixen</Author>
+        </Authors>
+    </Manifest>
     <Manifest>
         <Name>CreatureSpawner</Name>
         <DisplayName>Creature Spawner</DisplayName>
@@ -13937,10 +13988,340 @@ Enjoy!</Description>
             <Author>rennpas</Author>
         </Authors>
     </Manifest>
-	<Manifest>
+    <Manifest>
+        <Name>Baseball Minigame</Name>
+        <Description>Somebody left a baseball bat by the well in Dirtmouth, and Hornet has agreed to pitch. Hit home runs from Greenpath to the Path of Pain for relics (and Randomizer 4 checks).</Description>
+        <Version>0.1.0.0</Version>
+        <Link SHA256="133f0c53ec67c51ceea72341d67811ed47aed61bb4732ed121284ad000d15def"><![CDATA[https://github.com/BShadid/HKFrontyardBaseball/releases/download/v0.1.0/FrontyardBaseball.zip]]></Link>
+        <Dependencies />
+        <Repository><![CDATA[https://github.com/BShadid/HKFrontyardBaseball]]></Repository>
+        <ReadMe><![CDATA[https://github.com/BShadid/HKFrontyardBaseball/raw/refs/heads/main/README.md]]></ReadMe>
+        <Issues><![CDATA[https://github.com/BShadid/HKFrontyardBaseball/issues]]></Issues>
+        <Integrations>
+            <Integration>Randomizer 4</Integration>
+        </Integrations>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>TCM</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>Unsteady Body</Name>
+        <Description>Steady Body has a second side. Turn it over at a bench and every nail strike sends the Knight flying: backwards, skywards, and into places they were never meant to reach.</Description>
+        <Version>0.1.1.0</Version>
+        <Link SHA256="b2a7f91594178e7eda550b6e6e1717d317482d973e53b70ff08c8aa111414f8e">https://github.com/BShadid/HKUnsteadyBodyMod/releases/download/v0.1.1/UnsteadyBody.zip</Link>
+        <Dependencies/>
+        <Repository>https://github.com/BShadid/HKUnsteadyBodyMod</Repository>
+        <Issues>https://github.com/BShadid/HKUnsteadyBodyMod/issues</Issues>
+        <Integrations>
+            <Integration>ItemChanger</Integration>
+            <Integration>Custom Knight</Integration>
+        </Integrations>
+        <Tags>
+            <Tag>Charm</Tag>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>TCM</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>HKMP.SharedGeo</Name>
+        <Description>An HKMP addon that adds a shared team geo wallet with HKMP.MoreTeams support.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="0cef6b09e07ed4e6f067acc2238b29448bd9609398bd08a1a7ccd212859436f1">
+            <![CDATA[https://github.com/aristocrat27/HKMP.SharedGeo/releases/download/1.0.0.0/HKMP.SharedGeo.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>HKMP</Dependency>
+            <Dependency>Satchel</Dependency>
+            <Dependency>ItemChanger</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/aristocrat27/HKMP.SharedGeo]]>
+        </Repository>
+        <Integrations>
+            <Integration>HKMP.MoreTeams</Integration>
+        </Integrations>
+        <Tags>
+            <Tag>Accessibility</Tag>
+            <Tag>Utility</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>Aristocrat</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>CosmicClone</Name>
+        <Description>Spawns customizable shadow clones that mimic your movements, nail slashes, and spells to chase you.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="83b8f9aa5d243e17bd3102ef7cd10c173775cba0fd5221055b1cf294c76832d0">
+            <![CDATA[https://github.com/SleddedFrog/Hollow-Knight-CosmicClone/releases/download/Releases/CosmicClone-v1.0.0.zip]]>
+        </Link>
+        <Dependencies />
+        <Repository>
+            <![CDATA[https://github.com/SleddedFrog/Hollow-Knight-CosmicClone]]>
+        </Repository>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>SleddedFrog</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>AspectRatioFixes</Name>
+        <DisplayName>Aspect Ratio Fixes</DisplayName>
+        <Description>Aspect ratio fixes for ultrawide screens and display switching (formerly Cinematic Aspect). Video cinematics shown in 16:9 without distortion on non-16:9 screens, and native resolution at startup when the saved one doesn't match the monitor (e.g. 32:9 monitor to 4K TV). Made to go with WideCamera.</Description>
+        <Version>1.1.0.0</Version>
+        <Link SHA256="0400D7335CEE7FE70D5EE383C9AAF5BB7E79DED3C921EA48011EAE09E172BC79">
+            <![CDATA[https://github.com/yanouzz/AspectRatioFixes/releases/download/v1.1.0.0/AspectRatioFixes.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>WideCamera</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/yanouzz/AspectRatioFixes/]]>
+        </Repository>
+        <Issues>
+            <![CDATA[https://github.com/yanouzz/AspectRatioFixes/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Utility</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>yanouzz</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>OpenCrossroads</Name>
+        <DisplayName>Open Crossroads</DisplayName>
+        <Description>Removes the four blockades in the Infected Crossroads.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="399719be80d3affb6bab6dad75b84b1a527fd857e0e22c670d692673837ef109"><![CDATA[https://github.com/FiNu235/OpenCrossroads/releases/download/1.0.0.0/OpenCrossroads.zip]]></Link>
+        <Dependencies />
+        <Repository><![CDATA[https://github.com/FiNu235/OpenCrossroads]]></Repository>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>FiNu_235</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>HollowPixelizer</Name>
+        <DisplayName>Hollow Pixelizer</DisplayName>
+        <Description>Turns the whole game into pixel art, live: pixel size x2-x12, grid-snapped camera, redrawn characters, particles and glows, light steps, per-room colour palettes, CRT, and pixel menus and fonts. Makes everything from your own copy of the game.</Description>
+        <Version>0.2.0.0</Version>
+        <Link SHA256="C5FC31860B7A58260F52FE696B3320CD0067588018178D8BE7493C38DA39E470">
+            <![CDATA[https://github.com/QuestionMark00/HollowPixelizer/releases/download/v0.2.0/HollowPixelizer-0.2.0.zip]]>
+        </Link>
+        <Dependencies />
+        <Repository>
+            <![CDATA[https://github.com/QuestionMark00/HollowPixelizer/]]>
+        </Repository>
+        <Issues>
+            <![CDATA[https://github.com/QuestionMark00/HollowPixelizer/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Cosmetic</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>QuestionMark00</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>CompanionMod</Name>
+        <DisplayName>Companion</DisplayName>
+        <Description>A party of up to four companions that follow you and fight in Hollow Knight: Knight clones with your abilities, or Hornet.</Description>
+        <Version>1.4.0.0</Version>
+        <Link SHA256="20ce1e746db01cbff12b189ad81f39421fe1efe6f8eb4dc0bfaf9b7c8172b2dd">
+            <![CDATA[https://github.com/Codingdell/HollowKnight.CompanionMod/releases/download/v1.4.0/CompanionMod.zip]]>
+        </Link>
+        <Dependencies><Dependency>Satchel</Dependency></Dependencies>
+        <Repository><![CDATA[https://github.com/Codingdell/HollowKnight.CompanionMod]]></Repository>
+        <ReadMe><![CDATA[https://github.com/Codingdell/HollowKnight.CompanionMod/blob/main/README.md]]></ReadMe>
+        <Issues><![CDATA[https://github.com/Codingdell/HollowKnight.CompanionMod/issues]]></Issues>
+        <Integrations>
+            <Integration>Custom Knight</Integration>
+        </Integrations>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>JamesStar</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>QuirrelBoss</Name>
+        <Description>Adds a dream boss fight against Quirrel, accessible from the Blue Lake, the Hall of Gods and the Pantheon of Hallownest.</Description>
+        <Version>1.7.0.0</Version>
+        <Link SHA256="3d741eaec7b836367cb2502aadebb9b1ea96a2a48971be8558b5d5fd950fced7">
+            <![CDATA[https://github.com/gao94612/QuirrelBoss/releases/download/v1.7.0/QuirrelBoss.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>More Godhome Space</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/gao94612/QuirrelBoss]]>
+        </Repository>
+        <Tags>
+            <Tag>Boss</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>gao94612</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>RedKnight</Name>
+        <DisplayName>Red Knight</DisplayName>
+        <Description>A mod which literally just makes the Knight red</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="e9f0f8630e101988a8f60a4c11959acba7be2c053ba4a4f36cc53853730a6fb1"><![CDATA[https://github.com/Inschato/RedKnight/releases/download/v1.0.0.0/RedKnight.zip]]></Link>
+        <Dependencies/>
+        <Repository>
+            <![CDATA[https://github.com/Inschato/RedKnight]]>
+        </Repository>
+        <Issues>
+            <![CDATA[https://github.com/Inschato/RedKnight/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>Joke</Tag>
+        </Tags>
+        <Authors>
+            <Author>Inschato</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>HKMP.ItemSync</Name>
+        <Description>An HKMP addon that syncs items and world progress across a room or within each team, with optional shared saves.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="4e13410097895ab4f3c6e9ead0684940a39b568d82d708d126da4472d4b9b1ab">
+            <![CDATA[https://github.com/aristocrat27/HKMP.ItemSync/releases/download/Release/HKMP.ItemSync.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>HKMP</Dependency>
+            <Dependency>ItemChanger</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/aristocrat27/HKMP.ItemSync]]>
+        </Repository>
+        <Integrations>
+            <Integration>HKMP.MoreTeams</Integration>
+        </Integrations>
+        <Tags>
+            <Tag>Utility</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>Aristocrat</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>HallownestPlus</Name>
+        <DisplayName>Hallownest+</DisplayName>
+        <Description>Adds three new charms, two new abilities and charm combos to find in Hallownest. Can be used with the randomizer.</Description>
+        <Version>1.11.0.0</Version>
+        <Link SHA256="119ed3f96d4f5fb4fd3f4ce8b06aafc4e06a225fb0bbf5b14344ca10760172e1">
+            <![CDATA[https://github.com/Dexter2Kylo/HallownestPlus/releases/download/v1.11.0/HallownestPlus.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>SFCore</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/Dexter2Kylo/HallownestPlus]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://github.com/Dexter2Kylo/HallownestPlus/raw/refs/heads/main/README.md]]>
+        </ReadMe>
+        <Issues>
+            <![CDATA[https://github.com/Dexter2Kylo/HallownestPlus/issues]]>
+        </Issues>
+        <Integrations>
+            <Integration>Randomizer 4</Integration>
+        </Integrations>
+        <Tags>
+            <Tag>Charm</Tag>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>Dexter2Kylo</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>Mythical Infinity Boss</Name>
+        <Description>A harder new version of Infinity.</Description>
+        <Version>3.0.0.0</Version>
+        <Link SHA256="815bb82af0f11280fab4511af82ca910cd1f38e9316eb1152958a54173f1a0fb">
+            <![CDATA[https://github.com/Rotaelis/MYTHICAL-INFINITY/releases/download/3.0.0/MYTHICAL.INFINITY.dll]]>
+        </Link>
+        <Dependencies>
+            <Dependency>Vasi</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/Rotaelis/MYTHICAL-INFINITY]]>
+        </Repository>
+        <Tags>
+            <Tag>Boss</Tag>
+        </Tags>
+        <Authors>
+            <Author>Rotaelis</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>CursorInInventory</Name>
+        <Description>Adds mouse navigation, charm selection, journal scrolling and map dragging to the inventory.</Description>
+        <Version>2.0.0.0</Version>
+        <Link SHA256="0124ab48496d91938fc51bec40b18a12900692ef107154e40d33ce71cf48b8f9"><![CDATA[https://raw.githubusercontent.com/EastsCloud/hollow-knight-cursor-in-inventory/cc8e92367e0dc2272ad5d048f15bf856d6c9d596/CursorInInventory.dll]]></Link>
+        <Dependencies />
+        <Repository>https://github.com/EastsCloud/hollow-knight-cursor-in-inventory</Repository>
+        <ReadMe>https://raw.githubusercontent.com/EastsCloud/hollow-knight-cursor-in-inventory/main/README.md</ReadMe>
+        <Issues>https://github.com/EastsCloud/hollow-knight-cursor-in-inventory/issues</Issues>
+        <Tags><Tag>Accessibility</Tag><Tag>LLM-Assisted</Tag></Tags>
+        <Authors><Author>EastsCloud</Author></Authors>
+    </Manifest>
+    <Manifest>
+        <Name>CloseInventoryFix</Name>
+        <Description>Hold B or F9 for 1.2 seconds to request a normal close when the inventory is stuck open.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="a7ee704a09fe3af55816f2890b17afefa63f8f10a46ed630be8dfb745db5fcd2"><![CDATA[https://raw.githubusercontent.com/EastsCloud/hollow-knight-close-inventory-fix/b28bc12443c3b377f3364b5a91bf05f4197ffa2f/CloseInventoryFix.dll]]></Link>
+        <Dependencies />
+        <Repository>https://github.com/EastsCloud/hollow-knight-close-inventory-fix</Repository>
+        <ReadMe>https://raw.githubusercontent.com/EastsCloud/hollow-knight-close-inventory-fix/main/README.md</ReadMe>
+        <Issues>https://github.com/EastsCloud/hollow-knight-close-inventory-fix/issues</Issues>
+        <Tags><Tag>Utility</Tag><Tag>LLM-Assisted</Tag></Tags>
+        <Authors><Author>EastsCloud</Author></Authors>
+    </Manifest>
+    <Manifest>
+        <Name>BenchwarpInAtlas</Name>
+        <Description>Travel to previously used benches from the world map with the mouse or controller. Optionally uses MapChanger icons.</Description>
+        <Version>3.1.0.0</Version>
+        <Link SHA256="aadeb93811b7a643f175cecf9ce47f555a232e1ae7a3845a8aad8fe1a14fca16"><![CDATA[https://raw.githubusercontent.com/EastsCloud/hollow-knight-benchwarp-in-atlas/5cf98a034fcb435643f1c609554bdd30bcaa50bb/BenchwarpInAtlas.dll]]></Link>
+        <Dependencies><Dependency>CursorInInventory</Dependency></Dependencies>
+        <Repository>https://github.com/EastsCloud/hollow-knight-benchwarp-in-atlas</Repository>
+        <ReadMe>https://raw.githubusercontent.com/EastsCloud/hollow-knight-benchwarp-in-atlas/main/README.md</ReadMe>
+        <Issues>https://github.com/EastsCloud/hollow-knight-benchwarp-in-atlas/issues</Issues>
+        <Integrations><Integration>MapChanger</Integration></Integrations>
+        <Tags><Tag>Gameplay</Tag><Tag>LLM-Assisted</Tag></Tags>
+        <Authors><Author>EastsCloud</Author></Authors>
+    </Manifest>
+    <Manifest>
         <Name>HKmultiplayerPlus</Name>
         <Description>Multiplayer co-op mod for Hollow Knight (1.5.78.11833): player and compass map sync, dynamic enemy HP scaling, independent Terraria-style loot, one-way boss arena gates, and automatic world save sync.</Description>
-        <Version>1.0.0</Version>
+        <Version>1.0.0.0</Version>
         <Link SHA256="03147e53014d3a5543b47a69aa493d25c907d4db3a04deab51b8323048c3f038"><![CDATA[https://github.com/schodzidlo14-cell/HKmultiplayerPlus/releases/download/v1.0.0/HKmultiplayerPlus.zip]]></Link>
         <Dependencies />
         <Repository><![CDATA[https://github.com/schodzidlo14-cell/HKmultiplayerPlus]]></Repository>
@@ -13950,3 +14331,4 @@ Enjoy!</Description>
         </Tags>
     </Manifest>
 </ModLinks>
+
