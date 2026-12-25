@@ -48,7 +48,7 @@ jobs:
           ref: main
           ssh-key: ${{ secrets.MODLINKS_CHECKS_DEPLOY_KEY }}
           path: ./checks
-          persist-credentials: false
+          #persist-credentials: false
       - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: 11.x
