@@ -13905,9 +13905,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>HKMP.MoreTeams</Name>
         <Description>An HKMP addon that adds 8 additional teams and the ability to create custom ones.</Description>
-        <Version>1.0.1.1</Version>
-        <Link SHA256="9637758ef2684204031c22593202a21c3b506c219d9899df27f534c1d2811aca">
-            <![CDATA[https://github.com/aristocrat27/HKMP.MoreTeams/releases/download/1.0.1.1/HKMP.MoreTeams.zip]]>
+        <Version>1.0.1.2</Version>
+        <Link SHA256="73abf2ae28f90cff10ef4bee44c451fae847c454fde2be85b8b7bf84c7d6e21f">
+            <![CDATA[https://github.com/aristocrat27/HKMP.MoreTeams/releases/download/1.0.1.2/HKMP.MoreTeams.zip]]>
         </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
