@@ -14281,5 +14281,42 @@ Enjoy!</Description>
             <Author>Rotaelis</Author>
         </Authors>
     </Manifest>
+    <Manifest>
+        <Name>CursorInInventory</Name>
+        <Description>Adds mouse navigation, charm selection, journal scrolling and map dragging to the inventory.</Description>
+        <Version>2.0.0.0</Version>
+        <Link SHA256="0124ab48496d91938fc51bec40b18a12900692ef107154e40d33ce71cf48b8f9"><![CDATA[https://raw.githubusercontent.com/EastsCloud/hollow-knight-cursor-in-inventory/cc8e92367e0dc2272ad5d048f15bf856d6c9d596/CursorInInventory.dll]]></Link>
+        <Dependencies />
+        <Repository>https://github.com/EastsCloud/hollow-knight-cursor-in-inventory</Repository>
+        <ReadMe>https://raw.githubusercontent.com/EastsCloud/hollow-knight-cursor-in-inventory/main/README.md</ReadMe>
+        <Issues>https://github.com/EastsCloud/hollow-knight-cursor-in-inventory/issues</Issues>
+        <Tags><Tag>Accessibility</Tag><Tag>LLM-Assisted</Tag></Tags>
+        <Authors><Author>EastsCloud</Author></Authors>
+    </Manifest>
+    <Manifest>
+        <Name>CloseInventoryFix</Name>
+        <Description>Hold B or F9 for 1.2 seconds to request a normal close when the inventory is stuck open.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="a7ee704a09fe3af55816f2890b17afefa63f8f10a46ed630be8dfb745db5fcd2"><![CDATA[https://raw.githubusercontent.com/EastsCloud/hollow-knight-close-inventory-fix/b28bc12443c3b377f3364b5a91bf05f4197ffa2f/CloseInventoryFix.dll]]></Link>
+        <Dependencies />
+        <Repository>https://github.com/EastsCloud/hollow-knight-close-inventory-fix</Repository>
+        <ReadMe>https://raw.githubusercontent.com/EastsCloud/hollow-knight-close-inventory-fix/main/README.md</ReadMe>
+        <Issues>https://github.com/EastsCloud/hollow-knight-close-inventory-fix/issues</Issues>
+        <Tags><Tag>Utility</Tag><Tag>LLM-Assisted</Tag></Tags>
+        <Authors><Author>EastsCloud</Author></Authors>
+    </Manifest>
+    <Manifest>
+        <Name>BenchwarpInAtlas</Name>
+        <Description>Travel to previously used benches from the world map with the mouse or controller. Optionally uses MapChanger icons.</Description>
+        <Version>3.1.0.0</Version>
+        <Link SHA256="aadeb93811b7a643f175cecf9ce47f555a232e1ae7a3845a8aad8fe1a14fca16"><![CDATA[https://raw.githubusercontent.com/EastsCloud/hollow-knight-benchwarp-in-atlas/5cf98a034fcb435643f1c609554bdd30bcaa50bb/BenchwarpInAtlas.dll]]></Link>
+        <Dependencies><Dependency>CursorInInventory</Dependency></Dependencies>
+        <Repository>https://github.com/EastsCloud/hollow-knight-benchwarp-in-atlas</Repository>
+        <ReadMe>https://raw.githubusercontent.com/EastsCloud/hollow-knight-benchwarp-in-atlas/main/README.md</ReadMe>
+        <Issues>https://github.com/EastsCloud/hollow-knight-benchwarp-in-atlas/issues</Issues>
+        <Integrations><Integration>MapChanger</Integration></Integrations>
+        <Tags><Tag>Gameplay</Tag><Tag>LLM-Assisted</Tag></Tags>
+        <Authors><Author>EastsCloud</Author></Authors>
+    </Manifest>
 </ModLinks>
 
