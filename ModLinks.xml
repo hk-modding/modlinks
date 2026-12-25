@@ -3,7 +3,7 @@
     xmlns:xsd="http://www.w3.org/2001/XMLSchema"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="https://github.com/HollowKnight-Modding/HollowKnight.ModLinks/HollowKnight.ModManager https://raw.githubusercontent.com/HollowKnight-Modding/HollowKnight.ModLinks/main/Schemas/ModLinks.xml">
-        <Manifest>
+    <Manifest>
         <Name>BossTimer</Name>
         <DisplayName>Boss Timer</DisplayName>
         <Description>An HKTimer addon to time boss fights in the Hall of Gods. Check ReadMe for supported fights.</Description>
@@ -140,7 +140,7 @@
             <Author>Pikatyu8</Author>
         </Authors>
     </Manifest>
-    
+    <Manifest>
         <Name>ItemReveal</Name>
         <DisplayName>ItemReveal</DisplayName>
         <Description>A Hollow Knight mod that allows you to reveal the location of specific items on the map at the start of a randomizer 4 save.</Description>
@@ -174,7 +174,7 @@
             <Author>Jackson Wood</Author>
         </Authors>
     </Manifest>
-    
+    <Manifest>
         <Name>SuperUltrawideHUD</Name>
         <DisplayName>Super Ultrawide HUD (32:9)</DisplayName>
         <Description>HUD and menu layout fixes for 32:9 super-ultrawide screens only (e.g. 5120x1440). Moves the HUD to the screen edge, makes inventory, map, charms, journal, shop and pause menus use the full width. Every fix has its own On/Off switch. Requires WideCamera.</Description>
@@ -202,7 +202,7 @@
             <Author>jinxcase000</Author>
         </Authors>
     </Manifest>
-    
+    <Manifest>
         <Name>BadApple</Name>
         <DisplayName>Bad Apple!!</DisplayName>
         <Description>Plays the Bad Apple!! shadow-art music video on a loop over the whole game. You can only see the game through the inside of the silhouettes. Purely visual, with optional music, background and size settings.</Description>
