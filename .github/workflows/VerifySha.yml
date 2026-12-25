@@ -41,14 +41,16 @@ jobs:
         with: 
           ref: ${{ github.event.pull_request.base.sha }}
           path: prev
+      - uses: webfactory/ssh-agent@v0.10.0
+        with:
+          ssh-private-key: ${{ secrets.MODLINKS_CHECKS_DEPLOY_KEY }}
       - name: Checkout checks
         uses: actions/checkout@v7
         with: 
           repository: hk-modding/modlinks-checks
           ref: main
-          ssh-key: ${{ secrets.MODLINKS_CHECKS_DEPLOY_KEY }}
+          #ssh-key: ${{ secrets.MODLINKS_CHECKS_DEPLOY_KEY }}
           path: ./checks
-          #persist-credentials: false
       - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: 11.x
