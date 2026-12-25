@@ -1,0 +1,47 @@
+name: Deep-Scan
+
+on:
+  workflow_run:
+    workflows: [Verify-Sha]
+    types: [completed]
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  deep-scan:
+    if: >
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout checks
+        uses: actions/checkout@v7
+        with: 
+          repository: hk-modding/modlinks-checks
+          ref: main
+          ssh-key: ${{ secrets.MODLINKS_CHECKS_DEPLOY_KEY }}
+          path: ./checks
+          persist-credentials: false
+
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 11.x
+      - name: Setup ilspycmd
+        run: |
+          dotnet tool install --global ilspycmd
+
+      - name: Download scan output from triggering run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download "${{ github.event.workflow_run.id }}" \
+            --repo "${{ github.repository }}" \
+            --name scan-output \
+            --dir ./scan
+
+      - name: Scan ModLinks.xml downloads
+        run: |
+          ./checks/scripts/parser.sh < ./scan/scan-output.txt

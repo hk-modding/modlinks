@@ -29,7 +29,7 @@ jobs:
       - name: Verify ModLinks.xml SHAs
         run: ./ModlinksShaVerifier prev/ModLinks.xml ModLinks.xml
 
-  deep-scan:
+  scan:
     needs: [verify]
     runs-on: ubuntu-latest
 
@@ -41,24 +41,18 @@ jobs:
         with: 
           ref: ${{ github.event.pull_request.base.sha }}
           path: prev
-      - name: Checkout checks
-        uses: actions/checkout@v7
-        with: 
-          repository: hk-modding/modlinks-checks
-          ref: main
-          ssh-key: ${{ secrets.MODLINKS_CHECKS_DEPLOY_KEY }}
-          path: ./checks
-          persist-credentials: false
-      - uses: actions/setup-dotnet@v6
-        with:
-          dotnet-version: 11.x
-      - name: Setup ilspycmd
-        run: |
-          dotnet tool install --global ilspycmd
-      - name: Setup ModLinksShaVerifier
+      - name: Setup ModLinksShaScanner
         run: |
           wget https://github.com/hk-modding/ModLinksShaScanner/releases/download/v1.4/linux.zip
           unzip linux.zip
       - name: Scan ModLinks.xml downloads
         run: |
-          ./ModLinksScanner prev/ModLinks.xml ModLinks.xml | ./scripts/parser.sh
+          ./ModLinksScanner prev/ModLinks.xml ModLinks.xml > scan-output.txt
+      - name: Upload scan output
+        uses: actions/upload-artifact@v4
+        with:
+          name: scan-output
+          path: |
+            scan-output.txt
+            ModLinks.xml
+          retention-days: 1
