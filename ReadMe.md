@@ -22,9 +22,10 @@ Mod authors wanting to support both versions can make changes to the `ModLinks.x
   - `1.5.78`: https://github.com/hk-modding/modlinks/blob/1.5.78/ModLinks.xml
   - `1.5.12620`: https://github.com/hk-modding/modlinks/blob/main/ModLinks.xml
 1. Click the pencil at the top right corner
+1. Click on "Fork this repository"
 1. Make the changes, scroll to the top and click "Commit Changes"
 1. Fill out the commit info and click the button that says "Propose Changes."
-1. Allow GitHub to create a fork, branch, and pull request for you.
+1. Click the "Create pull request" button
 
 ### Traditional Approach
 
@@ -106,6 +107,7 @@ If you are familiar with common Git and GitHub workflows, this approach may be m
         <Tag>Gameplay</Tag>
         <Tag>Joke</Tag>
         <Tag>Library</Tag>
+        <Tag>LLM-Assisted</Tag>
         <Tag>Optimization</Tag>
         <Tag>Utility</Tag>
     </Tags>
