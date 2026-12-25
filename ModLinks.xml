@@ -3,7 +3,7 @@
     xmlns:xsd="http://www.w3.org/2001/XMLSchema"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="https://github.com/HollowKnight-Modding/HollowKnight.ModLinks/HollowKnight.ModManager https://raw.githubusercontent.com/HollowKnight-Modding/HollowKnight.ModLinks/main/Schemas/ModLinks.xml">
-        <Manifest>
+    <Manifest>
         <Name>BossTimer</Name>
         <DisplayName>Boss Timer</DisplayName>
         <Description>An HKTimer addon to time boss fights in the Hall of Gods. Check ReadMe for supported fights.</Description>
@@ -14317,6 +14317,18 @@ Enjoy!</Description>
         <Integrations><Integration>MapChanger</Integration></Integrations>
         <Tags><Tag>Gameplay</Tag><Tag>LLM-Assisted</Tag></Tags>
         <Authors><Author>EastsCloud</Author></Authors>
+    </Manifest>
+    <Manifest>
+        <Name>HKmultiplayerPlus</Name>
+        <Description>Multiplayer co-op mod for Hollow Knight (1.5.78.11833): player and compass map sync, dynamic enemy HP scaling, independent Terraria-style loot, one-way boss arena gates, and automatic world save sync.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="03147e53014d3a5543b47a69aa493d25c907d4db3a04deab51b8323048c3f038"><![CDATA[https://github.com/schodzidlo14-cell/HKmultiplayerPlus/releases/download/v1.0.0/HKmultiplayerPlus.zip]]></Link>
+        <Dependencies />
+        <Repository><![CDATA[https://github.com/schodzidlo14-cell/HKmultiplayerPlus]]></Repository>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>Utility</Tag>
+        </Tags>
     </Manifest>
 </ModLinks>
 
