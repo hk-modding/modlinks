@@ -14236,4 +14236,24 @@ Enjoy!</Description>
             <Author>Dexter2Kylo</Author>
         </Authors>
     </Manifest>
+    <Manifest>
+        <Name>Mythical Infinity Boss</Name>
+        <Description>A harder new version of Infinity.</Description>
+        <Version>3.0.0.0</Version>
+        <Link SHA256="815bb82af0f11280fab4511af82ca910cd1f38e9316eb1152958a54173f1a0fb">
+            <![CDATA[https://github.com/Rotaelis/MYTHICAL-INFINITY/releases/download/3.0.0/MYTHICAL.INFINITY.dll]]>
+        </Link>
+        <Dependencies>
+            <Dependency>Vasi</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/Rotaelis/MYTHICAL-INFINITY]]>
+        </Repository>
+        <Tags>
+            <Tag>Boss</Tag>
+        </Tags>
+        <Authors>
+            <Author>Rotaelis</Author>
+        </Authors>
+    </Manifest>
 </ModLinks>
