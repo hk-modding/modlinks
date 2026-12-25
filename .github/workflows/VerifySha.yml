@@ -29,3 +29,34 @@ jobs:
       - name: Verify ModLinks.xml SHAs
         run: ./ModlinksShaVerifier prev/ModLinks.xml ModLinks.xml
 
+  scan:
+    needs: [verify]
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout new
+        uses: actions/checkout@v7
+      - name: Checkout prev
+        uses: actions/checkout@v7
+        with: 
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: prev
+      - name: Setup ModLinksShaScanner
+        run: |
+          wget https://github.com/hk-modding/ModLinksShaScanner/releases/download/v1.4/linux.zip
+          unzip linux.zip
+      - name: Scan ModLinks.xml downloads
+        run: |
+          ./ModLinksScanner prev/ModLinks.xml ModLinks.xml > scan-output.txt
+      - name: Save PR number
+        if: github.event_name == 'pull_request'
+        run: echo "${{ github.event.pull_request.number }}" > pr-number.txt
+      - name: Upload scan output
+        uses: actions/upload-artifact@v4
+        with:
+          name: scan-output
+          path: |
+            scan-output.txt
+            ModLinks.xml
+            pr-number.txt
+          retention-days: 1
