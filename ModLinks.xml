@@ -14162,7 +14162,7 @@ Enjoy!</Description>
             <Author>JamesStar</Author>
         </Authors>
     </Manifest>
-        <Manifest>
+    <Manifest>
         <Name>QuirrelBoss</Name>
         <Description>Adds a dream boss fight against Quirrel, accessible from the Blue Lake, the Hall of Gods and the Pantheon of Hallownest.</Description>
         <Version>1.7.0.0</Version>
@@ -14205,28 +14205,61 @@ Enjoy!</Description>
         </Authors>
     </Manifest>
     <Manifest>
-    <Name>HKMP.ItemSync</Name>
-    <Description>An HKMP addon that syncs items and world progress across a room or within each team, with optional shared saves.</Description>
-    <Version>1.0.0.0</Version>
-    <Link SHA256="4e13410097895ab4f3c6e9ead0684940a39b568d82d708d126da4472d4b9b1ab">
-        <![CDATA[https://github.com/aristocrat27/HKMP.ItemSync/releases/download/Release/HKMP.ItemSync.zip]]>
-    </Link>
-    <Dependencies>
-        <Dependency>HKMP</Dependency>
-        <Dependency>ItemChanger</Dependency>
-    </Dependencies>
-    <Repository>
-        <![CDATA[https://github.com/aristocrat27/HKMP.ItemSync]]>
-    </Repository>
-    <Integrations>
-        <Integration>HKMP.MoreTeams</Integration>
-    </Integrations>
-    <Tags>
-        <Tag>Utility</Tag>
-        <Tag>LLM-Assisted</Tag>
-    </Tags>
-    <Authors>
-        <Author>Aristocrat</Author>
-    </Authors>
-</Manifest>
+        <Name>HKMP.ItemSync</Name>
+        <Description>An HKMP addon that syncs items and world progress across a room or within each team, with optional shared saves.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="4e13410097895ab4f3c6e9ead0684940a39b568d82d708d126da4472d4b9b1ab">
+            <![CDATA[https://github.com/aristocrat27/HKMP.ItemSync/releases/download/Release/HKMP.ItemSync.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>HKMP</Dependency>
+            <Dependency>ItemChanger</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/aristocrat27/HKMP.ItemSync]]>
+        </Repository>
+        <Integrations>
+            <Integration>HKMP.MoreTeams</Integration>
+        </Integrations>
+        <Tags>
+            <Tag>Utility</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>Aristocrat</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>HallownestPlus</Name>
+        <DisplayName>Hallownest+</DisplayName>
+        <Description>Adds three new charms, two new abilities and charm combos to find in Hallownest. Can be used with the randomizer.</Description>
+        <Version>1.11.0.0</Version>
+        <Link SHA256="119ed3f96d4f5fb4fd3f4ce8b06aafc4e06a225fb0bbf5b14344ca10760172e1">
+            <![CDATA[https://github.com/Dexter2Kylo/HallownestPlus/releases/download/v1.11.0/HallownestPlus.zip]]>
+        </Link>
+        <Dependencies>
+            <Dependency>SFCore</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/Dexter2Kylo/HallownestPlus]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://github.com/Dexter2Kylo/HallownestPlus/raw/refs/heads/main/README.md]]>
+        </ReadMe>
+        <Issues>
+            <![CDATA[https://github.com/Dexter2Kylo/HallownestPlus/issues]]>
+        </Issues>
+        <Integrations>
+            <Integration>Randomizer 4</Integration>
+        </Integrations>
+        <Tags>
+            <Tag>Charm</Tag>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>Dexter2Kylo</Author>
+        </Authors>
+    </Manifest>
 </ModLinks>
+
