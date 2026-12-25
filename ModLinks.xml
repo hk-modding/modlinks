@@ -14318,5 +14318,31 @@ Enjoy!</Description>
         <Tags><Tag>Gameplay</Tag><Tag>LLM-Assisted</Tag></Tags>
         <Authors><Author>EastsCloud</Author></Authors>
     </Manifest>
+    <Manifest>
+        <Name>VolleyballTamer</Name>
+        <Description>Reworks the Godhome God Tamer boss fight into a 2D action volleyball duel with Standard (3-phase) and Endless modes.</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="8e853d3540fe4ea1c8d36aafad482a64192380f58a52b277a32ba7f9b1c690b9">
+            <![CDATA[https://github.com/windplusflower/VolleyballTamer/releases/download/v1.0.0/VolleyballTamer.zip]]>
+        </Link>
+        <Dependencies />
+        <Repository>
+            <![CDATA[https://github.com/windplusflower/VolleyballTamer]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://raw.githubusercontent.com/windplusflower/VolleyballTamer/master/README.md]]>
+        </ReadMe>
+        <Issues>
+            <![CDATA[https://github.com/windplusflower/VolleyballTamer/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Boss</Tag>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>Windflower</Author>
+        </Authors>
+    </Manifest>
 </ModLinks>
 
