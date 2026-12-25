@@ -48,6 +48,9 @@ jobs:
       - name: Scan ModLinks.xml downloads
         run: |
           ./ModLinksScanner prev/ModLinks.xml ModLinks.xml > scan-output.txt
+      - name: Save PR number
+        if: github.event_name == 'pull_request'
+        run: echo "${{ github.event.pull_request.number }}" > pr-number.txt
       - name: Upload scan output
         uses: actions/upload-artifact@v4
         with:
@@ -55,4 +58,5 @@ jobs:
           path: |
             scan-output.txt
             ModLinks.xml
+            pr-number.txt
           retention-days: 1
