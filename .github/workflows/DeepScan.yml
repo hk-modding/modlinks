@@ -1,0 +1,94 @@
+name: Deep-Scan
+
+on:
+  workflow_run:
+    workflows: [Verify-Sha]
+    types: [completed]
+
+permissions:
+  actions: read
+  checks: write
+  contents: read
+  pull-requests: write
+
+jobs:
+  deep-scan:
+    if: >
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout checks
+        uses: actions/checkout@v7
+        with: 
+          repository: hk-modding/modlinks-checks
+          ref: main
+          ssh-key: ${{ secrets.MODLINKS_CHECKS_DEPLOY_KEY }}
+          path: ./checks
+          persist-credentials: false
+
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 11.x
+      - name: Setup ilspycmd
+        run: |
+          dotnet tool install --global ilspycmd
+
+      - name: Download scan output from triggering run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download "${{ github.event.workflow_run.id }}" \
+            --repo "${{ github.repository }}" \
+            --name scan-output \
+            --dir ./scan
+
+      - name: Read PR number
+        id: pr
+        run: |
+          n=$(tr -cd '0-9' < ./scan/pr-number.txt)
+          echo "number=$n" >> "$GITHUB_OUTPUT"
+
+      - name: Scan ModLinks.xml downloads
+        run: |
+          set +e
+          ./checks/scripts/parser.sh ./scan/scan-output.txt
+          echo "exitcode=$?" >> "$GITHUB_OUTPUT"
+          exit 0   # don't fail before the comment is posted
+
+      - name: Post sticky PR comment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ steps.pr.outputs.number }}
+        run: |
+          marker='<!-- modlinks-deep-scan -->'
+          { echo "$marker"; cat ./checks/scan-report.md; } > comment-body.md
+          comment_id=$(gh api "repos/${{ github.repository }}/issues/$PR_NUMBER/comments" \
+            --jq ".[] | select(.body | startswith(\"$marker\")) | .id" | head -n1)
+          if [ -n "$comment_id" ]; then
+            gh api -X PATCH "repos/${{ github.repository }}/issues/comments/$comment_id" \
+              -F body=@comment-body.md
+          else
+            gh api -X POST "repos/${{ github.repository }}/issues/$PR_NUMBER/comments" \
+              -F body=@comment-body.md
+          fi
+
+      - name: Set check run on the PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          scan_results=$(sed -n 's/^scan_results=//p' ./checks/scan-result.txt)
+          if [ "$scan_results" -gt 0 ]; then conclusion=neutral
+          else conclusion=success; fi
+          gh api "repos/${{ github.repository }}/check-runs" \
+            -F name="Deep Scan" \
+            -F head_sha="${{ github.event.workflow_run.head_sha }}" \
+            -F status=completed \
+            -F conclusion="$conclusion" \
+            -f output[title]="Deep Scan: $scan_results scan result(s)" \
+            -F output[summary]="$(cat ./checks/scan-report.md)"
+
+      - name: Fail on error-level findings
+        if: steps.scan.outputs.exitcode != '0'
+        run: exit 1
