@@ -14207,9 +14207,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>HKMP.ItemSync</Name>
         <Description>An HKMP addon that syncs items and world progress across a room or within each team, with optional shared saves.</Description>
-        <Version>1.0.0.0</Version>
-        <Link SHA256="4e13410097895ab4f3c6e9ead0684940a39b568d82d708d126da4472d4b9b1ab">
-            <![CDATA[https://github.com/aristocrat27/HKMP.ItemSync/releases/download/Release/HKMP.ItemSync.zip]]>
+        <Version>1.0.1.1</Version>
+        <Link SHA256="390209263c4d334fcad6a8dd5d54bf6c4417bad73948e65f4c23a72340adeffd">
+            <![CDATA[https://github.com/aristocrat27/HKMP.ItemSync/releases/download/1.0.1.1/HKMP.ItemSync.zip]]>
         </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
