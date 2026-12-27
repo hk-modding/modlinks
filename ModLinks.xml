@@ -14348,7 +14348,7 @@ Enjoy!</Description>
         <Name>HpSync</Name>
         <Description>Co-op synchronization addon for HKMP: keeps enemy health, boss fights, lifts and several co-op mechanics in sync.</Description>
         <Version>1.8.0.0</Version>
-        <Link SHA256="E3EC24E92BD75D2021D5D1F8E94B608A3EFD556B3B9CD18A009BFE9B06917659">
+        <Link SHA256="1F1A469BC9FD6603E69EE63C7DBBDB1628198FAD1CB023596176A6710688C16E">
             <![CDATA[https://github.com/Airon332/HollowKnightHpSync/releases/download/v1.8.0/HpSync-1.8.0-lumafly.zip]]>
         </Link>
         <Dependencies>
