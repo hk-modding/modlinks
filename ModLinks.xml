@@ -14232,10 +14232,10 @@ Enjoy!</Description>
     <Manifest>
         <Name>HallownestPlus</Name>
         <DisplayName>Hallownest+</DisplayName>
-        <Description>Adds three new charms, two new abilities and charm combos to find in Hallownest. Can be used with the randomizer.</Description>
-        <Version>1.11.0.0</Version>
-        <Link SHA256="119ed3f96d4f5fb4fd3f4ce8b06aafc4e06a225fb0bbf5b14344ca10760172e1">
-            <![CDATA[https://github.com/Dexter2Kylo/HallownestPlus/releases/download/v1.11.0/HallownestPlus.zip]]>
+        <Description>Adds four new charms, two new abilities and charm combos to find in Hallownest. Can be used with the randomizer.</Description>
+        <Version>1.12.0.0</Version>
+        <Link SHA256="85e5203d520376218a30cdc2316b7de975079d8fb23b7a60bae18132ce384247">
+            <![CDATA[https://github.com/Dexter2Kylo/HallownestPlus/releases/download/v1.12.0/HallownestPlus.zip]]>
         </Link>
         <Dependencies>
             <Dependency>SFCore</Dependency>
