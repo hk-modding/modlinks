@@ -14349,19 +14349,19 @@ Enjoy!</Description>
         <Description>Co-op synchronization addon for HKMP: keeps enemy health, boss fights, lifts and several co-op mechanics in sync.</Description>
         <Version>1.8.0.0</Version>
         <Link SHA256="E3EC24E92BD75D2021D5D1F8E94B608A3EFD556B3B9CD18A009BFE9B06917659">
-            <![CDATA[ https://github.com/Airon332/HollowKnightHpSync/releases/download/v1.8.0/HpSync-1.8.0-lumafly.zip ]]>
+            <![CDATA[https://github.com/Airon332/HollowKnightHpSync/releases/download/v1.8.0/HpSync-1.8.0-lumafly.zip]]>
         </Link>
         <Dependencies>
-        <Dependency>HKMP</Dependency>
+            <Dependency>HKMP</Dependency>
         </Dependencies>
         <Repository>
-            <![CDATA[ https://github.com/Airon332/HollowKnightHpSync ]]>
+            <![CDATA[https://github.com/Airon332/HollowKnightHpSync]]>
         </Repository>
         <ReadMe>
-            <![CDATA[ https://raw.githubusercontent.com/Airon332/HollowKnightHpSync/main/README.md ]]>
+            <![CDATA[https://raw.githubusercontent.com/Airon332/HollowKnightHpSync/main/README.md]]>
         </ReadMe>
         <Issues>
-            <![CDATA[ https://github.com/Airon332/HollowKnightHpSync/issues ]]>
+            <![CDATA[https://github.com/Airon332/HollowKnightHpSync/issues]]>
         </Issues>
         <Tags>
             <Tag>Gameplay</Tag>
@@ -14370,5 +14370,4 @@ Enjoy!</Description>
             <Author>Airon332</Author>
         </Authors>
     </Manifest>
-    </ModLinks>
-
+</ModLinks>
