@@ -12612,9 +12612,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>DistantGreens Charms</Name>
         <Description>Adds some custom Charms into the Hollow Knight.</Description>
-        <Version>1.0.0.1</Version>
-        <Link SHA256="81eebfd787470f81f726bf3576e88ff86d09685ba465bb23aa62e76972c0b56e">
-            <![CDATA[https://github.com/Simsblock/HollowKnight.DistantGreens.Charms/releases/download/Hot_fix/DistantGreensCharms.zip]]>
+        <Version>2.0.0.0</Version>
+        <Link SHA256="831f8a23725e6f14af7fc98c4cda3e2b5af95b2c69b8ba48484b39cbd7f82f8e">
+            <![CDATA[https://github.com/Simsblock/HollowKnight.DistantGreens.Charms/releases/download/V2.0/DistantGreensCharms.zip]]>
         </Link>
         <Dependencies>
             <Dependency>SFCore</Dependency>
