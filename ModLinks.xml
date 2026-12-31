@@ -14388,7 +14388,7 @@ Enjoy!</Description>
             <Author>Airon332</Author>
         </Authors>
     </Manifest>
-        <Manifest>
+    <Manifest>
         <Name>SeparateKingsoul</Name>
         <Description>Keeps Kingsoul as a separate charm in its own inventory slot after obtaining Void Heart.</Description>
         <Version>1.0.5.0</Version>
@@ -14396,7 +14396,7 @@ Enjoy!</Description>
         <Dependencies>
             <Dependency>SFCore</Dependency>
         </Dependencies>
-        <Repository>https://github.com</Repository>
+        <Repository>https://github.com/Dzaza1816/SeparateKingsoul</Repository>
         <Tags>
             <Tag>Gameplay</Tag>
         </Tags>
