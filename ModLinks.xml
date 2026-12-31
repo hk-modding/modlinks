@@ -13733,20 +13733,20 @@ Enjoy!</Description>
     <Manifest>
         <Name>HKMP.List</Name>
         <Description>An HKMP addon for displaying the player list and managing host settings.</Description>
-        <Version>1.1.0.0</Version>
-        <Link SHA256="7ebc40f079b4784e91b6ca88a5635232397389c3928d78efc60a456ee6fdb2ef">
-            <![CDATA[https://github.com/aristocrat27/HKMP.List/releases/download/1.1.0.0/HKMP.List.zip]]>
+        <Version>2.0.0.0</Version>
+        <Link SHA256="14c05e17196053234f610b8a0c9e6773e9a03f1e8ae8de36efdf8d5fb4a547c4">
+            <![CDATA[https://github.com/aristocrat27/HKMP.List/releases/download/2.0.0.0/HKMP.List.zip]]>
         </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
+            <Dependency>Invincibility Monitor</Dependency>
         </Dependencies>
         <Repository>
             <![CDATA[https://github.com/aristocrat27/HKMP.List]]>
         </Repository>
-<Integrations>
-        <Integration>HKMP.Rounds</Integration>
-        <Integration>HKMP.MoreTeams</Integration>
-    </Integrations>
+        <Integrations>
+            <Integration>HKMP.MoreTeams</Integration>
+        </Integrations>
         <Tags>
             <Tag>Accessibility</Tag>
             <Tag>Utility</Tag>
@@ -13790,9 +13790,9 @@ Enjoy!</Description>
         <Repository>
             <![CDATA[https://github.com/aristocrat27/HKMP.Spectator]]>
         </Repository>
-<Integrations>
-        <Integration>HKMP.Rounds</Integration>
-    </Integrations>
+        <Integrations>
+            <Integration>HKMP.Rounds</Integration>
+        </Integrations>
         <Tags>
             <Tag>Accessibility</Tag>
             <Tag>Utility</Tag>
