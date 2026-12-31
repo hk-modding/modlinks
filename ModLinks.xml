@@ -13781,7 +13781,7 @@ Enjoy!</Description>
         <Name>HKMP.Spectator</Name>
         <Description>An HKMP addon that adds a spectator mode, free-cam, player tracking, and integration with HKMP.Rounds.</Description>
         <Version>2.0.0.0</Version>
-        <Link SHA256="948796dbcbf12bb8ec3dfa4ceb8cfe8e7b594f019947e047895e799c1108cbb5">
+        <Link SHA256="32a2f0ebb2aff7b718948482ad147334e51c76f99705cb930580e47397bebcb7">
             <![CDATA[https://github.com/aristocrat27/HKMP.Spectator/releases/download/2.0.0.0/HKMP.Spectator.zip]]>
         </Link>
         <Dependencies>
