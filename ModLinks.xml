@@ -13733,9 +13733,9 @@ Enjoy!</Description>
     <Manifest>
         <Name>HKMP.List</Name>
         <Description>An HKMP addon for displaying the player list and managing host settings.</Description>
-        <Version>2.0.0.0</Version>
-        <Link SHA256="14c05e17196053234f610b8a0c9e6773e9a03f1e8ae8de36efdf8d5fb4a547c4">
-            <![CDATA[https://github.com/aristocrat27/HKMP.List/releases/download/2.0.0.0/HKMP.List.zip]]>
+        <Version>2.0.1.0</Version>
+        <Link SHA256="eb624d36ea8277f77e6d5624975be9ec922719232be6455209571db941cfc476">
+            <![CDATA[https://github.com/aristocrat27/HKMP.List/releases/download/2.0.1.0/HKMP.List.zip]]>
         </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
