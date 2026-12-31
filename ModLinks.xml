@@ -144,8 +144,8 @@
         <Name>ItemReveal</Name>
         <DisplayName>ItemReveal</DisplayName>
         <Description>A Hollow Knight mod that allows you to reveal the location of specific items on the map at the start of a randomizer 4 save.</Description>
-        <Version>0.1.0.0</Version>
-        <Link SHA256="8b2aed1c694fd14cce7c1737ad30c97f8003751db9e788db7714cb1c78ac4b2b"><![CDATA[https://github.com/jwwood3/ItemReveal/releases/download/v0.1.0.0/ItemReveal.zip]]></Link>
+        <Version>0.1.1.0</Version>
+        <Link SHA256="e1f37cfb8a77cf36f4895ab863c218388e6b6562e698dc0366319b76efe307b8"><![CDATA[https://github.com/jwwood3/ItemReveal/releases/download/v0.1.1.0/ItemReveal.zip]]></Link>
         <Dependencies>
             <Dependency>Randomizer 4</Dependency>
             <Dependency>RandomizerCore</Dependency>
@@ -1636,6 +1636,21 @@ Not recommended for use in new mods.</Description>
         </Repository>
         <Authors>
             <Author>spleen</Author>
+            <Author>TheMathGeek_314</Author>
+        </Authors>
+    </Manifest>
+    <Manifest>
+        <Name>CustomSpores</Name>
+        <Description>Change the color of your sporeshroom particles</Description>
+        <Version>1.0.0.0</Version>
+        <Link SHA256="90FBD8BF785CAC7BA73E5B61D6D8F529ED49B5353CA9871FDACE069DDA1FA502"><![CDATA[https://github.com/TheMathGeek314/CustomSpores/releases/download/v1.0.0.0/CustomSpores.zip]]></Link>
+        <Dependencies>
+            <Dependency>Satchel</Dependency>
+        </Dependencies>
+        <Repository>
+            <![CDATA[https://github.com/TheMathGeek314/CustomSpores/]]>
+        </Repository>
+        <Authors>
             <Author>TheMathGeek_314</Author>
         </Authors>
     </Manifest>
@@ -13718,20 +13733,20 @@ Enjoy!</Description>
     <Manifest>
         <Name>HKMP.List</Name>
         <Description>An HKMP addon for displaying the player list and managing host settings.</Description>
-        <Version>1.1.0.0</Version>
-        <Link SHA256="7ebc40f079b4784e91b6ca88a5635232397389c3928d78efc60a456ee6fdb2ef">
-            <![CDATA[https://github.com/aristocrat27/HKMP.List/releases/download/1.1.0.0/HKMP.List.zip]]>
+        <Version>2.0.0.0</Version>
+        <Link SHA256="14c05e17196053234f610b8a0c9e6773e9a03f1e8ae8de36efdf8d5fb4a547c4">
+            <![CDATA[https://github.com/aristocrat27/HKMP.List/releases/download/2.0.0.0/HKMP.List.zip]]>
         </Link>
         <Dependencies>
             <Dependency>HKMP</Dependency>
+            <Dependency>Invincibility Monitor</Dependency>
         </Dependencies>
         <Repository>
             <![CDATA[https://github.com/aristocrat27/HKMP.List]]>
         </Repository>
-<Integrations>
-        <Integration>HKMP.Rounds</Integration>
-        <Integration>HKMP.MoreTeams</Integration>
-    </Integrations>
+        <Integrations>
+            <Integration>HKMP.MoreTeams</Integration>
+        </Integrations>
         <Tags>
             <Tag>Accessibility</Tag>
             <Tag>Utility</Tag>
@@ -13775,9 +13790,9 @@ Enjoy!</Description>
         <Repository>
             <![CDATA[https://github.com/aristocrat27/HKMP.Spectator]]>
         </Repository>
-<Integrations>
-        <Integration>HKMP.Rounds</Integration>
-    </Integrations>
+        <Integrations>
+            <Integration>HKMP.Rounds</Integration>
+        </Integrations>
         <Tags>
             <Tag>Accessibility</Tag>
             <Tag>Utility</Tag>
