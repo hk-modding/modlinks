@@ -1724,8 +1724,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>LegacyRando</Name>
         <Description>A Randomizer connection for old removed objects</Description>
-        <Version>1.0.1.0</Version>
-        <Link SHA256="8A59265DDA829021F25931B1A586042DE376FB8F13E4DBAA73B4A6187B27FDB8"><![CDATA[https://github.com/TheMathGeek314/LegacyRando/releases/download/v1.0.1.0/LegacyRando.zip]]></Link>
+        <Version>1.0.2.0</Version>
+        <Link SHA256="62A3AA5F35C90408C9CFF5A3B9BEC09B8DA96CB7285480DFE28AA40081E1B281"><![CDATA[https://github.com/TheMathGeek314/LegacyRando/releases/download/v1.0.2.0/LegacyRando.zip]]></Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
             <Dependency>MenuChanger</Dependency>
@@ -1863,8 +1863,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>TheRealTransitionRando</Name>
         <Description>A Randomizer connection that puts transitions into the same pool as the other items</Description>
-        <Version>1.1.2.0</Version>
-        <Link SHA256="CEC45DABFB1D24F0C9291EDEDEAA18284CDE307F8CA41D3D98BE431563943C34"><![CDATA[https://github.com/TheMathGeek314/TheRealTransitionRando/releases/download/v1.1.2.0/TheRealTransitionRando.zip]]></Link>
+        <Version>1.1.3.0</Version>
+        <Link SHA256="65AC9F7D0BFEAACDC7D484B8BE833EB5BF15CC34A0925D4E1D4E76AF07D0ED2F"><![CDATA[https://github.com/TheMathGeek314/TheRealTransitionRando/releases/download/v1.1.3.0/TheRealTransitionRando.zip]]></Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
             <Dependency>MenuChanger</Dependency>
@@ -1891,8 +1891,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>CorpseDreamRando</Name>
         <Description>A Randomizer connection that adds dream nail dialogue for background corpses</Description>
-        <Version>1.0.3.0</Version>
-        <Link SHA256="F62624AD25377BA2829B2E986A2CE596F19A144B6C80241D8DDF7AEE74D4AF74"><![CDATA[https://github.com/TheMathGeek314/CorpseDreamRando/releases/download/v1.0.3.0/CorpseDreamRando.zip]]></Link>
+        <Version>1.0.4.0</Version>
+        <Link SHA256="2164859B235B15F676E43E502B30849802DD9DC82631CEE88D4093E2AED752F8"><![CDATA[https://github.com/TheMathGeek314/CorpseDreamRando/releases/download/v1.0.4.0/CorpseDreamRando.zip]]></Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
             <Dependency>MenuChanger</Dependency>
@@ -1951,8 +1951,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>MoreStags</Name>
         <Description>A Randomizer connection which adds new stag stations</Description>
-        <Version>1.1.2.10</Version>
-        <Link SHA256="A64704EB6966E4AFBB348B56D26C9F8AE150D6AB2C0058BCEAD8032CFFEDE779"><![CDATA[https://github.com/TheMathGeek314/MoreStags/releases/download/v1.1.2.10/MoreStags.zip]]></Link>
+        <Version>1.1.3.0</Version>
+        <Link SHA256="3F9A11DE0F6D1CD89A36C1E4D1CA9F53EE9D53B6466E9A6048BF5C42BF110828"><![CDATA[https://github.com/TheMathGeek314/MoreStags/releases/download/v1.1.3.0/MoreStags.zip]]></Link>
         <Dependencies>
             <Dependency>AlreadyEnoughPlayMaker</Dependency>
             <Dependency>ItemChanger</Dependency>
@@ -2034,8 +2034,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>GeoRando</Name>
         <Description>A Randomizer connection for every individual piece of geo</Description>
-        <Version>1.0.3.1</Version>
-        <Link SHA256="320C1BEDBF6D75983A90A30229A457BBD73D97F85DF25EE5BDDA5F795FE54360"><![CDATA[https://github.com/TheMathGeek314/GeoRando/releases/download/v1.0.3.1/GeoRando.zip]]></Link>
+        <Version>1.0.4.0</Version>
+        <Link SHA256="1F7445F76C9051A99CA7E4B1750661C6BB462290A891B8C2EB1A441AF92EDCDF"><![CDATA[https://github.com/TheMathGeek314/GeoRando/releases/download/v1.0.4.0/GeoRando.zip]]></Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
             <Dependency>MenuChanger</Dependency>
@@ -2072,8 +2072,8 @@ Not recommended for use in new mods.</Description>
     <Manifest>
         <Name>YetAnotherRandoConnection</Name>
         <Description>A Randomizer add-on with an assortment of additions</Description>
-        <Version>1.3.1.0</Version>
-        <Link SHA256="1E2B53F3C006B8D2FBE48FC4D971AB6AF94829120C53EFD9DB8255227E51E3C4"><![CDATA[https://github.com/TheMathGeek314/YetAnotherRandoConnection/releases/download/v1.3.1.0/YetAnotherRandoConnection.zip]]></Link>
+        <Version>1.3.2.0</Version>
+        <Link SHA256="013D3BE4876D86E4486833E9D640871D2CCC2E2C57B52C32B08CC9D0104F43DC"><![CDATA[https://github.com/TheMathGeek314/YetAnotherRandoConnection/releases/download/v1.3.2.0/YetAnotherRandoConnection.zip]]></Link>
         <Dependencies>
             <Dependency>ItemChanger</Dependency>
             <Dependency>MenuChanger</Dependency>
@@ -2271,21 +2271,6 @@ Not recommended for use in new mods.</Description>
         </Dependencies>
         <Repository>
             <![CDATA[https://github.com/TheMathGeek314/Flukemaster/]]>
-        </Repository>
-        <Authors>
-            <Author>TheMathGeek_314</Author>
-        </Authors>
-    </Manifest>
-    <Manifest>
-        <Name>EndlessIBaldur</Name>
-        <Description>A mod for practicing itemless baldur</Description>
-        <Version>1.0.0.0</Version>
-        <Link SHA256="CDE8623212B7EFBF686A0D5A62E3F2803D43CEAA1020649243EE739232F5E3F7"><![CDATA[https://github.com/TheMathGeek314/EndlessIBaldur/releases/download/v1.0.0.0/EndlessIBaldur.zip]]></Link>
-        <Dependencies>
-            <Dependency>Satchel</Dependency>
-        </Dependencies>
-        <Repository>
-            <![CDATA[https://github.com/TheMathGeek314/EndlessIBaldur/]]>
         </Repository>
         <Authors>
             <Author>TheMathGeek_314</Author>
