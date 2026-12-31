@@ -13744,9 +13744,9 @@ Enjoy!</Description>
         <Repository>
             <![CDATA[https://github.com/aristocrat27/HKMP.List]]>
         </Repository>
-<Integrations>
-        <Integration>HKMP.MoreTeams</Integration>
-    </Integrations>
+        <Integrations>
+            <Integration>HKMP.MoreTeams</Integration>
+        </Integrations>
         <Tags>
             <Tag>Accessibility</Tag>
             <Tag>Utility</Tag>
@@ -13790,9 +13790,9 @@ Enjoy!</Description>
         <Repository>
             <![CDATA[https://github.com/aristocrat27/HKMP.Spectator]]>
         </Repository>
-<Integrations>
-        <Integration>HKMP.Rounds</Integration>
-    </Integrations>
+        <Integrations>
+            <Integration>HKMP.Rounds</Integration>
+        </Integrations>
         <Tags>
             <Tag>Accessibility</Tag>
             <Tag>Utility</Tag>
