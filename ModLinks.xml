@@ -13740,6 +13740,7 @@ Enjoy!</Description>
         <Dependencies>
             <Dependency>HKMP</Dependency>
             <Dependency>Invincibility Monitor</Dependency>
+            <Dependency>Satchel</Dependency>
         </Dependencies>
         <Repository>
             <![CDATA[https://github.com/aristocrat27/HKMP.List]]>
