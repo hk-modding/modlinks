@@ -14373,4 +14373,28 @@ Enjoy!</Description>
             <Author>Airon332</Author>
         </Authors>
     </Manifest>
+    <Manifest>
+        <Name>AscendantsGrip</Name>
+        <DisplayName>Ascendant's Grip</DisplayName>
+        <Description>A Hollow Knight mod that lets the Knight cling to walls without sliding, inspired by Ascendant's Grip from Silksong.</Description>
+        <Version>2.0.0.0</Version>
+        <Link SHA256="6D5FA90D00E0B522E922A249A20BC7EDDD7D5D4E0D5B750DA66BF0E803FEDB5B"><![CDATA[https://github.com/fsj2009yx/AscendantsGrip/releases/download/2.0.0.0/AscendantsGrip.zip]]></Link>
+        <Dependencies />
+        <Repository>
+            <![CDATA[https://github.com/fsj2009yx/AscendantsGrip]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://raw.githubusercontent.com/fsj2009yx/AscendantsGrip/main/README.md]]>
+        </ReadMe>
+        <Issues>
+            <![CDATA[https://github.com/fsj2009yx/AscendantsGrip/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>fsj2009yx</Author>
+        </Authors>
+    </Manifest>
 </ModLinks>
