@@ -14373,4 +14373,32 @@ Enjoy!</Description>
             <Author>Airon332</Author>
         </Authors>
     </Manifest>
+    <Manifest>
+        <Name>BloodlineOfBattle</Name>
+        <DisplayName>Bloodline of Battle</DisplayName>
+        <Description>Bloodline of Battle adds a five-Lord finale to Sisters of Battle in the Hall of Gods. Press F8 at the title screen for full-gear practice, a phase skip and 19 repeatable attack drills. Playtest build for 1.5.78.11833 and API v77.</Description>
+        <Version>1.5.3.0</Version>
+        <Link SHA256="5295B7D26748D7E782D0CC05FABB663886C3B55587BA14AE9A19F75E34D6DC92">
+            <![CDATA[https://github.com/mnihakito/BloodlineOfBattle/releases/download/v1.5.3-lumafly/BloodlineOfBattle.dll]]>
+        </Link>
+        <Dependencies />
+        <Repository>
+            <![CDATA[https://github.com/mnihakito/BloodlineOfBattle]]>
+        </Repository>
+        <ReadMe>
+            <![CDATA[https://raw.githubusercontent.com/mnihakito/BloodlineOfBattle/lumafly-v77/README.md]]>
+        </ReadMe>
+        <Issues>
+            <![CDATA[https://github.com/mnihakito/BloodlineOfBattle/issues]]>
+        </Issues>
+        <Tags>
+            <Tag>Boss</Tag>
+            <Tag>Expansion</Tag>
+            <Tag>Gameplay</Tag>
+            <Tag>LLM-Assisted</Tag>
+        </Tags>
+        <Authors>
+            <Author>mnihakito</Author>
+        </Authors>
+    </Manifest>
 </ModLinks>
